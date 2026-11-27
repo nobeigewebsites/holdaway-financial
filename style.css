@@ -5271,3 +5271,337 @@ h2 {
   font-family: "DM Sans", Arial, sans-serif !important;
 }
 
+
+
+/* =========================================================
+   OVERSEAS PROPERTY + ATLAS BRIDGE
+   ========================================================= */
+
+.hfs-property-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 0;
+  margin-top: 10px;
+  margin-bottom: 50px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.hfs-property-feature-image,
+.hfs-property-provider-image {
+  min-height: 430px;
+  overflow: hidden;
+}
+
+.hfs-property-feature-image img,
+.hfs-property-provider-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hfs-property-feature-copy {
+  padding: clamp(32px, 5vw, 66px);
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.hfs-property-feature-copy .button {
+  margin-top: 12px;
+}
+
+.hfs-promo-mini,
+.hfs-black-friday-panel {
+  background: #f5ebd8;
+  border-left: 5px solid var(--gold);
+  color: var(--ink);
+  padding: 25px 28px;
+}
+
+.hfs-promo-mini {
+  margin-top: 30px;
+  width: 100%;
+}
+
+[data-offer-until][hidden] {
+  display: none !important;
+}
+
+.hfs-promo-label {
+  display: block;
+  color: #79591f;
+  font-weight: 800;
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  margin-bottom: 12px;
+}
+
+.hfs-promo-mini h3 {
+  margin-bottom: 10px;
+  font: 500 1.5rem var(--serif);
+}
+
+.hfs-promo-mini p {
+  margin-bottom: 12px;
+}
+
+.hfs-promo-mini a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--navy);
+}
+
+/* ATLAS BRIDGE */
+
+.hfs-atlas {
+  padding-top: 60px;
+  padding-bottom: 95px;
+}
+
+.hfs-atlas-head {
+  border-top: 1px solid var(--line);
+  padding-top: 50px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 34px;
+}
+
+.hfs-atlas-head h2 {
+  max-width: 800px;
+}
+
+.hfs-atlas-handwriting {
+  flex-shrink: 0;
+  color: var(--green);
+  font: 500 clamp(1.7rem, 3vw, 2.6rem) var(--script);
+  line-height: .9;
+  transform: rotate(-6deg);
+}
+
+.hfs-atlas-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, .85fr);
+  gap: clamp(30px, 5vw, 80px);
+  align-items: start;
+}
+
+.hfs-atlas-text {
+  max-width: 770px;
+  font-size: 1.04rem;
+  line-height: 1.85;
+}
+
+.hfs-atlas-text p {
+  margin-bottom: 20px;
+}
+
+.hfs-atlas-card {
+  padding: clamp(30px, 4vw, 50px);
+  background: var(--navy-deep);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.hfs-atlas-kicker {
+  color: var(--gold-light);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .76rem;
+  font-weight: 700;
+}
+
+.hfs-atlas-card h3 {
+  font: 500 1.9rem var(--serif);
+  margin: 0;
+}
+
+.hfs-atlas-card p {
+  margin: 3px 0 12px;
+  line-height: 1.7;
+}
+
+.hfs-atlas-card a {
+  color: #f3d794;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+/* PROPERTY PAGE */
+
+.hfs-property-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(30px, 6vw, 100px);
+  padding-top: 85px;
+  padding-bottom: 65px;
+}
+
+.hfs-property-intro > div:last-child {
+  font-size: 1.07rem;
+  line-height: 1.85;
+}
+
+.hfs-property-provider {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 10px;
+  padding-bottom: 40px;
+}
+
+.hfs-property-provider-copy {
+  padding: clamp(30px, 5vw, 65px);
+  background: var(--navy);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.hfs-property-provider-copy h2 {
+  color: white;
+}
+
+.hfs-property-provider-copy .button {
+  margin: 14px 0 22px;
+}
+
+.hfs-small-note {
+  font-size: .81rem;
+  line-height: 1.7;
+  opacity: .82;
+}
+
+/* BLACK FRIDAY */
+
+.hfs-black-friday-wrap {
+  padding-top: 10px;
+  padding-bottom: 45px;
+}
+
+.hfs-black-friday-panel {
+  padding: clamp(30px, 5vw, 55px);
+}
+
+.hfs-black-friday-panel p {
+  max-width: 850px;
+}
+
+.hfs-black-friday-panel .button {
+  margin-top: 14px;
+}
+
+/* OVERSEAS FINANCIAL PLANNING */
+
+.hfs-property-questions {
+  padding-top: 65px;
+  padding-bottom: 90px;
+}
+
+.hfs-property-questions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 35px 0 50px;
+}
+
+.hfs-property-questions-grid article {
+  padding: 30px;
+  background: var(--cream);
+  border-top: 4px solid var(--gold);
+}
+
+.hfs-property-questions-grid span {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.hfs-property-questions-grid h3 {
+  margin: 13px 0;
+  font: 500 1.5rem var(--serif);
+}
+
+.hfs-property-cta {
+  padding: clamp(30px, 4vw, 52px);
+  background: var(--navy-deep);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.hfs-property-cta h3 {
+  font: 500 1.85rem var(--serif);
+  margin-bottom: 12px;
+}
+
+.hfs-property-cta p {
+  margin-bottom: 0;
+}
+
+.hfs-property-cta .button {
+  flex-shrink: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+  .hfs-property-feature,
+  .hfs-atlas-layout,
+  .hfs-property-intro,
+  .hfs-property-provider {
+    grid-template-columns: 1fr;
+  }
+
+  .hfs-property-feature-image,
+  .hfs-property-provider-image {
+    min-height: 290px;
+  }
+
+  .hfs-atlas-head {
+    align-items: start;
+  }
+
+  .hfs-property-questions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hfs-property-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 580px) {
+  .hfs-atlas-handwriting {
+    display: none;
+  }
+
+  .hfs-property-feature-copy {
+    padding: 32px 25px;
+  }
+
+  .hfs-property-feature-copy .button {
+    width: 100%;
+  }
+
+  .hfs-property-questions {
+    padding-top: 40px;
+    padding-bottom: 60px;
+  }
+}
+
+
