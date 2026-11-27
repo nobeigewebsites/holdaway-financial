@@ -1,33 +1,79 @@
 
- // ================================
- // MOBILE MENU
- // ================================
+/* ===================================
+   OVERSEAS PROPERTY NAVIGATION
+=================================== */
+
+const propertyPage = "overseas-property.html";
+
+document.querySelectorAll(
+  ".main-nav, .footer-main-links"
+).forEach(nav => {
+
+  if (nav.querySelector(`a[href="${propertyPage}"]`)) {
+    return;
+  }
+
+  const link = document.createElement("a");
+
+  link.href = propertyPage;
+  link.textContent = "Overseas Property";
+
+  if (
+    window.location.pathname.endsWith(propertyPage) &&
+    nav.classList.contains("main-nav")
+  ) {
+    link.classList.add("active");
+    link.setAttribute("aria-current", "page");
+  }
+
+  const services = nav.querySelector(
+    'a[href="services.html"]'
+  );
+
+  if (services) {
+    services.insertAdjacentElement("afterend", link);
+  } else {
+    nav.appendChild(link);
+  }
+
+});
+
+/* ===================================
+   MOBILE MENU
+=================================== */
 
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector(".main-nav");
 
 if (menuToggle && mainNav) {
+
   menuToggle.addEventListener("click", () => {
+
     const isOpen = mainNav.classList.toggle("open");
 
     menuToggle.setAttribute(
       "aria-expanded",
       isOpen ? "true" : "false"
     );
+
   });
 
-  // Close menu after clicking a link
   mainNav.querySelectorAll("a").forEach(link => {
+
     link.addEventListener("click", () => {
+
       mainNav.classList.remove("open");
       menuToggle.setAttribute("aria-expanded", "false");
+
     });
+
   });
+
 }
 
-// ================================
-// FOOTER YEAR
-// ================================
+/* ===================================
+   FOOTER YEAR
+=================================== */
 
 const year = document.getElementById("current-year");
 
@@ -35,13 +81,12 @@ if (year) {
   year.textContent = new Date().getFullYear();
 }
 
-// ================================
-// TIME-LIMITED BLACK FRIDAY OFFER
-// ================================
-// Visible 27–30 November 2026 only.
-// Dates are calculated using UK local time.
+/* ===================================
+   BLACK FRIDAY PROPERTY OFFER
+=================================== */
 
 try {
+
   const parts = new Intl.DateTimeFormat("en-GB", {
     timeZone: "Europe/London",
     year: "numeric",
@@ -58,7 +103,10 @@ try {
     datePart("day")
   );
 
-  document.querySelectorAll("[data-offer-until]").forEach(offer => {
+  document.querySelectorAll(
+    "[data-offer-until]"
+  ).forEach(offer => {
+
     const expires = Number(
       offer.dataset.offerUntil.replaceAll("-", "")
     );
@@ -67,7 +115,9 @@ try {
       today >= 20261127 &&
       today <= expires
     );
+
   });
+
 } catch (error) {
-  // Keep promotion hidden if date checking fails.
+  // Promotions remain hidden if date checking fails.
 }
