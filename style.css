@@ -5605,3 +5605,99 @@ h2 {
 }
 
 
+/* ===================================
+   NAVIGATION — OVERSEAS PROPERTY
+=================================== */
+
+@media (min-width: 1001px) {
+
+  .header-inner {
+    gap: 18px;
+  }
+
+  .brand {
+    width: 195px;
+  }
+
+  .main-nav {
+    gap: clamp(9px, 1.1vw, 18px);
+  }
+
+  .main-nav a {
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 1001px) and (max-width: 1300px) {
+  .header-button {
+    display: none;
+  }
+}
+
+/* Switch to mobile menu earlier */
+
+@media (min-width: 781px) and (max-width: 1000px) {
+
+  .header-inner {
+    min-height: 75px;
+    padding: 8px 18px;
+  }
+
+  .brand {
+    width: 180px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    margin-left: auto;
+    width: 44px;
+    height: 44px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background: white;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    background: var(--navy-deep);
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .main-nav a {
+    padding: 15px 22px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .main-nav a::after {
+    display: none;
+  }
+
+  .header-button {
+    display: none;
+  }
+}
+
+
+
