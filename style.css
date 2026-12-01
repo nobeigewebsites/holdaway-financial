@@ -5701,3 +5701,908 @@ h2 {
 
 
 
+:root {
+  --font-serif: var(--serif);
+  --font-sans: var(--sans);
+  --font-script: var(--script);
+}
+
+/* =====================================================
+   DECEMBER 2026 — PAGE COMPATIBILITY & ACCESSIBILITY
+   Retains existing colours, spacing and editorial style
+   ===================================================== */
+
+/* Keyboard navigation and reduced-motion preferences */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold-light);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ==========================================
+   REGULATORY FOOTER
+========================================== */
+
+.footer-credentials {
+  margin-top: 28px;
+}
+
+.footer-credential-title {
+  margin-bottom: 6px;
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.footer-credentials > p:not(.footer-credential-title) {
+  margin-bottom: 5px;
+  color: rgba(255,255,255,.82);
+  font-size: .85rem;
+}
+
+.footer-regulatory {
+  max-width: 800px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,.13);
+}
+
+.footer-regulatory p {
+  margin: 0 0 8px;
+  color: rgba(255,255,255,.7);
+  font-size: .76rem;
+  line-height: 1.65;
+}
+
+
+/* ==========================================
+   SERVICES — SECTION NUMBERING
+========================================== */
+
+.service-detail-number {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--gold);
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+
+/* ==========================================
+   SERVICES — ALTERNATING LAYOUT
+========================================== */
+
+@media (min-width: 761px) {
+
+  .service-detail-reverse .service-detail-image {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .service-detail-reverse .service-detail-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+}
+
+
+/* ==========================================
+   SERVICES — AUDIENCE CARDS
+========================================== */
+
+.service-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.service-audience-card {
+  position: relative;
+  min-width: 0;
+  min-height: 350px;
+  overflow: hidden;
+}
+
+.service-audience-card > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-audience-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(0,31,52,.88),
+    rgba(0,31,52,.08) 75%
+  );
+}
+
+.service-audience-content {
+  position: absolute;
+  right: 25px;
+  bottom: 22px;
+  left: 25px;
+  color: var(--white);
+}
+
+.service-audience-content h3 {
+  color: var(--white);
+  font: 500 clamp(1.8rem, 3vw, 2.6rem) var(--serif);
+}
+
+.service-audience-content p {
+  margin-bottom: 0;
+  color: rgba(255,255,255,.9);
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   SHARED INTRODUCTION NOTES
+========================================== */
+
+.services-intro-note,
+.insights-intro-note,
+.fees-intro-note,
+.resources-intro-note {
+  margin-top: 25px;
+  color: var(--green);
+  font: 500 clamp(2.2rem, 4vw, 3.5rem) var(--script);
+  line-height: .95;
+}
+
+.services-intro-note img,
+.insights-intro-note img,
+.fees-intro-note img,
+.resources-intro-note img {
+  width: 110px;
+  margin: 18px auto 0;
+}
+
+
+/* ==========================================
+   SERVICES — PROCESS
+========================================== */
+
+.services-process-heading h2 {
+  color: var(--navy);
+  font-size: clamp(2.6rem, 4vw, 4rem);
+}
+
+.services-process-grid article {
+  min-width: 0;
+  padding: 0 25px;
+  border-left: 1px solid var(--line);
+}
+
+.services-process-grid article:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.services-process-grid article > span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--gold);
+  font: 500 2.8rem var(--serif);
+}
+
+.services-process-grid article h3 {
+  color: var(--navy);
+  font: 500 1.5rem var(--serif);
+}
+
+.services-process-grid article p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+
+/* ==========================================
+   SHARED IMAGE CALL-TO-ACTION SECTIONS
+========================================== */
+
+.services-cta,
+.fees-cta,
+.insights-cta {
+  position: relative;
+  isolation: isolate;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 85px max(6vw, 30px);
+  background: var(--navy-deep);
+  overflow: hidden;
+  text-align: left;
+}
+
+.services-cta-image,
+.fees-cta-image,
+.insights-cta-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.services-cta-image img,
+.fees-cta-image img,
+.insights-cta-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.services-cta-overlay,
+.fees-cta-overlay,
+.insights-cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0,31,52,.97),
+    rgba(0,45,73,.78) 62%,
+    rgba(0,31,52,.5)
+  );
+}
+
+.services-cta-content,
+.fees-cta-content,
+.insights-cta-content {
+  position: relative;
+  z-index: 1;
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  text-align: left;
+}
+
+.services-cta-content h2,
+.fees-cta-content h2,
+.insights-cta-content h2 {
+  max-width: 750px;
+  color: var(--white);
+  font: 500 clamp(2.6rem, 5vw, 4.8rem)/1.06 var(--serif);
+}
+
+.services-cta-content p:not(.eyebrow),
+.fees-cta-content p:not(.eyebrow),
+.insights-cta-content p:not(.eyebrow) {
+  max-width: 680px;
+  margin: 0 0 30px;
+  color: rgba(255,255,255,.88);
+  line-height: 1.8;
+}
+
+.services-cta-script,
+.fees-cta-script,
+.insights-cta-script {
+  position: absolute;
+  right: 6%;
+  bottom: 50px;
+  z-index: 1;
+  color: var(--gold-light);
+  font: 500 clamp(2.4rem, 4vw, 4rem)/.95 var(--script);
+  transform: rotate(-4deg);
+  pointer-events: none;
+}
+
+
+/* ==========================================
+   INSIGHTS — ARTICLE CARDS
+========================================== */
+
+.insight-card-image {
+  display: block;
+  margin: -34px -34px 24px;
+  overflow: hidden;
+}
+
+.insight-card-image img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.insight-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.insight-category {
+  color: var(--green);
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.insight-card-content > .text-link {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+
+/* ==========================================
+   INSIGHTS — QUOTE SECTION
+========================================== */
+
+.insights-quote-inner {
+  position: relative;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.insights-quote-map {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: min(320px, 35%);
+  opacity: .12;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.insights-quote-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.insights-quote-script {
+  margin-top: 25px;
+  color: var(--white);
+  font: 500 clamp(2.4rem, 4vw, 3.5rem)/.95 var(--script);
+}
+
+
+/* ==========================================
+   INSIGHTS & RESOURCES — EXTRA PANELS
+========================================== */
+
+.insights-guides,
+.resources-advice {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.4fr)
+    minmax(0, .6fr);
+  gap: 60px;
+  align-items: center;
+}
+
+.insights-guides-art,
+.resources-advice-art {
+  text-align: center;
+  color: var(--green);
+  font: 500 clamp(2.5rem, 5vw, 4.1rem)/.95 var(--script);
+}
+
+.insights-guides-art img,
+.resources-advice-art img {
+  width: 140px;
+  margin: 15px auto 0;
+}
+
+
+/* ==========================================
+   RESOURCES — SOURCE IDENTIFIERS
+========================================== */
+
+.resource-label {
+  color: var(--green);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+
+/* ==========================================
+   RESOURCES — NOTICE SECTION
+========================================== */
+
+.resources-notice {
+  position: relative;
+  overflow: hidden;
+  margin: 35px auto;
+}
+
+.resources-notice-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.resources-notice-map {
+  position: absolute;
+  right: -25px;
+  bottom: -75px;
+  width: 260px;
+  opacity: .13;
+  pointer-events: none;
+}
+
+.resources-notice-script {
+  color: var(--navy);
+  font: 500 2.7rem/.95 var(--script);
+}
+
+
+/* ==========================================
+   FEES — STAGE HEADINGS
+========================================== */
+
+.fees-stage-heading,
+.additional-work-heading,
+.support-fees-heading {
+  max-width: 850px;
+}
+
+.fees-stage-number {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--gold);
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+
+/* ==========================================
+   FEES — WHAT'S INCLUDED
+========================================== */
+
+.fees-includes {
+  margin-top: 35px;
+  padding: clamp(30px, 4vw, 50px);
+  background: var(--cream);
+  border-top: 4px solid var(--gold);
+}
+
+.fees-includes h3,
+.implementation-includes h3 {
+  color: var(--navy);
+  font: 500 1.8rem var(--serif);
+}
+
+.fees-includes ul,
+.implementation-includes ul,
+.transparency-list {
+  padding-left: 24px;
+  line-height: 1.8;
+}
+
+
+/* ==========================================
+   FEES — FIXED PRICE CARDS
+========================================== */
+
+.fee-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.fee-card-label {
+  display: block;
+  margin-bottom: 25px;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.fee-card > strong {
+  color: var(--navy);
+  font: 600 1.5rem var(--serif);
+}
+
+
+/* ==========================================
+   FEES — TOTAL COSTS
+========================================== */
+
+.fee-total-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 25px;
+  background: var(--navy-deep);
+}
+
+.fee-total-panel > div {
+  padding: 35px;
+  color: var(--white);
+}
+
+.fee-total-panel h3 {
+  color: var(--white);
+  font: 500 1.65rem var(--serif);
+}
+
+.fee-total {
+  color: var(--gold-light);
+  font: 500 clamp(1.6rem, 3vw, 2.8rem) var(--serif);
+}
+
+
+/* ==========================================
+   FEES — YEARLY REVIEW
+========================================== */
+
+.yearly-review {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.4fr)
+    minmax(0, .6fr);
+  gap: 55px;
+  align-items: center;
+}
+
+.yearly-review-pricing {
+  padding: 25px 30px;
+  background: var(--cream);
+  border-top: 4px solid var(--gold);
+}
+
+.yearly-review-pricing > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.yearly-review-pricing > div:last-child {
+  border-bottom: 0;
+}
+
+.yearly-review-pricing strong {
+  color: var(--navy);
+}
+
+
+/* ==========================================
+   FEES — HOURLY RATES
+========================================== */
+
+.hourly-rates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.hourly-rate {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 25px;
+  background: var(--cream);
+  border-top: 3px solid var(--gold);
+}
+
+.hourly-rate strong {
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.fees-emphasis {
+  margin-top: 25px;
+  color: var(--muted);
+}
+
+
+/* ==========================================
+   FEES — MONTHLY SUPPORT TABLE
+========================================== */
+
+.support-fee-table {
+  margin-top: 32px;
+  border: 1px solid var(--line);
+}
+
+.support-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 12px;
+  padding: 18px 24px;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.support-row:last-child {
+  border-bottom: 0;
+}
+
+.support-row-head {
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 700;
+}
+
+
+/* ==========================================
+   FEES — IMPLEMENTATION
+========================================== */
+
+.implementation-fees {
+  padding: 90px max(6vw, 30px);
+  background: var(--navy-deep);
+  color: var(--white);
+}
+
+.implementation-fees-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.3fr)
+    minmax(0, .7fr);
+  gap: 65px;
+  align-items: center;
+}
+
+.implementation-fees h2,
+.implementation-includes h3 {
+  color: var(--white);
+}
+
+.implementation-includes {
+  padding: 35px;
+  border-top: 4px solid var(--gold);
+  background: rgba(255,255,255,.08);
+}
+
+
+/* ==========================================
+   FEES — TRANSPARENCY
+========================================== */
+
+.transparency-section {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.35fr)
+    minmax(0, .65fr);
+  align-items: center;
+  gap: 55px;
+}
+
+.transparency-script {
+  color: var(--green);
+  font: 500 clamp(2.4rem, 4vw, 4rem)/.95 var(--script);
+  text-align: center;
+}
+
+.transparency-script img {
+  width: 110px;
+  margin: 18px auto 0;
+}
+
+
+/* ==========================================
+   FEES — CLIENT REVIEWS
+========================================== */
+
+.fees-reviews {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  background: var(--cream);
+}
+
+.fees-review-copy {
+  padding: 32px;
+  background: var(--white);
+  border-top: 4px solid var(--gold);
+}
+
+.fees-review-copy blockquote {
+  margin: 0 0 25px;
+  color: var(--navy);
+  font: 500 clamp(1.3rem, 2.4vw, 2rem)/1.4 var(--serif);
+}
+
+.fees-review-action {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+
+/* ==========================================
+   SMALL LAPTOP NAVIGATION
+========================================== */
+
+@media (min-width: 1001px) and (max-width: 1150px) {
+
+  .header-inner {
+    min-height: 75px;
+    padding: 8px 18px;
+  }
+
+  .brand {
+    width: 180px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    margin-left: auto;
+    width: 44px;
+    height: 44px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background: white;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    background: var(--navy-deep);
+    box-shadow: 0 10px 25px rgba(0,0,0,.22);
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .main-nav a {
+    padding: 15px 22px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    font-size: .88rem;
+  }
+
+  .main-nav a::after {
+    display: none;
+  }
+
+  .header-button {
+    display: none;
+  }
+
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .fee-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-audience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-process-grid article:nth-child(3) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 760px) {
+
+  .service-detail-reverse .service-detail-image,
+  .service-detail-reverse .service-detail-copy {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .service-audience-card {
+    min-height: 300px;
+  }
+
+  .service-audience-grid,
+  .insights-guides,
+  .resources-advice,
+  .yearly-review,
+  .implementation-fees-inner,
+  .transparency-section,
+  .fees-reviews {
+    grid-template-columns: 1fr;
+  }
+
+  .services-process-grid article,
+  .services-process-grid article:first-child,
+  .services-process-grid article:nth-child(3) {
+    padding: 20px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .services-process-grid article:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .services-cta,
+  .fees-cta,
+  .insights-cta {
+    min-height: 350px;
+    padding: 70px 22px;
+  }
+
+  .services-cta-script,
+  .fees-cta-script,
+  .insights-cta-script {
+    display: none;
+  }
+
+  .fee-cards-grid,
+  .fee-total-panel,
+  .hourly-rates-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hourly-rate {
+    flex-wrap: wrap;
+  }
+
+  .support-row {
+    padding: 16px 12px;
+    font-size: .84rem;
+  }
+
+  .fee-total-panel > div {
+    padding: 28px;
+  }
+
+  .implementation-fees {
+    padding: 70px 22px;
+  }
+
+  .insight-card-image {
+    margin: -34px -34px 24px;
+  }
+
+}
+
