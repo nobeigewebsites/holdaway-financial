@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://expatfinancialplans.com/</loc>
@@ -68,6 +69,22 @@
 
   <url>
     <loc>https://expatfinancialplans.com/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://expatfinancialplans.com/privacy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://expatfinancialplans.com/cookies.html</loc>
+  </url>
+
+  <url>
+    <loc>https://expatfinancialplans.com/terms.html</loc>
+  </url>
+
+  <url>
+    <loc>https://expatfinancialplans.com/disclaimer.html</loc>
   </url>
 
 </urlset>
