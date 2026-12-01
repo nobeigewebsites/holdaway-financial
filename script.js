@@ -1,180 +1,232 @@
 
-/* ===================================
-   OVERSEAS PROPERTY NAVIGATION
-=================================== */
+/* ==========================================
+   HOLDAWAY FINANCIAL SERVICES
+   WEBSITE JAVASCRIPT
+========================================== */
 
-const propertyPage = "overseas-property.html";
+(() => {
+  "use strict";
 
-document.querySelectorAll(
-  ".main-nav, .footer-main-links"
-).forEach(nav => {
 
-  if (nav.querySelector(`a[href="${propertyPage}"]`)) {
-    return;
-  }
+  /* ===================================
+     ADDITIONAL NAVIGATION LINKS
+  =================================== */
 
-  const link = document.createElement("a");
+  const additionalLinks = [
+    {
+      href: "life-planning.html",
+      label: "Life Planning",
+      header: true,
+      footer: true
+    },
+    {
+      href: "overseas-property.html",
+      label: "Overseas Property",
+      header: true,
+      footer: true
+    },
+    {
+      href: "professional-partners.html",
+      label: "Connections",
+      header: false,
+      footer: true
+    }
+  ];
 
-  link.href = propertyPage;
-  link.textContent = "Overseas Property";
+  const currentPage = window.location.pathname
+    .split("/")
+    .pop()
+    .toLowerCase();
 
-  if (
-    window.location.pathname.endsWith(propertyPage) &&
-    nav.classList.contains("main-nav")
-  ) {
-    link.classList.add("active");
-    link.setAttribute("aria-current", "page");
-  }
 
-  const services = nav.querySelector(
-    'a[href="services.html"]'
-  );
+  document.querySelectorAll(
+    ".main-nav, .footer-main-links"
+  ).forEach(nav => {
 
-  if (services) {
-    services.insertAdjacentElement("afterend", link);
-  } else {
-    nav.appendChild(link);
-  }
+    const isHeader = nav.classList.contains("main-nav");
 
-});
-
-/* ===================================
-   MOBILE MENU
-=================================== */
-
-const menuToggle = document.querySelector(".menu-toggle");
-const mainNav = document.querySelector(".main-nav");
-
-if (menuToggle && mainNav) {
-
-  menuToggle.addEventListener("click", () => {
-
-    const isOpen = mainNav.classList.toggle("open");
-
-    menuToggle.setAttribute(
-      "aria-expanded",
-      isOpen ? "true" : "false"
+    let insertAfter = nav.querySelector(
+      'a[href="services.html"]'
     );
 
-  });
 
-  mainNav.querySelectorAll("a").forEach(link => {
+    additionalLinks.forEach(({ href, label, header, footer }) => {
 
-    link.addEventListener("click", () => {
+      if (isHeader && !header) {
+        return;
+      }
 
-      mainNav.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
+      if (!isHeader && !footer) {
+        return;
+      }
+
+
+      /* Prevent duplicate navigation links */
+
+      let link = nav.querySelector(
+        `a[href="${href}"]`
+      );
+
+
+      if (!link) {
+
+        link = document.createElement("a");
+
+        link.href = href;
+        link.textContent = label;
+
+
+        /* Insert links after Services */
+
+        if (insertAfter) {
+
+          insertAfter.insertAdjacentElement(
+            "afterend",
+            link
+          );
+
+        } else {
+
+          nav.appendChild(link);
+
+        }
+
+      }
+
+
+      /* Highlight the current page */
+
+      if (currentPage === href) {
+
+        link.setAttribute(
+          "aria-current",
+          "page"
+        );
+
+        if (isHeader) {
+          link.classList.add("active");
+        }
+
+      }
+
+
+      /* Keep additional links in order */
+
+      insertAfter = link;
 
     });
 
   });
 
-}
 
-/* ===================================
-   FOOTER YEAR
-=================================== */
 
-const year = document.getElementById("current-year");
+  /* ===================================
+     MOBILE NAVIGATION
+  =================================== */
 
-if (year) {
-  year.textContent = new Date().getFullYear();
-}
-
-/* ===================================
-   BLACK FRIDAY PROPERTY OFFER
-=================================== */
-
-try {
-
-  const parts = new Intl.DateTimeFormat("en-GB", {
-    timeZone: "Europe/London",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit"
-  }).formatToParts(new Date());
-
-  const datePart = type =>
-    parts.find(part => part.type === type)?.value || "00";
-
-  const today = Number(
-    datePart("year") +
-    datePart("month") +
-    datePart("day")
+  const menuToggle = document.querySelector(
+    ".menu-toggle"
   );
 
-  document.querySelectorAll(
-    "[data-offer-until]"
-  ).forEach(offer => {
+  const mainNav = document.querySelector(
+    ".main-nav"
+  );
 
-    const expires = Number(
-      offer.dataset.offerUntil.replaceAll("-", "")
+
+  if (menuToggle && mainNav) {
+
+
+    /* Open or close the menu */
+
+    const setMenuOpen = (open) => {
+
+      mainNav.classList.toggle(
+        "open",
+        open
+      );
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        String(open)
+      );
+
+      menuToggle.setAttribute(
+        "aria-label",
+        open
+          ? "Close navigation"
+          : "Open navigation"
+      );
+
+    };
+
+
+    /* Toggle the menu */
+
+    menuToggle.addEventListener(
+      "click",
+      () => {
+
+        const isOpen = mainNav.classList.contains(
+          "open"
+        );
+
+        setMenuOpen(!isOpen);
+
+      }
     );
 
-    offer.hidden = !(
-      today >= 20261127 &&
-      today <= expires
+
+    /* Close menu when any navigation link is clicked */
+
+    mainNav.addEventListener(
+      "click",
+      (event) => {
+
+        if (event.target.closest("a")) {
+          setMenuOpen(false);
+        }
+
+      }
     );
 
-  });
 
-} catch (error) {
-  // Promotions remain hidden if date checking fails.
-}
+    /* Close menu using the Escape key */
 
+    document.addEventListener(
+      "keydown",
+      (event) => {
 
-/* ===================================
-   NEW LIFE PLANNING & CONNECTIONS LINKS
-=================================== */
+        if (
+          event.key === "Escape" &&
+          mainNav.classList.contains("open")
+        ) {
 
-[
-  {
-    href: "life-planning.html",
-    label: "Life Planning",
-    header: true
-  },
-  {
-    href: "professional-partners.html",
-    label: "Connections",
-    header: false
+          setMenuOpen(false);
+
+          menuToggle.focus();
+
+        }
+
+      }
+    );
+
   }
-].forEach(({ href, label, header }) => {
-
-  const selectors = header
-    ? ".main-nav, .footer-main-links"
-    : ".footer-main-links";
-
-  document.querySelectorAll(selectors).forEach(nav => {
-
-    if (nav.querySelector(`a[href="${href}"]`)) {
-      return;
-    }
-
-    const a = document.createElement("a");
-
-    a.href = href;
-    a.textContent = label;
-
-    if (
-      window.location.pathname.endsWith(href) &&
-      nav.classList.contains("main-nav")
-    ) {
-      a.classList.add("active");
-      a.setAttribute("aria-current", "page");
-    }
-
-    const after = nav.querySelector(
-      'a[href="services.html"]'
-    );
-
-    if (after) {
-      after.insertAdjacentElement("afterend", a);
-    } else {
-      nav.appendChild(a);
-    }
-
-  });
-
-});
 
 
+
+  /* ===================================
+     AUTOMATIC COPYRIGHT YEAR
+  =================================== */
+
+  const yearElement = document.getElementById(
+    "current-year"
+  );
+
+  if (yearElement) {
+
+    yearElement.textContent =
+      new Date().getFullYear();
+
+  }
+
+})();
