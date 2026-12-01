@@ -121,3 +121,60 @@ try {
 } catch (error) {
   // Promotions remain hidden if date checking fails.
 }
+
+
+/* ===================================
+   NEW LIFE PLANNING & CONNECTIONS LINKS
+=================================== */
+
+[
+  {
+    href: "life-planning.html",
+    label: "Life Planning",
+    header: true
+  },
+  {
+    href: "professional-partners.html",
+    label: "Connections",
+    header: false
+  }
+].forEach(({ href, label, header }) => {
+
+  const selectors = header
+    ? ".main-nav, .footer-main-links"
+    : ".footer-main-links";
+
+  document.querySelectorAll(selectors).forEach(nav => {
+
+    if (nav.querySelector(`a[href="${href}"]`)) {
+      return;
+    }
+
+    const a = document.createElement("a");
+
+    a.href = href;
+    a.textContent = label;
+
+    if (
+      window.location.pathname.endsWith(href) &&
+      nav.classList.contains("main-nav")
+    ) {
+      a.classList.add("active");
+      a.setAttribute("aria-current", "page");
+    }
+
+    const after = nav.querySelector(
+      'a[href="services.html"]'
+    );
+
+    if (after) {
+      after.insertAdjacentElement("afterend", a);
+    } else {
+      nav.appendChild(a);
+    }
+
+  });
+
+});
+
+
