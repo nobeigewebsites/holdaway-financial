@@ -19,13 +19,139 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* =========================================
+       OVERSEAS PROPERTY PAGE REFINEMENTS
+    ========================================= */
+
+    .hfs-property-intro > div,
+    .hfs-property-provider-copy,
+    .hfs-property-questions,
+    .hfs-property-cta > div {
+      min-width: 0;
+    }
+
+    .hfs-property-provider-image {
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .hfs-property-provider-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hfs-property-questions-grid {
+      align-items: stretch;
+    }
+
+    .hfs-property-questions-grid article {
+      min-width: 0;
+      height: 100%;
+    }
+
+    .hfs-property-questions-grid article h3,
+    .hfs-property-questions-grid article p {
+      overflow-wrap: break-word;
+    }
+
+    .hfs-property-provider-copy .button {
+      max-width: 100%;
+      text-align: center;
+    }
+
+    .hfs-small-note {
+      line-height: 1.65;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+
+      .hfs-property-questions-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hfs-property-cta {
+        gap: 22px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =========================================
        HEADER
-  =================================== -->
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -80,9 +206,10 @@
 
   <main>
 
-    <!-- ===================================
+    <!-- =========================================
          HERO
-    =================================== -->
+    ========================================= -->
+
     <section class="inner-hero">
 
       <img
@@ -128,9 +255,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTRODUCTION
-    =================================== -->
+    ========================================= -->
+
     <section class="hfs-property-intro section">
 
       <div>
@@ -178,9 +306,10 @@
     </section>
 
 
-    <!-- ===================================
-         PROPERTY HOTSPOTS
-    =================================== -->
+    <!-- =========================================
+         INDEPENDENT PROPERTY PROVIDER
+    ========================================= -->
+
     <section
       class="hfs-property-provider section"
       aria-labelledby="hfs-provider-heading"
@@ -200,7 +329,7 @@
       <div class="hfs-property-provider-copy">
 
         <p class="eyebrow eyebrow-light">
-          Third-party property resource
+          Independent third-party property resource
         </p>
 
         <h2 id="hfs-provider-heading">
@@ -255,9 +384,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          FINANCIAL CONSIDERATIONS
-    =================================== -->
+    ========================================= -->
+
     <section class="hfs-property-questions section">
 
       <p class="eyebrow">
@@ -280,11 +410,10 @@
       <div class="hfs-property-questions-grid">
 
         <!-- COSTS AND CURRENCY -->
+
         <article>
 
-          <span>
-            01
-          </span>
+          <span>01</span>
 
           <h3>
             Costs &amp; currency
@@ -309,11 +438,10 @@
 
 
         <!-- LEGAL AND RESIDENCY -->
+
         <article>
 
-          <span>
-            02
-          </span>
+          <span>02</span>
 
           <h3>
             Legal &amp; residency
@@ -336,11 +464,10 @@
 
 
         <!-- FINANCIAL FUTURE -->
+
         <article>
 
-          <span>
-            03
-          </span>
+          <span>03</span>
 
           <h3>
             Your financial future
@@ -366,9 +493,10 @@
       </div>
 
 
-      <!-- ===================================
+      <!-- =========================================
            CONSULTATION CTA
-      =================================== -->
+      ========================================= -->
+
       <div class="hfs-property-cta">
 
         <div>
@@ -397,9 +525,10 @@
       </div>
 
 
-      <!-- ===================================
+      <!-- =========================================
            ADDITIONAL READING
-      =================================== -->
+      ========================================= -->
+
       <p>
         If your plans involve living or
         retiring overseas, you may also
@@ -407,9 +536,7 @@
         <a
           href="expat-financial-planning.html"
           class="text-link"
-        >
-          Expat Financial Planning article
-        </a>
+        >Expat Financial Planning article</a>
         helpful.
       </p>
 
@@ -422,9 +549,10 @@
       </p>
 
 
-      <!-- ===================================
+      <!-- =========================================
            IMPORTANT INFORMATION
-      =================================== -->
+      ========================================= -->
+
       <p class="hfs-small-note">
         General information only.
         This page is not a recommendation
@@ -442,9 +570,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -458,12 +587,10 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
         <p>
@@ -488,6 +615,12 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a
+            href="overseas-property.html"
+            aria-current="page"
+          >Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
@@ -544,9 +677,9 @@
             </p>
 
             <p>
-              Full regulatory details
-              and registration numbers
-              are available on request.
+              Full regulatory details and
+              registration numbers are
+              available on request.
             </p>
 
           </div>
