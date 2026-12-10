@@ -19,13 +19,166 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* =========================================
+       PORTFOLIO RESCUE REFINEMENTS
+    ========================================= */
+
+    .article-hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .article-body,
+    .article-section,
+    .article-planning-copy {
+      min-width: 0;
+    }
+
+    .article-body p,
+    .article-body h2,
+    .article-body h3 {
+      overflow-wrap: break-word;
+    }
+
+    .article-numbers {
+      align-items: stretch;
+    }
+
+    .article-number-item {
+      min-width: 0;
+    }
+
+    .article-number-item strong {
+      display: block;
+      white-space: nowrap;
+    }
+
+    .article-comparison {
+      align-items: center;
+    }
+
+    .article-comparison-before,
+    .article-comparison-after {
+      min-width: 0;
+    }
+
+    .article-comparison-before strong,
+    .article-comparison-after strong {
+      display: block;
+      white-space: nowrap;
+    }
+
+    .article-planning-questions span {
+      border-color: rgba(184, 149, 96, .35);
+    }
+
+    .article-result-number {
+      display: block;
+      max-width: 100%;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .article-case-note {
+      line-height: 1.7;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .article-numbers {
+        gap: 16px;
+      }
+
+      .article-number-item strong {
+        font-size: clamp(1.8rem, 7vw, 3rem);
+      }
+
+      .article-comparison-before strong,
+      .article-comparison-after strong {
+        font-size: clamp(1.8rem, 7vw, 3rem);
+      }
+
+      .article-result-number {
+        font-size: clamp(2.5rem, 10vw, 4.5rem);
+      }
+
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =========================================
        HEADER
-  =================================== -->
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -77,12 +230,12 @@
 
   </header>
 
-
   <main>
 
-    <!-- ===================================
+    <!-- =========================================
          ARTICLE HERO
-    =================================== -->
+    ========================================= -->
+
     <section class="article-hero">
 
       <img
@@ -136,9 +289,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTRODUCTION
-    =================================== -->
+    ========================================= -->
+
     <section class="article-intro section">
 
       <div class="article-intro-main">
@@ -187,14 +341,15 @@
     </section>
 
 
-    <!-- ===================================
-         ARTICLE BODY
-    =================================== -->
+    <!-- =========================================
+         MAIN ARTICLE
+    ========================================= -->
+
     <article class="article-body">
 
-      <!-- ===================================
-           THE STARTING POINT
-      =================================== -->
+
+      <!-- THE STARTING POINT -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -254,16 +409,13 @@
       </section>
 
 
-      <!-- ===================================
-           KEY FIGURES
-      =================================== -->
+      <!-- KEY FIGURES -->
+
       <section class="article-numbers">
 
         <div class="article-number-item">
 
-          <strong>
-            £720k
-          </strong>
+          <strong>£720k</strong>
 
           <span>
             Approximate amount originally
@@ -272,12 +424,9 @@
 
         </div>
 
-
         <div class="article-number-item">
 
-          <strong>
-            6 years
-          </strong>
+          <strong>6 years</strong>
 
           <span>
             Without the underlying portfolio
@@ -286,12 +435,9 @@
 
         </div>
 
-
         <div class="article-number-item">
 
-          <strong>
-            £490k
-          </strong>
+          <strong>£490k</strong>
 
           <span>
             Approximate remaining fund value
@@ -303,9 +449,8 @@
       </section>
 
 
-      <!-- ===================================
-           WITHDRAWALS AND MARKETS
-      =================================== -->
+      <!-- WITHDRAWALS AND MARKETS -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -343,9 +488,8 @@
       </section>
 
 
-      <!-- ===================================
-           THE COMPLICATION
-      =================================== -->
+      <!-- THE COMPLICATION -->
+
       <section class="article-impact">
 
         <div class="article-impact-copy">
@@ -376,9 +520,8 @@
       </section>
 
 
-      <!-- ===================================
-           PRODUCT CHARGES
-      =================================== -->
+      <!-- PRODUCT CHARGES -->
+
       <section class="article-section">
 
         <p>
@@ -411,9 +554,8 @@
       </section>
 
 
-      <!-- ===================================
-           PORTFOLIO REVIEW
-      =================================== -->
+      <!-- PORTFOLIO REVIEW -->
+
       <section class="article-planning-panel">
 
         <div class="article-planning-copy">
@@ -444,7 +586,6 @@
 
         </div>
 
-
         <div class="article-planning-questions">
 
           <span>No regular rebalancing</span>
@@ -457,9 +598,8 @@
       </section>
 
 
-      <!-- ===================================
-           STRUCTURED PRODUCTS
-      =================================== -->
+      <!-- STRUCTURED PRODUCTS -->
+
       <section class="article-section">
 
         <p>
@@ -486,9 +626,8 @@
       </section>
 
 
-      <!-- ===================================
-           FUND CHARGE COMPARISON
-      =================================== -->
+      <!-- FUND CHARGE COMPARISON -->
+
       <section class="article-comparison">
 
         <div class="article-comparison-before">
@@ -497,9 +636,7 @@
             Before review
           </span>
 
-          <strong>
-            1.9%
-          </strong>
+          <strong>1.9%</strong>
 
           <p>
             Average annual management fees
@@ -508,7 +645,6 @@
 
         </div>
 
-
         <div
           class="article-comparison-arrow"
           aria-hidden="true"
@@ -516,16 +652,13 @@
           →
         </div>
 
-
         <div class="article-comparison-after">
 
           <span>
             After review
           </span>
 
-          <strong>
-            0.55%
-          </strong>
+          <strong>0.55%</strong>
 
           <p>
             Average ongoing fund management
@@ -537,9 +670,8 @@
       </section>
 
 
-      <!-- ===================================
-           MAKING THE CHANGES
-      =================================== -->
+      <!-- MAKING THE CHANGES -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -585,9 +717,8 @@
       </section>
 
 
-      <!-- ===================================
-           IMAGE BREAK
-      =================================== -->
+      <!-- IMAGE BREAK -->
+
       <section class="article-image-break">
 
         <img
@@ -606,9 +737,8 @@
       </section>
 
 
-      <!-- ===================================
-           PLANNING THE EXIT
-      =================================== -->
+      <!-- PLANNING THE EXIT -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -652,9 +782,8 @@
       </section>
 
 
-      <!-- ===================================
-           NEW ARRANGEMENT
-      =================================== -->
+      <!-- NEW ARRANGEMENT -->
+
       <section class="article-planning-panel">
 
         <div class="article-planning-copy">
@@ -683,7 +812,6 @@
 
         </div>
 
-
         <div class="article-planning-questions">
 
           <span>0.75% surrender penalty addressed</span>
@@ -696,9 +824,8 @@
       </section>
 
 
-      <!-- ===================================
-           THE RESULT
-      =================================== -->
+      <!-- THE RESULT -->
+
       <section class="article-result">
 
         <p class="eyebrow eyebrow-light">
@@ -723,9 +850,8 @@
       </section>
 
 
-      <!-- ===================================
-           ONGOING ADVICE
-      =================================== -->
+      <!-- ONGOING ADVICE -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -763,9 +889,8 @@
       </section>
 
 
-      <!-- ===================================
-           THE BIGGER POINT
-      =================================== -->
+      <!-- THE BIGGER POINT -->
+
       <section class="article-ending">
 
         <div>
@@ -798,9 +923,10 @@
     </article>
 
 
-    <!-- ===================================
+    <!-- =========================================
          CASE STUDY INFORMATION
-    =================================== -->
+    ========================================= -->
+
     <section class="article-case-note section">
 
       <p>
@@ -818,9 +944,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          FINAL CALL TO ACTION
-    =================================== -->
+    ========================================= -->
+
     <section class="article-cta">
 
       <div class="article-cta-inner">
@@ -853,7 +980,6 @@
 
         </div>
 
-
         <div class="article-cta-script">
           Look closer.<br>
           Plan better.
@@ -864,9 +990,8 @@
     </section>
 
 
-    <!-- ===================================
-         BACK TO INSIGHTS
-    =================================== -->
+    <!-- BACK TO INSIGHTS -->
+
     <section class="article-return section">
 
       <a
@@ -881,9 +1006,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -927,6 +1053,9 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
