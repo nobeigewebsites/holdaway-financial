@@ -7,44 +7,131 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Financial Planning Fees | Jonathan Holdaway</title>
-
-  <meta
-    name="description"
-    content="Explore Jonathan Holdaway's financial planning fees, including free discovery meetings, fixed planning costs, yearly reviews, ongoing support and implementation."
-  >
-
-  <link
-    rel="canonical"
-    href="https://expatfinancialplans.com/fees.html"
-  >
-
+  <meta name="description" content="Explore Jonathan Holdaway's financial planning fees, including free discovery meetings, fixed planning costs, yearly reviews, ongoing support and implementation.">
+  <link rel="canonical" href="https://expatfinancialplans.com/fees.html">
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* FEES PAGE REFINEMENTS */
+
+    .fee-card,
+    .hourly-rate {
+      min-width: 0;
+    }
+
+    .fee-card h3,
+    .fee-card strong,
+    .hourly-rate strong,
+    .fee-total {
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .fee-total-panel {
+      align-items: stretch;
+    }
+
+    .support-fee-table {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .support-row {
+      display: grid;
+      grid-template-columns: minmax(125px, 1.5fr) repeat(2, minmax(85px, 1fr));
+      align-items: center;
+      gap: 12px;
+    }
+
+    .support-row > span {
+      min-width: 0;
+    }
+
+    /* COMPACT FOOTER — MATCHES OTHER PAGES */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+
+      .support-row {
+        gap: 8px;
+        font-size: .88rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
   <!-- HEADER -->
-  <header class="site-header">
 
+  <header class="site-header">
     <div class="header-inner">
 
-      <a
-        href="index.html"
-        class="brand"
-        aria-label="Holdaway Financial Services home"
-      >
-        <img
-          src="images/hfs.png"
-          alt="Holdaway Financial Services"
-        >
+      <a href="index.html" class="brand" aria-label="Holdaway Financial Services home">
+        <img src="images/hfs.png" alt="Holdaway Financial Services">
       </a>
 
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-label="Open navigation"
-        aria-expanded="false"
-      >
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -61,20 +148,17 @@
         <a href="contact.html">Contact</a>
       </nav>
 
-      <a
-        href="contact.html"
-        class="button button-gold header-button"
-      >
+      <a href="contact.html" class="button button-gold header-button">
         Book a consultation
       </a>
 
     </div>
   </header>
 
-
   <main>
 
     <!-- HERO -->
+
     <section class="inner-hero fees-inner-hero">
 
       <img
@@ -86,10 +170,7 @@
       <div class="inner-hero-overlay"></div>
 
       <div class="inner-hero-content">
-
-        <p class="eyebrow">
-          Financial planning fees &amp; transparency
-        </p>
+        <p class="eyebrow">Financial planning fees &amp; transparency</p>
 
         <h1>
           Straightforward,<br>
@@ -102,30 +183,22 @@
           getting and why.
         </p>
 
-        <img
-          src="images/green-squiggle.png"
-          alt=""
-          class="inner-hero-squiggle"
-        >
-
+        <img src="images/green-squiggle.png" alt="" class="inner-hero-squiggle">
       </div>
 
       <div class="inner-hero-script">
         No surprises.<br>
         No pressure.
       </div>
-
     </section>
 
 
     <!-- INTRODUCTION -->
+
     <section class="fees-intro section">
 
       <div class="fees-intro-copy">
-
-        <p class="eyebrow">
-          Clear from the start
-        </p>
+        <p class="eyebrow">Clear from the start</p>
 
         <h2>
           Good advice should come<br>
@@ -161,43 +234,30 @@
 
         <p>
           You can also
-          <a href="services.html" class="text-link">
-            explore my financial planning services
-          </a>
+          <a href="services.html" class="text-link">explore my financial planning services</a>
           before deciding what you need.
         </p>
-
       </div>
 
       <div class="fees-intro-note">
-
         <span>
           Know the cost.<br>
           Know the value.
         </span>
-
-        <img
-          src="images/gold-squiggle.png"
-          alt=""
-        >
-
+        <img src="images/gold-squiggle.png" alt="">
       </div>
 
     </section>
 
 
     <!-- STAGE 1 -->
+
     <section class="fees-stage section">
 
       <div class="fees-stage-heading">
+        <span class="fees-stage-number">Stage 1</span>
 
-        <span class="fees-stage-number">
-          Stage 1
-        </span>
-
-        <p class="eyebrow">
-          Financial planning
-        </p>
+        <p class="eyebrow">Financial planning</p>
 
         <h2>
           Financial Planning &amp;<br>
@@ -215,15 +275,10 @@
           your finances may support
           the future you're planning.
         </p>
-
       </div>
 
-
       <div class="fees-includes">
-
-        <h3>
-          What this includes
-        </h3>
+        <h3>What this includes</h3>
 
         <ul>
           <li>Discovery meeting and initial conversation</li>
@@ -243,183 +298,91 @@
         </p>
 
         <p>
-          <a
-            href="lifetime-cashflow-planning.html"
-            class="text-link"
-          >
+          <a href="lifetime-cashflow-planning.html" class="text-link">
             Learn about Lifetime Cashflow Planning →
           </a>
         </p>
-
       </div>
 
     </section>
 
 
     <!-- FIXED PLANNING FEES -->
+
     <section class="fixed-fees section">
 
       <div class="section-heading-row">
-
         <div>
-          <p class="eyebrow">
-            Stage 1 pricing
-          </p>
-
-          <h2>
-            Fixed financial planning fees.
-          </h2>
+          <p class="eyebrow">Stage 1 pricing</p>
+          <h2>Fixed financial planning fees.</h2>
         </div>
-
       </div>
-
 
       <div class="fee-cards-grid">
 
-        <!-- DISCOVERY -->
         <article class="fee-card">
-
-          <span class="fee-card-label">
-            Discovery meeting
-          </span>
-
+          <span class="fee-card-label">Discovery meeting</span>
           <h3>Free</h3>
-
           <p>
             Single: up to 30 minutes<br>
             Couple: up to 40 minutes
           </p>
-
         </article>
 
-
-        <!-- INVESTIGATION -->
         <article class="fee-card">
-
-          <span class="fee-card-label">
-            Investigation meeting
-          </span>
-
+          <span class="fee-card-label">Investigation meeting</span>
           <h3>£600 + VAT</h3>
-
-          <p>
-            Single
-          </p>
-
-          <strong>
-            £800 + VAT
-          </strong>
-
-          <p>
-            Couple
-          </p>
-
+          <p>Single</p>
+          <strong>£800 + VAT</strong>
+          <p>Couple</p>
         </article>
 
-
-        <!-- ANALYSIS -->
         <article class="fee-card">
-
-          <span class="fee-card-label">
-            Analysis
-          </span>
-
+          <span class="fee-card-label">Analysis</span>
           <h3>£600 + VAT</h3>
-
-          <p>
-            Single
-          </p>
-
-          <strong>
-            £800 + VAT
-          </strong>
-
-          <p>
-            Couple
-          </p>
-
+          <p>Single</p>
+          <strong>£800 + VAT</strong>
+          <p>Couple</p>
         </article>
 
-
-        <!-- PRESENTATION -->
         <article class="fee-card">
-
-          <span class="fee-card-label">
-            Report presentation
-          </span>
-
+          <span class="fee-card-label">Report presentation</span>
           <h3>£600 + VAT</h3>
-
-          <p>
-            Single
-          </p>
-
-          <strong>
-            £800 + VAT
-          </strong>
-
-          <p>
-            Couple
-          </p>
-
+          <p>Single</p>
+          <strong>£800 + VAT</strong>
+          <p>Couple</p>
         </article>
 
       </div>
 
-
       <!-- INITIAL PLANNING TOTALS -->
+
       <div class="fee-total-panel">
 
         <div>
-
-          <p class="eyebrow">
-            Total initial planning
-          </p>
-
-          <h3>
-            Single
-          </h3>
-
-          <span class="fee-total">
-            £1,800 + VAT
-          </span>
-
+          <p class="eyebrow">Total initial planning</p>
+          <h3>Single</h3>
+          <span class="fee-total">£1,800 + VAT</span>
         </div>
 
-
         <div>
-
-          <p class="eyebrow">
-            Total initial planning
-          </p>
-
-          <h3>
-            Couple
-          </h3>
-
-          <span class="fee-total">
-            £2,400 + VAT
-          </span>
-
+          <p class="eyebrow">Total initial planning</p>
+          <h3>Couple</h3>
+          <span class="fee-total">£2,400 + VAT</span>
         </div>
 
       </div>
-
     </section>
 
 
     <!-- YEARLY REVIEW -->
+
     <section class="yearly-review section">
 
       <div class="yearly-review-copy">
+        <p class="eyebrow">Keeping the plan current</p>
 
-        <p class="eyebrow">
-          Keeping the plan current
-        </p>
-
-        <h2>
-          Ongoing yearly review.
-        </h2>
+        <h2>Ongoing yearly review.</h2>
 
         <p>
           Your financial plan should
@@ -439,12 +402,9 @@
           separately from the initial
           planning fees shown above.
         </p>
-
       </div>
 
-
       <div class="yearly-review-pricing">
-
         <div>
           <span>Single</span>
           <strong>£600 + VAT</strong>
@@ -454,24 +414,18 @@
           <span>Couple</span>
           <strong>£800 + VAT</strong>
         </div>
-
       </div>
 
     </section>
 
 
     <!-- ADDITIONAL WORK -->
+
     <section class="additional-work section">
 
       <div class="additional-work-heading">
-
-        <p class="eyebrow">
-          If more work is needed
-        </p>
-
-        <h2>
-          Additional work.
-        </h2>
+        <p class="eyebrow">If more work is needed</p>
+        <h2>Additional work.</h2>
 
         <p>
           Some financial planning situations
@@ -485,65 +439,31 @@
           below unless a fixed project fee
           has been agreed in advance.
         </p>
-
       </div>
-
 
       <div class="hourly-rates-grid">
 
         <article class="hourly-rate">
-
-          <span>
-            Chartered Financial Planner
-          </span>
-
-          <strong>
-            £250 + VAT
-          </strong>
-
+          <span>Chartered Financial Planner</span>
+          <strong>£250 + VAT</strong>
         </article>
 
-
         <article class="hourly-rate">
-
-          <span>
-            Financial Planner
-          </span>
-
-          <strong>
-            £180 + VAT
-          </strong>
-
+          <span>Financial Planner</span>
+          <strong>£180 + VAT</strong>
         </article>
 
-
         <article class="hourly-rate">
-
-          <span>
-            Paraplanner
-          </span>
-
-          <strong>
-            £110 + VAT
-          </strong>
-
+          <span>Paraplanner</span>
+          <strong>£110 + VAT</strong>
         </article>
 
-
         <article class="hourly-rate">
-
-          <span>
-            Administrator
-          </span>
-
-          <strong>
-            £55 + VAT
-          </strong>
-
+          <span>Administrator</span>
+          <strong>£55 + VAT</strong>
         </article>
 
       </div>
-
 
       <p class="fees-emphasis">
         All hourly rates are per hour.
@@ -556,17 +476,13 @@
 
 
     <!-- OPTIONAL MONTHLY SUPPORT -->
+
     <section class="support-fees section">
 
       <div class="support-fees-heading">
+        <p class="eyebrow">Optional ongoing support</p>
 
-        <p class="eyebrow">
-          Optional ongoing support
-        </p>
-
-        <h2>
-          Advice when you need it.
-        </h2>
+        <h2>Advice when you need it.</h2>
 
         <p>
           If you'd like regular access
@@ -586,35 +502,32 @@
           within reason, with a response
           normally within 48 hours.
         </p>
-
       </div>
 
+      <div class="support-fee-table" role="table" aria-label="Monthly support fees">
 
-      <!-- MONTHLY SUPPORT PRICING -->
-      <div class="support-fee-table">
-
-        <div class="support-row support-row-head">
-          <span>Products</span>
-          <span>Single</span>
-          <span>Couple</span>
+        <div class="support-row support-row-head" role="row">
+          <span role="columnheader">Products</span>
+          <span role="columnheader">Single</span>
+          <span role="columnheader">Couple</span>
         </div>
 
-        <div class="support-row">
-          <span>1–2 products</span>
-          <span>£65 pm</span>
-          <span>£85 pm</span>
+        <div class="support-row" role="row">
+          <span role="cell">1–2 products</span>
+          <span role="cell">£65 pm</span>
+          <span role="cell">£85 pm</span>
         </div>
 
-        <div class="support-row">
-          <span>3–4 products</span>
-          <span>£85 pm</span>
-          <span>£100 pm</span>
+        <div class="support-row" role="row">
+          <span role="cell">3–4 products</span>
+          <span role="cell">£85 pm</span>
+          <span role="cell">£100 pm</span>
         </div>
 
-        <div class="support-row">
-          <span>5+ products</span>
-          <span>£100 pm</span>
-          <span>£125 pm</span>
+        <div class="support-row" role="row">
+          <span role="cell">5+ products</span>
+          <span role="cell">£100 pm</span>
+          <span role="cell">£125 pm</span>
         </div>
 
       </div>
@@ -623,19 +536,14 @@
 
 
     <!-- STAGE 2 -->
+
     <section class="implementation-fees">
 
       <div class="implementation-fees-inner">
 
         <div class="implementation-copy">
-
-          <span class="fees-stage-number">
-            Stage 2
-          </span>
-
-          <p class="eyebrow eyebrow-light">
-            Implementation if needed
-          </p>
+          <span class="fees-stage-number">Stage 2</span>
+          <p class="eyebrow eyebrow-light">Implementation if needed</p>
 
           <h2>
             Putting recommendations<br>
@@ -676,15 +584,10 @@
             illustration of the relevant
             charges before implementation.
           </p>
-
         </div>
 
-
         <div class="implementation-includes">
-
-          <h3>
-            Implementation fees cover
-          </h3>
+          <h3>Implementation fees cover</h3>
 
           <ul>
             <li>Research</li>
@@ -703,26 +606,20 @@
             applicable to your circumstances
             will be confirmed before proceeding.
           </p>
-
         </div>
 
       </div>
-
     </section>
 
 
     <!-- TRANSPARENCY -->
+
     <section class="transparency-section section">
 
       <div class="transparency-copy">
+        <p class="eyebrow">Transparency matters</p>
 
-        <p class="eyebrow">
-          Transparency matters
-        </p>
-
-        <h2>
-          You stay in control.
-        </h2>
+        <h2>You stay in control.</h2>
 
         <ul class="transparency-list">
           <li>You are never under pressure to proceed</li>
@@ -744,35 +641,25 @@
           relationships, not to push
           unnecessary financial products.
         </p>
-
       </div>
 
-
       <div class="transparency-script">
-
         <span>
           Clear costs.<br>
           Clear choices.
         </span>
-
-        <img
-          src="images/green-squiggle.png"
-          alt=""
-        >
-
+        <img src="images/green-squiggle.png" alt="">
       </div>
 
     </section>
 
 
     <!-- CLIENT REVIEWS -->
+
     <section class="fees-reviews section">
 
       <div class="fees-review-copy">
-
-        <p class="eyebrow">
-          What clients say
-        </p>
+        <p class="eyebrow">What clients say</p>
 
         <blockquote>
           “Solid, honest advice backed by experience.
@@ -783,12 +670,9 @@
         <span class="review-author">
           Janet W — Dorset
         </span>
-
       </div>
 
-
       <div class="fees-review-copy">
-
         <blockquote>
           “Jonathan has looked after us for over 12 years.
           Clear advice, easy to talk to and always consistent.
@@ -798,44 +682,28 @@
         <span class="review-author">
           Nicola T — Somerset
         </span>
-
       </div>
 
-
       <div class="fees-review-action">
-
-        <a
-          href="reviews.html"
-          class="button button-gold"
-        >
+        <a href="reviews.html" class="button button-gold">
           Read more reviews
         </a>
-
       </div>
 
     </section>
 
 
     <!-- FINAL CALL TO ACTION -->
+
     <section class="fees-cta">
 
       <div class="fees-cta-image">
-
-        <img
-          src="images/different-places-banner.jpg"
-          alt=""
-        >
-
+        <img src="images/different-places-banner.jpg" alt="">
         <div class="fees-cta-overlay"></div>
-
       </div>
 
-
       <div class="fees-cta-content">
-
-        <p class="eyebrow eyebrow-light">
-          Still have questions?
-        </p>
+        <p class="eyebrow eyebrow-light">Still have questions?</p>
 
         <h2>
           Talk it through before<br>
@@ -857,15 +725,10 @@
           paid planning services.
         </p>
 
-        <a
-          href="contact.html"
-          class="button button-gold"
-        >
+        <a href="contact.html" class="button button-gold">
           Book a consultation
         </a>
-
       </div>
-
 
       <div class="fees-cta-script">
         Ask first.<br>
@@ -877,50 +740,32 @@
   </main>
 
 
-  <!-- FOOTER -->
+  <!-- COMPACT FOOTER -->
+
   <footer class="site-footer">
 
-    <img
-      src="images/footer-compass.png"
-      alt=""
-      class="footer-compass"
-    >
+    <img src="images/footer-compass.png" alt="" class="footer-compass">
 
     <div class="footer-inner">
 
       <div class="footer-brand">
-
         <a href="index.html">
-
-          <img
-            src="images/hfs.png"
-            alt="Holdaway Financial Services"
-          >
-
+          <img src="images/hfs.png" alt="Holdaway Financial Services">
         </a>
 
-        <p>
-          Your future. Without borders.
-        </p>
-
-        <img
-          src="images/gold-squiggle.png"
-          alt=""
-          class="footer-squiggle"
-        >
-
+        <p>Your future. Without borders.</p>
+        <img src="images/gold-squiggle.png" alt="" class="footer-squiggle">
       </div>
-
 
       <div class="footer-navigation">
 
-        <nav
-          class="footer-main-links"
-          aria-label="Footer navigation"
-        >
+        <nav class="footer-main-links" aria-label="Footer navigation">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
@@ -930,26 +775,19 @@
 
         <div class="footer-line"></div>
 
-        <nav
-          class="legal-links"
-          aria-label="Legal"
-        >
+        <nav class="legal-links" aria-label="Legal information">
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
         </nav>
 
-
         <div class="footer-credentials">
-
           <p class="footer-credential-title">
             Chartered Financial Planner
           </p>
 
-          <p>
-            Fellow of the Personal Finance Society.
-          </p>
+          <p>Fellow of the Personal Finance Society.</p>
 
           <p>
             International Financial Planning
@@ -957,7 +795,6 @@
           </p>
 
           <div class="footer-regulatory">
-
             <p>
               Jonathan Holdaway is authorised
               to provide financial advice
@@ -977,28 +814,22 @@
             </p>
 
             <p>
-              Full regulatory details
-              and registration numbers
-              are available on request.
+              Full regulatory details and
+              registration numbers are
+              available on request.
             </p>
-
           </div>
-
         </div>
 
       </div>
-
     </div>
 
-
     <div class="footer-bottom">
-
       <span>
         © <span id="current-year"></span>
         Holdaway Financial Services.
         All rights reserved.
       </span>
-
     </div>
 
   </footer>
