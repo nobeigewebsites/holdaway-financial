@@ -18,50 +18,225 @@
     content="Chartered financial planning for expats, professionals and families. Explore retirement, life planning, pensions and investments with Jonathan Holdaway."
   >
 
-  <link
-    rel="canonical"
-    href="https://expatfinancialplans.com/"
-  >
+  <link rel="canonical" href="https://expatfinancialplans.com/">
 
   <!-- SOCIAL SHARING -->
-  <meta property="og:type" content="website">
-  <meta
-    property="og:title"
-    content="Holdaway Financial Services | Financial Planning for Life"
-  >
-  <meta
-    property="og:description"
-    content="Personal financial planning for expats, professionals and families. Retirement, investments and life planning with Jonathan Holdaway."
-  >
-  <meta
-    property="og:url"
-    content="https://expatfinancialplans.com/"
-  >
-  <meta
-    property="og:image"
-    content="https://expatfinancialplans.com/images/hero-mediterranean.png"
-  >
-  <meta
-    property="og:site_name"
-    content="Holdaway Financial Services"
-  >
-  <meta property="og:locale" content="en_GB">
 
-  <meta
-    name="twitter:card"
-    content="summary_large_image"
-  >
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Holdaway Financial Services | Financial Planning for Life">
+  <meta property="og:description" content="Personal financial planning for expats, professionals and families. Retirement, investments and life planning with Jonathan Holdaway.">
+  <meta property="og:url" content="https://expatfinancialplans.com/">
+  <meta property="og:image" content="https://expatfinancialplans.com/images/hero-mediterranean.png">
+  <meta property="og:site_name" content="Holdaway Financial Services">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="johnnie-extras.css">
+
+  <style>
+    /* ==========================================
+       HOMEPAGE FINISHING REFINEMENTS
+       Burgundy, champagne, charcoal and ivory
+    ========================================== */
+
+    /* Ensure all three process steps align */
+
+    .process-steps {
+      align-items: start;
+    }
+
+    .process-step {
+      min-width: 0;
+    }
+
+    .process-step .process-top {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 16px;
+      min-height: 64px;
+      margin-bottom: 18px;
+    }
+
+    .process-step .process-number {
+      position: relative;
+      inset: auto;
+      transform: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 54px;
+      width: 54px;
+      height: 54px;
+      margin: 0;
+      padding: 0;
+      border-radius: 50%;
+      background: #74182A;
+      color: #D4B174;
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: .02em;
+      text-align: center;
+    }
+
+    .process-step .process-line {
+      position: relative;
+      inset: auto;
+      transform: none;
+      flex: 1 1 auto;
+      width: auto;
+      height: 1px;
+      margin: 0;
+      background: #B89560;
+      opacity: .55;
+    }
+
+    .process-step h3 {
+      margin-top: 0;
+    }
+
+    /* Chartered status should support, not dominate */
+
+    .credentials {
+      align-items: center;
+      gap: clamp(25px, 4vw, 65px);
+    }
+
+    .credentials .credential-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-width: 0;
+      padding: 15px;
+    }
+
+    .credentials .credential-logo img {
+      display: block;
+      width: 100%;
+      max-width: 195px;
+      height: auto;
+      max-height: 160px;
+      object-fit: contain;
+      margin-inline: auto;
+    }
+
+    /* Avoid service-card image gaps */
+
+    .service-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card > img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Home page content safety */
+
+    .hfs-life-copy,
+    .hfs-property-feature-copy,
+    .hfs-atlas-text,
+    .hfs-connections-intro {
+      min-width: 0;
+    }
+
+    /* ==========================================
+       COMPACT FOOTER
+    ========================================== */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .process-step .process-top {
+        min-height: 54px;
+      }
+
+      .process-step .process-number {
+        flex-basis: 46px;
+        width: 46px;
+        height: 46px;
+        font-size: 1rem;
+      }
+
+      .credentials .credential-logo img {
+        max-width: 155px;
+      }
+
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
 
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- ==========================================
        HEADER
-  =================================== -->
+  ========================================== -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -88,15 +263,8 @@
         <span></span>
       </button>
 
-      <nav
-        class="main-nav"
-        aria-label="Main navigation"
-      >
-        <a
-          href="index.html"
-          class="active"
-          aria-current="page"
-        >Home</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="insights.html">Insights</a>
@@ -117,12 +285,12 @@
 
   </header>
 
-
   <main>
 
-    <!-- ===================================
+    <!-- ==========================================
          MAIN HERO
-    =================================== -->
+    ========================================== -->
+
     <section class="hero">
 
       <img
@@ -153,17 +321,11 @@
 
         <div class="hero-buttons">
 
-          <a
-            href="contact.html"
-            class="button button-gold"
-          >
+          <a href="contact.html" class="button button-gold">
             Book a Consultation
           </a>
 
-          <a
-            href="services.html"
-            class="button button-green"
-          >
+          <a href="services.html" class="button button-green">
             Explore Services
           </a>
 
@@ -193,12 +355,12 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          TRUST STRIP
-    =================================== -->
+    ========================================== -->
+
     <section class="trust-strip">
 
-      <!-- CHARTERED -->
       <div class="trust-item">
 
         <img
@@ -208,24 +370,17 @@
         >
 
         <div>
-
-          <h3>
-            Chartered Status
-          </h3>
-
+          <h3>Chartered Status</h3>
           <p>
-            Professional expertise
-            supported by recognised standards.
+            Professional expertise supported
+            by recognised standards.
           </p>
-
         </div>
 
       </div>
 
       <div class="trust-divider"></div>
 
-
-      <!-- INTERNATIONAL -->
       <div class="trust-item">
 
         <img
@@ -235,24 +390,17 @@
         >
 
         <div>
-
-          <h3>
-            International Expertise
-          </h3>
-
+          <h3>International Expertise</h3>
           <p>
-            Helping clients understand
-            financial decisions across borders.
+            Helping clients understand financial
+            decisions across borders.
           </p>
-
         </div>
 
       </div>
 
       <div class="trust-divider"></div>
 
-
-      <!-- LONG TERM -->
       <div class="trust-item">
 
         <img
@@ -262,16 +410,11 @@
         >
 
         <div>
-
-          <h3>
-            Long-term Planning
-          </h3>
-
+          <h3>Long-term Planning</h3>
           <p>
-            Financial strategies built
-            around the life you want to live.
+            Financial strategies built around
+            the life you want to live.
           </p>
-
         </div>
 
       </div>
@@ -279,9 +422,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          WHO WE HELP
-    =================================== -->
+    ========================================== -->
+
     <section class="who-we-help section">
 
       <div class="who-intro">
@@ -300,10 +444,7 @@
           informed financial decisions.
         </p>
 
-        <a
-          href="services.html"
-          class="button button-gold"
-        >
+        <a href="services.html" class="button button-gold">
           Find out more
         </a>
 
@@ -313,10 +454,8 @@
       <div class="audience-grid">
 
         <!-- EXPATS -->
-        <a
-          href="services.html#expats"
-          class="audience-card"
-        >
+
+        <a href="services.html#expats" class="audience-card">
 
           <img
             src="images/expats.jpg"
@@ -328,17 +467,15 @@
 
           <div class="audience-content">
             <h3>Expats</h3>
-            <span class="circle-arrow">→</span>
+            <span class="circle-arrow" aria-hidden="true">→</span>
           </div>
 
         </a>
 
 
         <!-- PROFESSIONALS -->
-        <a
-          href="services.html#professionals"
-          class="audience-card"
-        >
+
+        <a href="services.html#professionals" class="audience-card">
 
           <img
             src="images/professionals.jpg"
@@ -350,17 +487,15 @@
 
           <div class="audience-content">
             <h3>Professionals</h3>
-            <span class="circle-arrow">→</span>
+            <span class="circle-arrow" aria-hidden="true">→</span>
           </div>
 
         </a>
 
 
         <!-- FAMILIES -->
-        <a
-          href="services.html#families"
-          class="audience-card"
-        >
+
+        <a href="services.html#families" class="audience-card">
 
           <img
             src="images/families.jpg"
@@ -372,7 +507,7 @@
 
           <div class="audience-content">
             <h3>Families</h3>
-            <span class="circle-arrow">→</span>
+            <span class="circle-arrow" aria-hidden="true">→</span>
           </div>
 
         </a>
@@ -381,6 +516,7 @@
 
 
       <!-- QUOTE PANEL -->
+
       <aside class="quote-panel">
 
         <img
@@ -402,21 +538,17 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          SERVICES PREVIEW
-    =================================== -->
+    ========================================== -->
+
     <section class="services-preview section">
 
       <div class="section-heading-row">
 
-        <h2>
-          My Services
-        </h2>
+        <h2>My Services</h2>
 
-        <a
-          href="services.html"
-          class="text-link"
-        >
+        <a href="services.html" class="text-link">
           View all services →
         </a>
 
@@ -426,6 +558,7 @@
       <div class="service-grid">
 
         <!-- FINANCIAL PLANNING -->
+
         <a
           href="services.html#financial-planning"
           class="service-card"
@@ -436,14 +569,12 @@
             loading="lazy"
           >
           <div class="service-overlay"></div>
-          <h3>
-            Financial<br>
-            Planning →
-          </h3>
+          <h3>Financial<br>Planning →</h3>
         </a>
 
 
-        <!-- RETIREMENT -->
+        <!-- RETIREMENT PLANNING -->
+
         <a
           href="services.html#retirement-planning"
           class="service-card"
@@ -454,32 +585,30 @@
             loading="lazy"
           >
           <div class="service-overlay"></div>
-          <h3>
-            Retirement<br>
-            Planning →
-          </h3>
+          <h3>Retirement<br>Planning →</h3>
         </a>
 
 
-        <!-- INVESTMENTS -->
+        <!-- INVESTMENT PLANNING -->
+        <!-- Uses an existing image until the
+             missing investment image is uploaded -->
+
         <a
           href="services.html#investment-planning"
           class="service-card"
         >
           <img
-            src="images/service-investment-planning.jpg"
+            src="images/service-portfolio-review.jpg"
             alt=""
             loading="lazy"
           >
           <div class="service-overlay"></div>
-          <h3>
-            Investment<br>
-            Planning →
-          </h3>
+          <h3>Investment<br>Planning →</h3>
         </a>
 
 
         <!-- EXPAT FINANCIAL PLANNING -->
+
         <a
           href="services.html#expat-financial"
           class="service-card"
@@ -490,14 +619,12 @@
             loading="lazy"
           >
           <div class="service-overlay"></div>
-          <h3>
-            Expat Financial<br>
-            Planning →
-          </h3>
+          <h3>Expat Financial<br>Planning →</h3>
         </a>
 
 
         <!-- PORTFOLIO REVIEW -->
+
         <a
           href="services.html#portfolio-review"
           class="service-card"
@@ -508,14 +635,12 @@
             loading="lazy"
           >
           <div class="service-overlay"></div>
-          <h3>
-            Portfolio<br>
-            Review →
-          </h3>
+          <h3>Portfolio<br>Review →</h3>
         </a>
 
 
         <!-- CASHFLOW AND WEALTH -->
+
         <a
           href="services.html#cashflow-wealth"
           class="service-card"
@@ -526,18 +651,16 @@
             loading="lazy"
           >
           <div class="service-overlay"></div>
-          <h3>
-            Cashflow &amp; Wealth<br>
-            Management →
-          </h3>
+          <h3>Cashflow &amp; Wealth<br>Management →</h3>
         </a>
 
       </div>
 
 
-      <!-- ===================================
+      <!-- ======================================
            THREE STEP PROCESS
-      =================================== -->
+      ====================================== -->
+
       <div class="process-area">
 
         <div class="process-intro">
@@ -553,16 +676,15 @@
         <div class="process-steps">
 
           <!-- STEP 1 -->
+
           <div class="process-step">
 
             <div class="process-top">
               <span class="process-number">01</span>
-              <span class="process-line"></span>
+              <span class="process-line" aria-hidden="true"></span>
             </div>
 
-            <h3>
-              Initial Call
-            </h3>
+            <h3>Initial Call</h3>
 
             <p>
               Let's discuss your needs<br>
@@ -573,16 +695,15 @@
 
 
           <!-- STEP 2 -->
+
           <div class="process-step">
 
             <div class="process-top">
               <span class="process-number">02</span>
-              <span class="process-line"></span>
+              <span class="process-line" aria-hidden="true"></span>
             </div>
 
-            <h3>
-              Strategy &amp; Planning
-            </h3>
+            <h3>Strategy &amp; Planning</h3>
 
             <p>
               I'll create a tailored plan<br>
@@ -593,15 +714,14 @@
 
 
           <!-- STEP 3 -->
+
           <div class="process-step">
 
             <div class="process-top">
               <span class="process-number">03</span>
             </div>
 
-            <h3>
-              Ongoing Support
-            </h3>
+            <h3>Ongoing Support</h3>
 
             <p>
               We'll review and adapt<br>
@@ -632,9 +752,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          LIFE PLANNING FEATURE
-    =================================== -->
+    ========================================== -->
+
     <section
       class="hfs-life-spotlight section"
       aria-labelledby="home-life-title"
@@ -697,9 +818,10 @@
     </section>
 
 
-    <!-- ===================================
-         GLOBAL FINANCIAL PLANNING BANNER
-    =================================== -->
+    <!-- ==========================================
+         GLOBAL FINANCIAL PLANNING
+    ========================================== -->
+
     <section class="global-banner">
 
       <div class="global-image">
@@ -718,7 +840,6 @@
 
       </div>
 
-
       <div class="global-content">
 
         <h2>
@@ -733,10 +854,7 @@
           and a long-term relationship.
         </p>
 
-        <a
-          href="contact.html"
-          class="button button-gold"
-        >
+        <a href="contact.html" class="button button-gold">
           Book a consultation
         </a>
 
@@ -745,9 +863,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          OVERSEAS PROPERTY FEATURE
-    =================================== -->
+    ========================================== -->
+
     <section
       class="hfs-property-feature section"
       aria-labelledby="hfs-property-feature-title"
@@ -762,7 +881,6 @@
         >
 
       </div>
-
 
       <div class="hfs-property-feature-copy">
 
@@ -790,8 +908,8 @@
         </p>
 
         <a
-          class="button button-navy"
           href="overseas-property.html"
+          class="button button-navy"
         >
           Explore overseas property
         </a>
@@ -801,9 +919,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          MEET JONATHAN
-    =================================== -->
+    ========================================== -->
+
     <section class="about-preview section">
 
       <div class="about-photo-wrap">
@@ -825,7 +944,7 @@
         </p>
 
         <h2>
-          Hello, I'm Jonathan.
+          Meet Jonathan Holdaway.
         </h2>
 
         <strong>
@@ -852,15 +971,11 @@
           retirement, planning a move abroad
           or making important decisions
           for your family, I want you
-          to feel comfortable asking
-          questions and exploring
-          what genuinely matters to you.
+          to feel comfortable asking questions
+          and exploring what matters to you.
         </p>
 
-        <a
-          href="about.html"
-          class="button button-navy"
-        >
+        <a href="about.html" class="button button-navy">
           Get to know me
         </a>
 
@@ -882,7 +997,6 @@
 
       </div>
 
-
       <blockquote class="about-quote">
 
         <span class="quote-mark">“</span>
@@ -896,9 +1010,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          PROFESSIONAL STATUS
-    =================================== -->
+    ========================================== -->
+
     <section class="credentials section">
 
       <div class="credential-copy">
@@ -938,9 +1053,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          CLIENT REVIEWS
-    =================================== -->
+    ========================================== -->
+
     <section class="home-reviews">
 
       <div class="home-reviews-inner">
@@ -969,11 +1085,10 @@
         <div class="home-reviews-grid">
 
           <!-- REVIEW 1 -->
+
           <article class="home-review-card">
 
-            <span class="home-review-quote">
-              “
-            </span>
+            <span class="home-review-quote">“</span>
 
             <blockquote>
               Jonathan has looked after us for
@@ -990,13 +1105,10 @@
 
 
           <!-- REVIEW 2 -->
-          <article
-            class="home-review-card home-review-card-gold"
-          >
 
-            <span class="home-review-quote">
-              “
-            </span>
+          <article class="home-review-card home-review-card-gold">
+
+            <span class="home-review-quote">“</span>
 
             <blockquote>
               Jonathan goes above and beyond.
@@ -1014,11 +1126,10 @@
 
 
           <!-- REVIEW 3 -->
+
           <article class="home-review-card">
 
-            <span class="home-review-quote">
-              “
-            </span>
+            <span class="home-review-quote">“</span>
 
             <blockquote>
               Solid, honest advice backed by experience.
@@ -1051,10 +1162,11 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          ATLAS BRIDGE WEALTH
          PORTUGAL & SPAIN
-    =================================== -->
+    ========================================== -->
+
     <section
       class="hfs-atlas section"
       id="atlas-bridge"
@@ -1147,9 +1259,7 @@
             Introducing
           </span>
 
-          <h3>
-            Atlas Bridge Wealth
-          </h3>
+          <h3>Atlas Bridge Wealth</h3>
 
           <p>
             Atlas Bridge Consultoria, Lda<br>
@@ -1180,9 +1290,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- ==========================================
          PROFESSIONAL CONNECTIONS
-    =================================== -->
+    ========================================== -->
+
     <section
       class="hfs-connections-home section"
       aria-labelledby="home-connections-title"
@@ -1261,9 +1372,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- ==========================================
+       COMPACT FOOTER
+  ========================================== -->
+
   <footer class="site-footer">
 
     <img
@@ -1277,12 +1389,10 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
         <p>
@@ -1304,16 +1414,17 @@
           class="footer-main-links"
           aria-label="Footer navigation"
         >
-
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
           <a href="reviews.html">Reviews</a>
           <a href="contact.html">Contact</a>
-
         </nav>
 
         <div class="footer-line"></div>
@@ -1322,12 +1433,10 @@
           class="legal-links"
           aria-label="Legal information"
         >
-
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
-
         </nav>
 
 
