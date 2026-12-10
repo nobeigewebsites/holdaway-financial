@@ -19,11 +19,106 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ======================================
+       EXPAT FINANCIAL PLANNING REFINEMENTS
+    ====================================== */
+
+    .article-hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .article-body {
+      min-width: 0;
+    }
+
+    .article-body p {
+      overflow-wrap: break-word;
+    }
+
+    .article-planning-questions span {
+      border-color: rgba(184, 149, 96, .35);
+    }
+
+    /* ======================================
+       COMPACT SITE FOOTER
+    ====================================== */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- HEADER -->
+  <!-- ======================================
+       HEADER
+  ====================================== -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -50,11 +145,22 @@
         <span></span>
       </button>
 
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav
+        class="main-nav"
+        aria-label="Main navigation"
+      >
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
-        <a href="insights.html" class="active">Insights</a>
+
+        <a
+          href="insights.html"
+          class="active"
+          aria-current="page"
+        >
+          Insights
+        </a>
+
         <a href="guides.html">Resources</a>
         <a href="fees.html">Fees</a>
         <a href="reviews.html">Reviews</a>
@@ -69,12 +175,15 @@
       </a>
 
     </div>
-  </header>
 
+  </header>
 
   <main>
 
-    <!-- ARTICLE HERO -->
+    <!-- ======================================
+         ARTICLE HERO
+    ====================================== -->
+
     <section class="article-hero">
 
       <img
@@ -127,7 +236,10 @@
     </section>
 
 
-    <!-- INTRODUCTION -->
+    <!-- ======================================
+         INTRODUCTION
+    ====================================== -->
+
     <section class="article-intro section">
 
       <div class="article-intro-main">
@@ -148,9 +260,10 @@
 
         <p>
           You may earn money in one country,
-          have pensions in another, hold investments
-          somewhere else and still be deciding
-          where you eventually want to retire.
+          have pensions in another, hold
+          investments somewhere else and
+          still be deciding where you
+          eventually want to retire.
         </p>
 
         <p>
@@ -178,10 +291,15 @@
     </section>
 
 
-    <!-- MAIN ARTICLE -->
+    <!-- ======================================
+         MAIN ARTICLE
+    ====================================== -->
+
     <article class="article-body">
 
-      <!-- EXPAT EXPERIENCE -->
+
+      <!-- UNDERSTANDING EXPAT LIFE -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -202,9 +320,10 @@
 
         <p>
           Financial arrangements built while
-          living in the UK may still be relevant
-          after moving abroad, but your
-          circumstances around them may have changed.
+          living in the UK may still be
+          relevant after moving abroad,
+          but your circumstances around
+          them may have changed.
         </p>
 
         <p>
@@ -214,15 +333,16 @@
         </p>
 
         <p>
-          That makes it important to look beyond
-          individual products and understand
-          the wider picture.
+          That makes it important to look
+          beyond individual products and
+          understand the wider picture.
         </p>
 
       </section>
 
 
       <!-- INTERNATIONAL COMPLEXITY -->
+
       <section class="article-planning-panel">
 
         <div class="article-planning-copy">
@@ -261,6 +381,7 @@
 
 
       <!-- FUTURE LOCATION -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -302,6 +423,7 @@
 
 
       <!-- IMAGE BREAK -->
+
       <section class="article-image-break">
 
         <img
@@ -321,6 +443,7 @@
 
 
       <!-- UK PENSIONS -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -356,6 +479,7 @@
 
 
       <!-- OFFICIAL RESOURCES -->
+
       <section class="article-crosslink">
 
         <div>
@@ -371,9 +495,10 @@
 
           <p>
             Our Resources page includes links
-            to official GOV.UK information about
-            claiming the UK State Pension overseas,
-            alongside other useful retirement guidance.
+            to official GOV.UK information
+            about claiming the UK State Pension
+            overseas, alongside other useful
+            retirement guidance.
           </p>
 
           <a
@@ -389,6 +514,7 @@
 
 
       <!-- INVESTMENTS -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -401,9 +527,9 @@
         </h2>
 
         <p>
-          Investments accumulated before
-          becoming an expat may continue to
-          form part of your overall financial position.
+          Investments accumulated before becoming
+          an expat may continue to form part
+          of your overall financial position.
         </p>
 
         <p>
@@ -414,22 +540,22 @@
         </p>
 
         <p>
-          The answer is not automatically
-          to change everything simply because
+          The answer is not automatically to
+          change everything simply because
           you have moved.
         </p>
 
         <p>
           It is to understand what you have,
-          why you have it and whether it
-          still has an appropriate role
-          in the plan.
+          why you have it and whether it still
+          has an appropriate role in the plan.
         </p>
 
       </section>
 
 
       <!-- CROSS-BORDER EXPERTISE -->
+
       <section class="article-impact">
 
         <div class="article-impact-copy">
@@ -446,8 +572,8 @@
           <p>
             Different jurisdictions have
             different regulatory and financial
-            rules, so international planning may
-            involve appropriately regulated
+            rules, so international planning
+            may involve appropriately regulated
             professionals in more than one location.
           </p>
 
@@ -462,6 +588,7 @@
 
 
       <!-- REGULATORY CONSIDERATIONS -->
+
       <section class="article-section">
 
         <p>
@@ -474,14 +601,15 @@
           Holdaway Financial Services works
           through regulated partner firms,
           with UK advice provided through
-          FCA authorised entities and international
-          advice through licensed regulatory partners.
+          FCA authorised entities and
+          international advice through
+          licensed regulatory partners.
         </p>
 
         <p>
-          The purpose is not to pretend that
-          one adviser or one set of rules
-          applies everywhere.
+          The purpose is not to pretend
+          that one adviser or one set
+          of rules applies everywhere.
         </p>
 
         <p>
@@ -496,6 +624,7 @@
 
 
       <!-- LIFETIME PLANNING -->
+
       <section class="article-planning-panel">
 
         <div class="article-planning-copy">
@@ -510,10 +639,11 @@
           </h2>
 
           <p>
-            International planning becomes
-            much more useful when it considers
+            International planning becomes much
+            more useful when it considers
             not only where you are now,
-            but where your life may take you next.
+            but where your life may take
+            you next.
           </p>
 
         </div>
@@ -533,6 +663,7 @@
 
 
       <!-- CASHFLOW PLANNING -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -569,6 +700,7 @@
 
 
       <!-- RELATED CASHFLOW ARTICLE -->
+
       <section class="article-crosslink">
 
         <div>
@@ -585,8 +717,8 @@
           <p>
             Lifetime cashflow planning
             helps bring your assets, income,
-            spending and future plans
-            together into one longer-term picture.
+            spending and future plans together
+            into one longer-term picture.
           </p>
 
           <a
@@ -602,6 +734,7 @@
 
 
       <!-- LIFE CHANGES -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -623,8 +756,8 @@
         <p>
           And sometimes the place you
           thought would be home forever
-          turns out to be one chapter rather
-          than the final destination.
+          turns out to be one chapter
+          rather than the final destination.
         </p>
 
         <p>
@@ -644,6 +777,7 @@
 
 
       <!-- CONCLUSION -->
+
       <section class="article-ending">
 
         <div>
@@ -659,8 +793,8 @@
 
           <p>
             International financial planning
-            is not simply about managing a
-            collection of products in
+            is not simply about managing
+            a collection of products in
             different countries.
           </p>
 
@@ -677,7 +811,10 @@
     </article>
 
 
-    <!-- IMPORTANT INFORMATION -->
+    <!-- ======================================
+         IMPORTANT INFORMATION
+    ====================================== -->
+
     <section class="article-case-note section">
 
       <p>
@@ -695,7 +832,10 @@
     </section>
 
 
-    <!-- CONTACT CALL TO ACTION -->
+    <!-- ======================================
+         CALL TO ACTION
+    ====================================== -->
+
     <section class="article-cta">
 
       <div class="article-cta-inner">
@@ -714,9 +854,10 @@
           <p>
             Whether you're already abroad,
             planning a move or thinking
-            about where retirement might take you,
-            your financial plan should reflect
-            the life you're actually building.
+            about where retirement might
+            take you, your financial plan
+            should reflect the life
+            you're actually building.
           </p>
 
           <a
@@ -739,6 +880,7 @@
 
 
     <!-- BACK TO INSIGHTS -->
+
     <section class="article-return section">
 
       <a
@@ -753,7 +895,10 @@
   </main>
 
 
-  <!-- FOOTER -->
+  <!-- ======================================
+       COMPACT FOOTER
+  ====================================== -->
+
   <footer class="site-footer">
 
     <img
@@ -767,10 +912,12 @@
       <div class="footer-brand">
 
         <a href="index.html">
+
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
+
         </a>
 
         <p>
@@ -785,7 +932,6 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
@@ -795,6 +941,9 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
@@ -806,14 +955,13 @@
 
         <nav
           class="legal-links"
-          aria-label="Legal"
+          aria-label="Legal information"
         >
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
         </nav>
-
 
         <div class="footer-credentials">
 
@@ -833,9 +981,10 @@
           <div class="footer-regulatory">
 
             <p>
-              Jonathan Holdaway is authorised to
-              provide financial advice (excluding
-              the US) through regulated partner firms.
+              Jonathan Holdaway is authorised
+              to provide financial advice
+              (excluding the US) through
+              regulated partner firms.
             </p>
 
             <p>
@@ -851,8 +1000,8 @@
 
             <p>
               Full regulatory details and
-              registration numbers are available
-              on request.
+              registration numbers are
+              available on request.
             </p>
 
           </div>
@@ -862,7 +1011,6 @@
       </div>
 
     </div>
-
 
     <div class="footer-bottom">
 
