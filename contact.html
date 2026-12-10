@@ -19,13 +19,114 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* CONTACT PAGE — FINAL REFINEMENTS */
+
+    .contact-intro {
+      align-items: center;
+    }
+
+    .contact-intro-copy {
+      max-width: 760px;
+    }
+
+    .contact-intro-copy .contact-lead {
+      color: var(--ink);
+    }
+
+    .contact-option-featured .button {
+      margin-top: auto;
+    }
+
+    .contact-option-card .contact-phone-link {
+      overflow-wrap: anywhere;
+    }
+
+    .contact-message-art span,
+    .contact-intro-note span {
+      color: #74182A;
+    }
+
+    .contact-message-copy li::before {
+      color: #B89560;
+    }
+
+    /* COMPACT FOOTER — MATCHES ABOUT PAGE */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =====================================
        HEADER
-  =================================== -->
+  ===================================== -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -52,7 +153,10 @@
         <span></span>
       </button>
 
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav
+        class="main-nav"
+        aria-label="Main navigation"
+      >
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
@@ -60,7 +164,12 @@
         <a href="guides.html">Resources</a>
         <a href="fees.html">Fees</a>
         <a href="reviews.html">Reviews</a>
-        <a href="contact.html" class="active" aria-current="page">Contact</a>
+
+        <a
+          href="contact.html"
+          class="active"
+          aria-current="page"
+        >Contact</a>
       </nav>
 
       <a
@@ -74,12 +183,12 @@
 
   </header>
 
-
   <main>
 
-    <!-- ===================================
-         HERO
-    =================================== -->
+    <!-- =====================================
+         CONTACT HERO
+    ===================================== -->
+
     <section class="inner-hero contact-inner-hero">
 
       <img
@@ -93,7 +202,7 @@
       <div class="inner-hero-content">
 
         <p class="eyebrow">
-          Contact Jonathan Holdaway
+          Get in touch
         </p>
 
         <h1>
@@ -103,8 +212,9 @@
 
         <p>
           Whether you're planning for retirement,
-          living abroad or exploring your next chapter,
-          let's start by talking about what matters to you.
+          living abroad or exploring your next
+          chapter, let's talk about what matters
+          to you and the choices ahead.
         </p>
 
         <img
@@ -123,15 +233,16 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =====================================
          INTRODUCTION
-    =================================== -->
+    ===================================== -->
+
     <section class="contact-intro section">
 
       <div class="contact-intro-copy">
 
         <p class="eyebrow">
-          Let's get to know each other
+          The first step
         </p>
 
         <h2>
@@ -145,37 +256,40 @@
         </p>
 
         <p>
-          I'm Jonathan, a Chartered Financial Planner
-          and Kinder Institute Registered Life Planner
-          (RLP). I help people understand their financial
-          choices and work towards the life they want.
-        </p>
-
-        <p>
-          Perhaps you're wondering whether you can retire
-          earlier, reviewing your investments, moving
-          overseas or simply looking for a clearer
+          Perhaps you're wondering whether
+          you can retire earlier, reviewing
+          your investments, moving overseas
+          or simply looking for a clearer
           picture of your financial future.
         </p>
 
         <p>
-          Whatever brings you here, you can start
-          with a straightforward conversation.
-          We'll talk about your situation,
+          Whatever brings you here, the
+          starting point is a straightforward
+          conversation about your circumstances,
           what you're hoping to achieve
           and whether I can help.
         </p>
 
         <p>
-          If you'd like to explore my approach first,
-          you can read about
-          <a href="life-planning.html" class="text-link">
-            Registered Life Planning
-          </a>
+          There's no expectation that you'll
+          already know which services you need.
+          We can explore that together.
+        </p>
+
+        <p>
+          If you'd like to understand the
+          different approaches before getting
+          in touch, you can explore
+          <a
+            href="life-planning.html"
+            class="text-link"
+          >Registered Life Planning</a>
           or
-          <a href="expat-financial-planning.html" class="text-link">
-            Expat Financial Planning
-          </a>.
+          <a
+            href="expat-financial-planning.html"
+            class="text-link"
+          >Expat Financial Planning</a>.
         </p>
 
       </div>
@@ -197,9 +311,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =====================================
          CONTACT OPTIONS
-    =================================== -->
+    ===================================== -->
+
     <section class="contact-options section">
 
       <div class="section-heading-row">
@@ -219,10 +334,10 @@
 
       </div>
 
-
       <div class="contact-options-grid">
 
         <!-- EMAIL -->
+
         <article class="contact-option-card contact-option-featured">
 
           <span class="contact-option-label">
@@ -234,14 +349,16 @@
           </h3>
 
           <p>
-            Prefer to put your thoughts into writing?
-            Send me a quick email explaining what
-            you'd like to discuss.
+            Prefer to put your thoughts
+            into writing?
           </p>
 
           <p>
-            There's no need for a lengthy explanation
-            or complicated financial details.
+            Send me a quick email explaining
+            what you'd like to discuss.
+            There's no need for a lengthy
+            explanation or complicated
+            financial details.
           </p>
 
           <a
@@ -262,6 +379,7 @@
 
 
         <!-- UK PHONE -->
+
         <article class="contact-option-card">
 
           <span class="contact-option-label">
@@ -294,7 +412,8 @@
         </article>
 
 
-        <!-- SPAIN / INTERNATIONAL -->
+        <!-- INTERNATIONAL PHONE -->
+
         <article class="contact-option-card">
 
           <span class="contact-option-label">
@@ -306,8 +425,8 @@
           </h3>
 
           <p>
-            For enquiries from Spain or
-            international clients,
+            For enquiries from Spain
+            or international clients,
             you can use my Spanish number.
           </p>
 
@@ -332,9 +451,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =====================================
          WHAT TO INCLUDE IN AN EMAIL
-    =================================== -->
+    ===================================== -->
+
     <section class="contact-message-help section">
 
       <div class="contact-message-copy">
@@ -362,18 +482,19 @@
         </ul>
 
         <p>
-          You don't need to email bank statements,
-          account numbers or detailed financial
-          documents at this stage.
+          You don't need to email bank
+          statements, account numbers
+          or detailed financial documents
+          at this stage.
         </p>
 
         <p>
-          We can discuss any information needed
-          later, using an appropriate secure method.
+          We can discuss any information
+          needed later using an appropriate
+          secure method.
         </p>
 
       </div>
-
 
       <div class="contact-message-art">
 
@@ -392,9 +513,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =====================================
          WHAT HAPPENS NEXT
-    =================================== -->
+    ===================================== -->
+
     <section class="contact-next section">
 
       <div class="section-heading-row">
@@ -413,10 +535,8 @@
 
       </div>
 
-
       <div class="contact-next-grid">
 
-        <!-- STEP 1 -->
         <article>
 
           <span>01</span>
@@ -433,8 +553,6 @@
 
         </article>
 
-
-        <!-- STEP 2 -->
         <article>
 
           <span>02</span>
@@ -451,8 +569,6 @@
 
         </article>
 
-
-        <!-- STEP 3 -->
         <article>
 
           <span>03</span>
@@ -463,9 +579,10 @@
 
           <p>
             If my services are suitable,
-            I'll explain how we could work
-            together and any relevant costs
-            before you decide whether to proceed.
+            I'll explain how we could
+            work together and any relevant
+            costs before you decide
+            whether to proceed.
           </p>
 
         </article>
@@ -475,9 +592,10 @@
     </section>
 
 
-    <!-- ===================================
-         FREE INITIAL DISCOVERY CONVERSATION
-    =================================== -->
+    <!-- =====================================
+         FREE INTRODUCTORY CONVERSATION
+    ===================================== -->
+
     <section class="contact-discovery">
 
       <div class="contact-discovery-inner">
@@ -495,8 +613,8 @@
 
           <p>
             The initial discovery conversation
-            is free: up to 30 minutes for
-            an individual or 40 minutes
+            is free: up to 30 minutes
+            for an individual or 40 minutes
             for a couple.
           </p>
 
@@ -504,7 +622,8 @@
             It's an opportunity to discuss
             what you're hoping to achieve,
             ask questions and understand
-            what working together might involve.
+            what working together
+            might involve.
           </p>
 
           <a
@@ -535,9 +654,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =====================================
          CLIENT TRUST
-    =================================== -->
+    ===================================== -->
+
     <section class="contact-trust section">
 
       <div class="contact-trust-quote">
@@ -576,9 +696,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =====================================
+       COMPACT FOOTER
+  ===================================== -->
+
   <footer class="site-footer">
 
     <img
@@ -612,39 +733,36 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
           class="footer-main-links"
           aria-label="Footer navigation"
         >
-
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
           <a href="reviews.html">Reviews</a>
           <a href="contact.html">Contact</a>
-
         </nav>
 
         <div class="footer-line"></div>
 
         <nav
           class="legal-links"
-          aria-label="Legal"
+          aria-label="Legal information"
         >
-
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
-
         </nav>
-
 
         <div class="footer-credentials">
 
@@ -664,9 +782,10 @@
           <div class="footer-regulatory">
 
             <p>
-              Jonathan Holdaway is authorised to
-              provide financial advice (excluding
-              the US) through regulated partner firms.
+              Jonathan Holdaway is authorised
+              to provide financial advice
+              (excluding the US) through
+              regulated partner firms.
             </p>
 
             <p>
@@ -682,8 +801,8 @@
 
             <p>
               Full regulatory details and
-              registration numbers are available
-              on request.
+              registration numbers are
+              available on request.
             </p>
 
           </div>
@@ -693,7 +812,6 @@
       </div>
 
     </div>
-
 
     <div class="footer-bottom">
 
