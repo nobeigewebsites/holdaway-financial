@@ -19,13 +19,190 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* =========================================
+       SERVICES PAGE REFINEMENTS
+    ========================================= */
+
+    .service-detail {
+      align-items: center;
+    }
+
+    .service-detail-image,
+    .service-detail-copy {
+      min-width: 0;
+    }
+
+    .service-detail-image {
+      overflow: hidden;
+    }
+
+    .service-detail-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .service-detail-copy h2,
+    .service-detail-copy p {
+      overflow-wrap: break-word;
+    }
+
+    .service-detail-copy .text-link {
+      display: inline-block;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .service-detail-copy .service-read-more {
+      display: block;
+      width: fit-content;
+      margin-top: 14px;
+      font-size: .92rem;
+    }
+
+    .service-audience-grid {
+      align-items: stretch;
+    }
+
+    .service-audience-card {
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .service-audience-card > img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* =========================================
+       PROCESS STEPS
+    ========================================= */
+
+    .services-process-grid {
+      align-items: stretch;
+    }
+
+    .services-process-grid article {
+      min-width: 0;
+    }
+
+    .services-process-grid article > span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      min-width: 64px;
+      min-height: 64px;
+      padding: 0;
+      box-sizing: border-box;
+      border-radius: 50%;
+      background: #B89560;
+      color: #292625;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .services-process-grid h3 {
+      overflow-wrap: break-word;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .service-detail-image img {
+        height: auto;
+        aspect-ratio: 16 / 10;
+      }
+
+      .services-process-grid article > span {
+        width: 58px;
+        height: 58px;
+        min-width: 58px;
+        min-height: 58px;
+      }
+
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =========================================
        HEADER
-  =================================== -->
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -52,14 +229,21 @@
         <span></span>
       </button>
 
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav
+        class="main-nav"
+        aria-label="Main navigation"
+      >
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
+
         <a
           href="services.html"
           class="active"
           aria-current="page"
-        >Services</a>
+        >
+          Services
+        </a>
+
         <a href="insights.html">Insights</a>
         <a href="guides.html">Resources</a>
         <a href="fees.html">Fees</a>
@@ -81,9 +265,10 @@
 
   <main>
 
-    <!-- ===================================
+    <!-- =========================================
          SERVICES HERO
-    =================================== -->
+    ========================================= -->
+
     <section class="inner-hero services-inner-hero">
 
       <img
@@ -130,9 +315,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTRODUCTION
-    =================================== -->
+    ========================================= -->
+
     <section class="services-intro section">
 
       <div class="services-intro-copy">
@@ -177,10 +363,10 @@
     </section>
 
 
-    <!-- ===================================
-         SERVICE 01
-         FINANCIAL PLANNING
-    =================================== -->
+    <!-- =========================================
+         SERVICE 01 — FINANCIAL PLANNING
+    ========================================= -->
+
     <section
       class="service-detail section"
       id="financial-planning"
@@ -230,15 +416,22 @@
           Talk about your plans →
         </a>
 
+        <a
+          href="long-term-planning.html"
+          class="text-link service-read-more"
+        >
+          Learn more about long-term financial planning →
+        </a>
+
       </div>
 
     </section>
 
 
-    <!-- ===================================
-         SERVICE 02
-         RETIREMENT PLANNING
-    =================================== -->
+    <!-- =========================================
+         SERVICE 02 — RETIREMENT PLANNING
+    ========================================= -->
+
     <section
       class="service-detail service-detail-reverse section"
       id="retirement-planning"
@@ -288,15 +481,22 @@
           Start planning for retirement →
         </a>
 
+        <a
+          href="financial-life-planning.html"
+          class="text-link service-read-more"
+        >
+          Explore retirement and Financial Life Planning →
+        </a>
+
       </div>
 
     </section>
 
 
-    <!-- ===================================
-         SERVICE 03
-         INVESTMENT PLANNING
-    =================================== -->
+    <!-- =========================================
+         SERVICE 03 — INVESTMENT PLANNING
+    ========================================= -->
+
     <section
       class="service-detail section"
       id="investment-planning"
@@ -305,8 +505,8 @@
       <div class="service-detail-image">
 
         <img
-          src="images/service-investment-planning.jpg"
-          alt="Financial planning overlooking the Mediterranean"
+          src="images/professionals.jpg"
+          alt="Professional considering long-term investment decisions"
           loading="lazy"
         >
 
@@ -346,15 +546,22 @@
           Discuss investment planning →
         </a>
 
+        <a
+          href="investment-planning.html"
+          class="text-link service-read-more"
+        >
+          Read more about Investment Planning →
+        </a>
+
       </div>
 
     </section>
 
 
-    <!-- ===================================
-         SERVICE 04
-         EXPAT FINANCIAL PLANNING
-    =================================== -->
+    <!-- =========================================
+         SERVICE 04 — EXPAT FINANCIAL PLANNING
+    ========================================= -->
+
     <section
       class="service-detail service-detail-reverse section"
       id="expat-financial"
@@ -405,15 +612,22 @@
           Talk about expat planning →
         </a>
 
+        <a
+          href="expat-financial-planning.html"
+          class="text-link service-read-more"
+        >
+          Learn more about Expat Financial Planning →
+        </a>
+
       </div>
 
     </section>
 
 
-    <!-- ===================================
-         SERVICE 05
-         PORTFOLIO REVIEW
-    =================================== -->
+    <!-- =========================================
+         SERVICE 05 — PORTFOLIO REVIEW
+    ========================================= -->
+
     <section
       class="service-detail section"
       id="portfolio-review"
@@ -463,15 +677,22 @@
           Request a portfolio review →
         </a>
 
+        <a
+          href="portfolio-rescue.html"
+          class="text-link service-read-more"
+        >
+          Read the Portfolio Rescue case study →
+        </a>
+
       </div>
 
     </section>
 
 
-    <!-- ===================================
-         SERVICE 06
-         CASHFLOW & WEALTH MANAGEMENT
-    =================================== -->
+    <!-- =========================================
+         SERVICE 06 — CASHFLOW & WEALTH
+    ========================================= -->
+
     <section
       class="service-detail service-detail-reverse section"
       id="cashflow-wealth"
@@ -521,14 +742,22 @@
           Explore long-term planning →
         </a>
 
+        <a
+          href="lifetime-cashflow-planning.html"
+          class="text-link service-read-more"
+        >
+          Discover Lifetime Cashflow Planning →
+        </a>
+
       </div>
 
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          WHO WE HELP
-    =================================== -->
+    ========================================= -->
+
     <section class="service-audiences section">
 
       <div class="section-heading-row">
@@ -551,6 +780,7 @@
       <div class="service-audience-grid">
 
         <!-- EXPATS -->
+
         <article
           class="service-audience-card"
           id="expats"
@@ -581,6 +811,7 @@
 
 
         <!-- PROFESSIONALS -->
+
         <article
           class="service-audience-card"
           id="professionals"
@@ -611,6 +842,7 @@
 
 
         <!-- FAMILIES -->
+
         <article
           class="service-audience-card"
           id="families"
@@ -644,9 +876,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          HOW IT WORKS
-    =================================== -->
+    ========================================= -->
+
     <section class="services-process">
 
       <div class="services-process-inner">
@@ -668,11 +901,10 @@
         <div class="services-process-grid">
 
           <!-- STEP 01 -->
+
           <article>
 
-            <span>
-              01
-            </span>
+            <span>01</span>
 
             <h3>
               Initial Conversation
@@ -687,11 +919,10 @@
 
 
           <!-- STEP 02 -->
+
           <article>
 
-            <span>
-              02
-            </span>
+            <span>02</span>
 
             <h3>
               Strategy &amp; Recommendations
@@ -706,11 +937,10 @@
 
 
           <!-- STEP 03 -->
+
           <article>
 
-            <span>
-              03
-            </span>
+            <span>03</span>
 
             <h3>
               Putting the Plan in Place
@@ -725,11 +955,10 @@
 
 
           <!-- STEP 04 -->
+
           <article>
 
-            <span>
-              04
-            </span>
+            <span>04</span>
 
             <h3>
               Review &amp; Ongoing Support
@@ -749,9 +978,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          FINAL CALL TO ACTION
-    =================================== -->
+    ========================================= -->
+
     <section class="services-cta">
 
       <div class="services-cta-image">
@@ -805,9 +1035,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -821,12 +1052,10 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
         <p>
@@ -841,7 +1070,6 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
@@ -850,10 +1078,17 @@
         >
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
+
           <a
             href="services.html"
             aria-current="page"
-          >Services</a>
+          >
+            Services
+          </a>
+
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
@@ -872,7 +1107,6 @@
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
         </nav>
-
 
         <div class="footer-credentials">
 
@@ -910,8 +1144,8 @@
             </p>
 
             <p>
-              Full regulatory details
-              and registration numbers are
+              Full regulatory details and
+              registration numbers are
               available on request.
             </p>
 
@@ -922,7 +1156,6 @@
       </div>
 
     </div>
-
 
     <div class="footer-bottom">
 
