@@ -20,13 +20,145 @@
 
   <link rel="stylesheet" href="style.css">
 
+  <style>
+    /* =========================================
+       REVIEWS PAGE REFINEMENTS
+    ========================================= */
+
+    .reviews-intro-copy,
+    .reviews-trust-copy,
+    .reviews-cta-copy {
+      min-width: 0;
+    }
+
+    .reviews-grid {
+      align-items: stretch;
+    }
+
+    .reviews-grid .review-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      height: 100%;
+    }
+
+    .review-card blockquote {
+      flex: 1 1 auto;
+      margin-bottom: 22px;
+      overflow-wrap: break-word;
+      line-height: 1.75;
+    }
+
+    .review-card .review-author {
+      display: block;
+      margin-top: auto;
+    }
+
+    .featured-review {
+      min-width: 0;
+    }
+
+    .featured-review blockquote {
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      overflow-wrap: break-word;
+    }
+
+    .reviews-trust-art {
+      min-width: 0;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .featured-review blockquote {
+        font-size: clamp(1.35rem, 5vw, 2rem);
+        line-height: 1.5;
+      }
+
+      .review-card blockquote {
+        line-height: 1.7;
+      }
+
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =========================================
        HEADER
-  =================================== -->
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -63,11 +195,15 @@
         <a href="insights.html">Insights</a>
         <a href="guides.html">Resources</a>
         <a href="fees.html">Fees</a>
+
         <a
           href="reviews.html"
           class="active"
           aria-current="page"
-        >Reviews</a>
+        >
+          Reviews
+        </a>
+
         <a href="contact.html">Contact</a>
       </nav>
 
@@ -82,12 +218,12 @@
 
   </header>
 
-
   <main>
 
-    <!-- ===================================
-         HERO
-    =================================== -->
+    <!-- =========================================
+         REVIEWS HERO
+    ========================================= -->
+
     <section class="inner-hero reviews-inner-hero">
 
       <img
@@ -136,9 +272,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTRODUCTION
-    =================================== -->
+    ========================================= -->
+
     <section class="reviews-intro section">
 
       <div class="reviews-intro-copy">
@@ -186,9 +323,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          FEATURED CLIENT REVIEW
-    =================================== -->
+    ========================================= -->
+
     <section class="featured-review section">
 
       <div
@@ -217,9 +355,10 @@
     </section>
 
 
-    <!-- ===================================
-         CLIENT REVIEWS GRID
-    =================================== -->
+    <!-- =========================================
+         CLIENT REVIEWS LIBRARY
+    ========================================= -->
+
     <section class="reviews-library section">
 
       <div class="section-heading-row">
@@ -241,7 +380,10 @@
 
       <div class="reviews-grid">
 
-        <!-- KRIS C -->
+        <!-- =====================================
+             KRIS C — DORSET
+        ===================================== -->
+
         <article class="review-card review-card-green">
 
           <span
@@ -264,7 +406,10 @@
         </article>
 
 
-        <!-- PETER G -->
+        <!-- =====================================
+             PETER G — MALAGA
+        ===================================== -->
+
         <article class="review-card review-card-gold">
 
           <span
@@ -288,7 +433,10 @@
         </article>
 
 
-        <!-- EMMA S -->
+        <!-- =====================================
+             EMMA S — DORSET
+        ===================================== -->
+
         <article class="review-card review-card-green">
 
           <span
@@ -311,7 +459,10 @@
         </article>
 
 
-        <!-- HARRY C -->
+        <!-- =====================================
+             HARRY C — DORSET
+        ===================================== -->
+
         <article class="review-card review-card-gold">
 
           <span
@@ -333,7 +484,10 @@
         </article>
 
 
-        <!-- GEOFF W -->
+        <!-- =====================================
+             GEOFF W — NORTHERN IRELAND
+        ===================================== -->
+
         <article class="review-card review-card-green">
 
           <span
@@ -356,7 +510,10 @@
         </article>
 
 
-        <!-- BOB J -->
+        <!-- =====================================
+             BOB J — HANTS
+        ===================================== -->
+
         <article class="review-card review-card-gold">
 
           <span
@@ -378,7 +535,10 @@
         </article>
 
 
-        <!-- JANET W -->
+        <!-- =====================================
+             JANET W — DORSET
+        ===================================== -->
+
         <article class="review-card review-card-green">
 
           <span
@@ -401,7 +561,10 @@
         </article>
 
 
-        <!-- NICOLA AND FAMILY -->
+        <!-- =====================================
+             NICOLA & FAMILY — UK/SPAIN
+        ===================================== -->
+
         <article class="review-card review-card-gold">
 
           <span
@@ -427,9 +590,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          TRUST AND RELATIONSHIPS
-    =================================== -->
+    ========================================= -->
+
     <section class="reviews-trust">
 
       <div class="reviews-trust-inner">
@@ -484,9 +648,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          FINAL CALL TO ACTION
-    =================================== -->
+    ========================================= -->
+
     <section class="reviews-cta section">
 
       <div class="reviews-cta-copy">
@@ -537,9 +702,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -553,12 +719,10 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
         <p>
@@ -573,7 +737,6 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
@@ -583,13 +746,20 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
+
           <a
             href="reviews.html"
             aria-current="page"
-          >Reviews</a>
+          >
+            Reviews
+          </a>
+
           <a href="contact.html">Contact</a>
         </nav>
 
