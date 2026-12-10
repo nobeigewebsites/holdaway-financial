@@ -19,13 +19,135 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* =========================================
+       LIFETIME CASHFLOW PAGE REFINEMENTS
+    ========================================= */
+
+    .article-hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .article-body,
+    .article-section,
+    .article-planning-copy {
+      min-width: 0;
+    }
+
+    .article-body p,
+    .article-body h2 {
+      overflow-wrap: break-word;
+    }
+
+    .article-cashflow-timeline,
+    .article-whatif-grid {
+      align-items: stretch;
+    }
+
+    .article-cashflow-step,
+    .article-whatif-card {
+      min-width: 0;
+    }
+
+    .article-planning-questions span {
+      border-color: rgba(184, 149, 96, .35);
+    }
+
+    .article-whatif-card {
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    @media (hover: hover) {
+      .article-whatif-card:hover {
+        transform: translateY(-3px);
+      }
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .article-whatif-card {
+        transition: none;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =========================================
        HEADER
-  =================================== -->
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -71,14 +193,16 @@
       </a>
 
     </div>
+
   </header>
 
 
   <main>
 
-    <!-- ===================================
+    <!-- =========================================
          ARTICLE HERO
-    =================================== -->
+    ========================================= -->
+
     <section class="article-hero">
 
       <img
@@ -131,9 +255,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTRODUCTION
-    =================================== -->
+    ========================================= -->
+
     <section class="article-intro section">
 
       <div class="article-intro-main">
@@ -185,12 +310,15 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          MAIN ARTICLE
-    =================================== -->
+    ========================================= -->
+
     <article class="article-body">
 
+
       <!-- WHY CASHFLOW PLANNING MATTERS -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -229,6 +357,7 @@
 
 
       <!-- PLANNING QUESTIONS -->
+
       <section class="article-planning-panel">
 
         <div class="article-planning-copy">
@@ -268,6 +397,7 @@
 
 
       <!-- BRINGING EVERYTHING TOGETHER -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -306,6 +436,7 @@
 
 
       <!-- THREE STAGES -->
+
       <section class="article-cashflow-timeline">
 
         <div class="article-cashflow-step">
@@ -351,6 +482,7 @@
 
 
       <!-- WHAT-IF SCENARIOS -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -383,6 +515,7 @@
 
 
       <!-- WHAT-IF CARDS -->
+
       <section class="article-whatif-grid">
 
         <div class="article-whatif-card">
@@ -449,6 +582,7 @@
 
 
       <!-- IMAGE BREAK -->
+
       <section class="article-image-break">
 
         <img
@@ -468,6 +602,7 @@
 
 
       <!-- RETIREMENT PLANNING -->
+
       <section class="article-section">
 
         <p class="eyebrow">
@@ -508,6 +643,7 @@
 
 
       <!-- RELATED RETIREMENT INSIGHT -->
+
       <section class="article-crosslink">
 
         <div>
@@ -540,6 +676,7 @@
 
 
       <!-- PROJECTIONS ARE NOT PREDICTIONS -->
+
       <section class="article-impact">
 
         <div class="article-impact-copy">
@@ -570,6 +707,7 @@
 
 
       <!-- UNDERSTANDING ASSUMPTIONS -->
+
       <section class="article-section">
 
         <p>
@@ -599,6 +737,7 @@
 
 
       <!-- ONGOING REVIEWS -->
+
       <section class="article-planning-panel">
 
         <div class="article-planning-copy">
@@ -635,6 +774,7 @@
 
 
       <!-- ARTICLE CONCLUSION -->
+
       <section class="article-ending">
 
         <div>
@@ -668,9 +808,10 @@
     </article>
 
 
-    <!-- ===================================
+    <!-- =========================================
          IMPORTANT INFORMATION
-    =================================== -->
+    ========================================= -->
+
     <section class="article-case-note section">
 
       <p>
@@ -684,9 +825,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          FINAL CALL TO ACTION
-    =================================== -->
+    ========================================= -->
+
     <section class="article-cta">
 
       <div class="article-cta-inner">
@@ -728,6 +870,7 @@
 
 
     <!-- BACK TO INSIGHTS -->
+
     <section class="article-return section">
 
       <a
@@ -742,9 +885,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -758,15 +902,15 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
-        <p>Your future. Without borders.</p>
+        <p>
+          Your future. Without borders.
+        </p>
 
         <img
           src="images/gold-squiggle.png"
@@ -775,7 +919,6 @@
         >
 
       </div>
-
 
       <div class="footer-navigation">
 
@@ -786,6 +929,9 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
@@ -797,14 +943,13 @@
 
         <nav
           class="legal-links"
-          aria-label="Legal"
+          aria-label="Legal information"
         >
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
         </nav>
-
 
         <div class="footer-credentials">
 
@@ -843,8 +988,8 @@
 
             <p>
               Full regulatory details and
-              registration numbers are available
-              on request.
+              registration numbers are
+              available on request.
             </p>
 
           </div>
@@ -854,7 +999,6 @@
       </div>
 
     </div>
-
 
     <div class="footer-bottom">
 
