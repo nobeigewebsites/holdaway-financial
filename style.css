@@ -6606,3 +6606,212 @@ button:focus-visible {
 
 }
 
+
+
+/* ============================================================
+   HOLDAWAY FINANCIAL SERVICES — BRAND REFRESH
+   DECEMBER 2026
+   Add to the VERY END of style.css.
+   Existing HTML and image filenames stay unchanged.
+   ============================================================ */
+
+:root {
+  --navy: #1F4D3A;
+  --navy-deep: #173C2E;
+  --blue: #7A0E24;
+  --green: #1F4D3A;
+  --gold: #B58B49;
+  --gold-light: #D4B174;
+  --cream: #FAF6EC;
+  --paper: #FFFCF7;
+  --white: #FFFFFF;
+  --ink: #33332E;
+  --muted: #565650;
+  --line: #DDD5C7;
+}
+
+/* HEADER */
+
+.site-header {
+  background: var(--cream);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .main-nav a {
+  color: var(--ink);
+}
+
+.site-header .main-nav a:hover,
+.site-header .main-nav a.active {
+  color: #7A0E24;
+}
+
+.site-header .main-nav a::after {
+  background: #B58B49;
+}
+
+.site-header .menu-toggle span {
+  background: #7A0E24;
+}
+
+/* LOGO */
+
+.site-header .brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72px;
+  object-fit: contain;
+}
+
+/* BUTTONS */
+
+.button-gold,
+.site-header .header-button {
+  background: #7A0E24;
+  color: #FFFFFF;
+}
+
+.button-gold:hover,
+.site-header .header-button:hover {
+  background: #5F091B;
+  color: #FFFFFF;
+}
+
+.button-green,
+.button-navy {
+  background: #1F4D3A;
+  color: #FFFFFF;
+}
+
+.button-green:hover,
+.button-navy:hover {
+  background: #173C2E;
+}
+
+/* HERO OVERLAYS */
+
+.inner-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(23, 60, 46, .96) 0%,
+    rgba(31, 77, 58, .84) 42%,
+    rgba(31, 77, 58, .31) 76%,
+    rgba(31, 77, 58, .08) 100%
+  );
+}
+
+.article-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(23, 60, 46, .97) 0%,
+    rgba(23, 60, 46, .89) 37%,
+    rgba(31, 77, 58, .59) 66%,
+    rgba(31, 77, 58, .18) 100%
+  );
+}
+
+.card-shade {
+  background: linear-gradient(
+    0deg,
+    rgba(23, 60, 46, .84) 0%,
+    rgba(23, 60, 46, .07) 62%
+  );
+}
+
+/* FINISHING TOUCHES */
+
+.hero {
+  background-color: #EEE5D9;
+}
+
+.value-card {
+  box-shadow: 0 8px 25px rgba(31, 77, 58, .07);
+}
+
+.footer-line {
+  background: rgba(181, 139, 73, .65);
+}
+
+/* FOOTER */
+
+.site-footer {
+  background: var(--cream);
+  color: var(--ink);
+  border-top: 3px solid #B58B49;
+}
+
+.site-footer .footer-main-links a,
+.site-footer .legal-links a {
+  color: var(--ink);
+}
+
+.site-footer .footer-main-links a:hover,
+.site-footer .legal-links a:hover {
+  color: #7A0E24;
+}
+
+.site-footer .regulatory,
+.site-footer .footer-regulatory,
+.site-footer .footer-regulatory p,
+.site-footer .footer-credentials,
+.site-footer .footer-credentials p {
+  color: #565650;
+}
+
+.site-footer .footer-bottom {
+  color: #565650;
+  border-top: 1px solid var(--line);
+}
+
+.site-footer .footer-compass {
+  opacity: .045;
+}
+
+.site-footer .footer-brand img[src$="hfs.png"] {
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 1150px) {
+
+  .site-header .main-nav {
+    background: var(--cream);
+  }
+
+  .site-header .main-nav a {
+    color: var(--ink);
+    border-top-color: var(--line);
+  }
+
+}
+
+/* MOBILE HERO OVERLAYS */
+
+@media (max-width: 760px) {
+
+  .inner-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(23, 60, 46, .94),
+      rgba(31, 77, 58, .76)
+    );
+  }
+
+  .article-hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(23, 60, 46, .46) 0%,
+      rgba(23, 60, 46, .82) 35%,
+      rgba(23, 60, 46, .98) 78%,
+      #173C2E 100%
+    );
+  }
+
+}
+
+
