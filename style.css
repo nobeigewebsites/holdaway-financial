@@ -1,35 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
 
-
-/* =====================================================
-   ROOT
-===================================================== */
-
 :root {
-  --navy: #002d49;
-  --navy-deep: #001f34;
-  --blue: #019cca;
-  --green: #50b848;
-  --gold: #c99632;
-  --gold-light: #d7aa50;
-  --cream: #f7f5ef;
-  --paper: #fbfaf7;
-  --white: #ffffff;
-  --ink: #10243c;
-  --muted: #526273;
-  --line: #ccd4da;
-
+  
+  --navy: #383431;
+  --navy-deep: #292625;
+  --blue: #74182A;
+  --green: #74182A;
+  --gold: #B89560;
+  --gold-light: #D4B174;
+  --cream: #FAF6EC;
+  --paper: #FFFCF8;
+  --white: #FFFFFF;
+  --ink: #302C2A;
+  --muted: #655D57;
+  --line: #DED4C5;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --script: "Caveat", cursive;
-
   --page: 1440px;
 }
-
-
-/* =====================================================
-   RESET
-===================================================== */
 
 * {
   box-sizing: border-box;
@@ -66,11 +55,6 @@ button {
   font: inherit;
 }
 
-
-/* =====================================================
-   TYPOGRAPHY
-===================================================== */
-
 h1,
 h2,
 h3,
@@ -89,11 +73,6 @@ h2 {
   font-size: clamp(2rem, 3vw, 3rem);
   line-height: 1.08;
 }
-
-
-/* =====================================================
-   SHARED
-===================================================== */
 
 .section {
   max-width: var(--page);
@@ -128,7 +107,7 @@ h2 {
 }
 
 .button-gold:hover {
-  background: #b98527;
+  background: #58101E;
 }
 
 .button-green {
@@ -137,7 +116,7 @@ h2 {
 }
 
 .button-green:hover {
-  background: #409c39;
+  background: #58101E;
 }
 
 .button-navy {
@@ -148,11 +127,6 @@ h2 {
 .button-navy:hover {
   background: var(--navy-deep);
 }
-
-
-/* =====================================================
-   HEADER
-===================================================== */
 
 .site-header {
   position: relative;
@@ -223,16 +197,11 @@ h2 {
   display: none;
 }
 
-
-/* =====================================================
-   HERO
-===================================================== */
-
 .hero {
   position: relative;
   min-height: 535px;
   overflow: hidden;
-  background: #dce7eb;
+  background: #EEE5D9;
 }
 
 .hero-image {
@@ -324,11 +293,6 @@ h2 {
   transform: rotate(-7deg);
 }
 
-
-/* =====================================================
-   TRUST STRIP
-===================================================== */
-
 .trust-strip {
   max-width: var(--page);
   margin: 0 auto;
@@ -369,13 +333,8 @@ h2 {
 .trust-divider {
   width: 1px;
   height: 70px;
-  background: #cfd8df;
+  background: #DED4C5;
 }
-
-
-/* =====================================================
-   WHO WE HELP
-===================================================== */
 
 .who-we-help {
   display: grid;
@@ -428,8 +387,8 @@ h2 {
   background:
     linear-gradient(
       0deg,
-      rgba(0, 26, 45, 0.82) 0%,
-      rgba(0, 26, 45, 0.05) 60%
+      rgba(41, 38, 37, 0.82) 0%,
+      rgba(41, 38, 37, 0.05) 60%
     );
 }
 
@@ -510,11 +469,6 @@ h2 {
   background: var(--gold);
 }
 
-
-/* =====================================================
-   SERVICES
-===================================================== */
-
 .services-preview {
   padding-top: 24px;
 }
@@ -564,8 +518,8 @@ h2 {
   background:
     linear-gradient(
       0deg,
-      rgba(0, 35, 58, 0.9) 0%,
-      rgba(0, 35, 58, 0.08) 65%
+      rgba(56, 52, 49, 0.9) 0%,
+      rgba(56, 52, 49, 0.08) 65%
     );
 }
 
@@ -581,11 +535,6 @@ h2 {
   font-size: 1rem;
   line-height: 1.22;
 }
-
-
-/* =====================================================
-   PROCESS
-===================================================== */
 
 .process-area {
   margin-top: 28px;
@@ -642,7 +591,7 @@ h2 {
 .process-line {
   flex: 1;
   height: 1px;
-  background: #7892a4;
+  background: #B89560;
 }
 
 .process-step h3 {
@@ -674,11 +623,6 @@ h2 {
   margin-top: 6px;
 }
 
-
-/* =====================================================
-   GLOBAL BANNER
-===================================================== */
-
 .global-banner {
   max-width: var(--page);
   margin: 0 auto;
@@ -703,7 +647,7 @@ h2 {
 .global-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 45, 73, 0.15);
+  background: rgba(56, 52, 49, 0.15);
 }
 
 .global-script {
@@ -747,11 +691,6 @@ h2 {
   margin-bottom: 20px;
   font-size: 0.9rem;
 }
-
-
-/* =====================================================
-   ABOUT
-===================================================== */
 
 .about-preview {
   display: grid;
@@ -828,18 +767,13 @@ h2 {
   line-height: 1;
 }
 
-
-/* =====================================================
-   CREDENTIALS
-===================================================== */
-
 .credentials {
   display: grid;
   grid-template-columns: 1.6fr 1fr;
   align-items: center;
   gap: 70px;
 
-  border-top: 1px solid #dce1e4;
+  border-top: 1px solid #DED4C5;
 }
 
 .credential-copy {
@@ -866,11 +800,6 @@ h2 {
 .credential-logo img {
   max-width: 330px;
 }
-
-
-/* =====================================================
-   FOOTER
-===================================================== */
 
 .site-footer {
   position: relative;
@@ -945,7 +874,7 @@ h2 {
   height: 1px;
   margin: 34px 0 24px;
 
-  background: rgba(201, 150, 50, 0.7);
+  background: rgba(184, 149, 96, 0.7);
 }
 
 .legal-links {
@@ -978,11 +907,6 @@ h2 {
 
   font-size: 0.72rem;
 }
-
-
-/* =====================================================
-   TABLET
-===================================================== */
 
 @media (max-width: 1100px) {
 
@@ -1060,11 +984,6 @@ h2 {
   }
 
 }
-
-
-/* =====================================================
-   MOBILE
-===================================================== */
 
 @media (max-width: 780px) {
 
@@ -1304,11 +1223,6 @@ h2 {
 
 }
 
-
-/* =====================================================
-   SMALL MOBILE
-===================================================== */
-
 @media (max-width: 480px) {
 
   .hero-content h1 {
@@ -1332,12 +1246,6 @@ h2 {
   }
 
 }
-
-
-
-/* =====================================================
-   INTERNAL PAGE HERO
-===================================================== */
 
 .inner-hero {
   position: relative;
@@ -1363,10 +1271,10 @@ h2 {
   background:
     linear-gradient(
       90deg,
-      rgba(0, 31, 52, 0.96) 0%,
-      rgba(0, 45, 73, 0.88) 38%,
-      rgba(0, 45, 73, 0.32) 68%,
-      rgba(0, 45, 73, 0.08) 100%
+      rgba(41, 38, 37, 0.96) 0%,
+      rgba(56, 52, 49, 0.88) 38%,
+      rgba(56, 52, 49, 0.32) 68%,
+      rgba(56, 52, 49, 0.08) 100%
     );
 }
 
@@ -1420,11 +1328,6 @@ h2 {
 
   transform: rotate(-5deg);
 }
-
-
-/* =====================================================
-   ABOUT MAIN
-===================================================== */
 
 .about-main {
   display: grid;
@@ -1483,11 +1386,6 @@ h2 {
   font-size: 1.45rem;
   line-height: 1.4;
 }
-
-
-/* =====================================================
-   ABOUT PHILOSOPHY
-===================================================== */
 
 .about-philosophy {
   background: #f0ece4;
@@ -1554,11 +1452,6 @@ h2 {
   opacity: 0.07;
 }
 
-
-/* =====================================================
-   ABOUT CREDENTIALS
-===================================================== */
-
 .about-credentials {
   display: grid;
   grid-template-columns: 0.9fr 1.6fr;
@@ -1586,11 +1479,6 @@ h2 {
   max-width: 680px;
 }
 
-
-/* =====================================================
-   VALUES
-===================================================== */
-
 .values-section {
   padding-top: 25px;
 }
@@ -1610,7 +1498,7 @@ h2 {
 
   border-top: 3px solid var(--gold);
 
-  box-shadow: 0 8px 25px rgba(0, 31, 52, 0.06);
+  box-shadow: 0 8px 25px rgba(41, 38, 37, 0.06);
 }
 
 .value-number {
@@ -1638,11 +1526,6 @@ h2 {
   color: var(--muted);
 }
 
-
-/* =====================================================
-   ABOUT GLOBAL
-===================================================== */
-
 .about-global {
   max-width: var(--page);
   margin: 0 auto;
@@ -1669,7 +1552,7 @@ h2 {
   position: absolute;
   inset: 0;
 
-  background: rgba(0, 45, 73, 0.18);
+  background: rgba(56, 52, 49, 0.18);
 }
 
 .about-global-script {
@@ -1712,11 +1595,6 @@ h2 {
   color: var(--gold-light);
 }
 
-
-/* =====================================================
-   ABOUT CTA
-===================================================== */
-
 .about-cta {
   display: flex;
   align-items: center;
@@ -1747,11 +1625,6 @@ h2 {
   transform: rotate(-4deg);
 }
 
-
-/* =====================================================
-   ABOUT TABLET
-===================================================== */
-
 @media (max-width: 1000px) {
 
   .about-main {
@@ -1768,11 +1641,6 @@ h2 {
   }
 
 }
-
-
-/* =====================================================
-   ABOUT MOBILE
-===================================================== */
 
 @media (max-width: 780px) {
 
@@ -1851,18 +1719,6 @@ h2 {
 
 }
 
-/* =========================================================
-   HOLDAWAY FINANCIAL SERVICES
-   INTERNAL PAGES MEGA PASS
-   Services / Insights / Resources / Fees / Reviews
-   Contact / Legal Pages
-   ========================================================= */
-
-
-/* =========================================================
-   SHARED INTERNAL PAGE HELPERS
-   ========================================================= */
-
 .section {
   width: min(1180px, calc(100% - 48px));
   margin-inline: auto;
@@ -1914,11 +1770,6 @@ h2 {
   color: var(--green);
 }
 
-
-/* =========================================================
-   SHARED INNER HERO
-   ========================================================= */
-
 .inner-hero {
   position: relative;
   min-height: 520px;
@@ -1943,10 +1794,10 @@ h2 {
   background:
     linear-gradient(
       90deg,
-      rgba(0, 31, 52, 0.94) 0%,
-      rgba(0, 45, 73, 0.83) 42%,
-      rgba(0, 45, 73, 0.26) 75%,
-      rgba(0, 45, 73, 0.08) 100%
+      rgba(41, 38, 37, 0.94) 0%,
+      rgba(56, 52, 49, 0.83) 42%,
+      rgba(56, 52, 49, 0.26) 75%,
+      rgba(56, 52, 49, 0.08) 100%
     );
   z-index: -2;
 }
@@ -2003,11 +1854,6 @@ h2 {
   text-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
 }
 
-
-/* =========================================================
-   BUTTON ADDITIONS
-   ========================================================= */
-
 .button-outline-dark {
   background: transparent;
   border: 1px solid var(--navy);
@@ -2018,11 +1864,6 @@ h2 {
   background: var(--navy);
   color: var(--white);
 }
-
-
-/* =========================================================
-   SERVICES PAGE
-   ========================================================= */
 
 .services-intro,
 .service-intro {
@@ -2099,7 +1940,7 @@ h2 {
   position: relative;
   padding: 11px 0 11px 30px;
   color: var(--ink);
-  border-bottom: 1px solid rgba(0, 45, 73, 0.1);
+  border-bottom: 1px solid rgba(56, 52, 49, 0.1);
 }
 
 .service-detail-copy li::before,
@@ -2123,7 +1964,7 @@ h2 {
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: 2px;
-  box-shadow: 20px 20px 0 rgba(201, 150, 50, 0.15);
+  box-shadow: 20px 20px 0 rgba(184, 149, 96, 0.15);
 }
 
 .services-audiences,
@@ -2190,7 +2031,7 @@ h2 {
 .process-step {
   position: relative;
   padding: 0 28px;
-  border-left: 1px solid rgba(0, 45, 73, 0.18);
+  border-left: 1px solid rgba(56, 52, 49, 0.18);
 }
 
 .process-step:first-child {
@@ -2242,11 +2083,6 @@ h2 {
   color: var(--muted);
   line-height: 1.8;
 }
-
-
-/* =========================================================
-   INSIGHTS
-   ========================================================= */
 
 .insights-intro {
   max-width: 850px;
@@ -2329,7 +2165,7 @@ h2 {
 .insight-card {
   position: relative;
   background: var(--white);
-  border: 1px solid rgba(0, 45, 73, 0.11);
+  border: 1px solid rgba(56, 52, 49, 0.11);
   padding: 34px;
   min-height: 310px;
   display: flex;
@@ -2341,7 +2177,7 @@ h2 {
 
 .insight-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 16px 40px rgba(0, 31, 52, 0.08);
+  box-shadow: 0 16px 40px rgba(41, 38, 37, 0.08);
 }
 
 .insight-card h3 {
@@ -2361,7 +2197,7 @@ h2 {
 .insight-card .insight-status {
   margin-top: auto;
   color: var(--gold);
-  border-color: rgba(201, 150, 50, 0.32);
+  border-color: rgba(184, 149, 96, 0.32);
 }
 
 .insights-quote,
@@ -2393,12 +2229,6 @@ h2 {
   color: var(--muted);
 }
 
-
-/* =========================================================
-   RESOURCES PAGE
-   guides.html remains filename
-   ========================================================= */
-
 .resources-intro {
   max-width: 900px;
   text-align: center;
@@ -2424,7 +2254,7 @@ h2 {
 .resource-card {
   position: relative;
   background: var(--white);
-  border: 1px solid rgba(0, 45, 73, 0.12);
+  border: 1px solid rgba(56, 52, 49, 0.12);
   padding: 36px;
   min-height: 280px;
   display: flex;
@@ -2437,8 +2267,8 @@ h2 {
 
 .resource-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(201, 150, 50, 0.55);
-  box-shadow: 0 18px 45px rgba(0, 31, 52, 0.08);
+  border-color: rgba(184, 149, 96, 0.55);
+  box-shadow: 0 18px 45px rgba(41, 38, 37, 0.08);
 }
 
 .resource-card .eyebrow,
@@ -2489,11 +2319,6 @@ h2 {
   color: var(--muted);
   line-height: 1.75;
 }
-
-
-/* =========================================================
-   FEES
-   ========================================================= */
 
 .fees-intro {
   max-width: 900px;
@@ -2554,7 +2379,7 @@ h2 {
 
 .fee-card {
   background: var(--white);
-  border: 1px solid rgba(0, 45, 73, 0.12);
+  border: 1px solid rgba(56, 52, 49, 0.12);
   padding: 32px;
 }
 
@@ -2585,7 +2410,7 @@ h2 {
   justify-content: space-between;
   gap: 20px;
   padding: 13px 0;
-  border-top: 1px solid rgba(0, 45, 73, 0.1);
+  border-top: 1px solid rgba(56, 52, 49, 0.1);
 }
 
 .fee-card-highlight .fee-pair,
@@ -2610,7 +2435,7 @@ h2 {
 .additional-fees {
   margin-top: 40px;
   background: var(--paper);
-  border: 1px solid rgba(0, 45, 73, 0.12);
+  border: 1px solid rgba(56, 52, 49, 0.12);
 }
 
 .hourly-rate-row,
@@ -2619,7 +2444,7 @@ h2 {
   grid-template-columns: 1fr auto;
   gap: 30px;
   padding: 18px 25px;
-  border-bottom: 1px solid rgba(0, 45, 73, 0.1);
+  border-bottom: 1px solid rgba(56, 52, 49, 0.1);
 }
 
 .hourly-rate-row:last-child,
@@ -2651,7 +2476,7 @@ h2 {
   border-top: 5px solid var(--green);
   background: var(--white);
   padding: 32px;
-  box-shadow: 0 8px 28px rgba(0, 31, 52, 0.06);
+  box-shadow: 0 8px 28px rgba(41, 38, 37, 0.06);
 }
 
 .support-card h3,
@@ -2751,12 +2576,6 @@ h2 {
   font-weight: 700;
 }
 
-
-/* =========================================================
-   REVIEWS PAGE
-   YES, THIS BUGGER IS INCLUDED 😂
-   ========================================================= */
-
 .reviews-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
@@ -2816,7 +2635,7 @@ h2 {
   font-family: "Playfair Display", serif;
   font-size: 14rem;
   line-height: 1;
-  color: rgba(201, 150, 50, 0.15);
+  color: rgba(184, 149, 96, 0.15);
 }
 
 .featured-review blockquote {
@@ -2864,12 +2683,12 @@ h2 {
 }
 
 .review-card-green {
-  background: rgba(80, 184, 72, 0.1);
+  background: rgba(116, 24, 42, 0.1);
   border-top: 5px solid var(--green);
 }
 
 .review-card-gold {
-  background: rgba(201, 150, 50, 0.1);
+  background: rgba(184, 149, 96, 0.1);
   border-top: 5px solid var(--gold);
 }
 
@@ -2879,7 +2698,7 @@ h2 {
   top: -32px;
   font-family: "Playfair Display", serif;
   font-size: 9rem;
-  color: rgba(0, 45, 73, 0.08);
+  color: rgba(56, 52, 49, 0.08);
 }
 
 .review-card blockquote {
@@ -2985,11 +2804,6 @@ h2 {
   margin: 18px auto 0;
 }
 
-
-/* =========================================================
-   CONTACT PAGE
-   ========================================================= */
-
 .contact-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(240px, 0.7fr);
@@ -3051,7 +2865,7 @@ h2 {
   display: flex;
   flex-direction: column;
   background: var(--cream);
-  border: 1px solid rgba(0, 45, 73, 0.1);
+  border: 1px solid rgba(56, 52, 49, 0.1);
   padding: 38px;
   min-height: 355px;
 }
@@ -3166,8 +2980,8 @@ h2 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1px;
-  background: rgba(0, 45, 73, 0.12);
-  border: 1px solid rgba(0, 45, 73, 0.12);
+  background: rgba(56, 52, 49, 0.12);
+  border: 1px solid rgba(56, 52, 49, 0.12);
 }
 
 .contact-next-grid article {
@@ -3259,19 +3073,13 @@ h2 {
   line-height: 1.7;
 }
 
-
-/* =========================================================
-   LEGAL PAGES
-   Privacy / Cookies / Terms / Disclaimer
-   ========================================================= */
-
 .legal-hero {
   position: relative;
   overflow: hidden;
   background:
     radial-gradient(
       circle at 88% 25%,
-      rgba(80, 184, 72, 0.15),
+      rgba(116, 24, 42, 0.15),
       transparent 25%
     ),
     var(--navy);
@@ -3338,7 +3146,7 @@ h2 {
   padding: 11px 0;
   color: var(--muted);
   text-decoration: none;
-  border-bottom: 1px solid rgba(0, 45, 73, 0.1);
+  border-bottom: 1px solid rgba(56, 52, 49, 0.1);
   transition:
     color 0.2s ease,
     padding-left 0.2s ease;
@@ -3408,11 +3216,6 @@ h2 {
   color: var(--navy);
 }
 
-
-/* =========================================================
-   INTERNAL NAV ACTIVE STATE
-   ========================================================= */
-
 .main-nav a.active {
   color: var(--gold-light);
 }
@@ -3420,11 +3223,6 @@ h2 {
 .main-nav a.active::after {
   transform: scaleX(1);
 }
-
-
-/* =========================================================
-   RESPONSIVE — TABLET
-   ========================================================= */
 
 @media (max-width: 1000px) {
 
@@ -3483,11 +3281,6 @@ h2 {
 
 }
 
-
-/* =========================================================
-   RESPONSIVE — MOBILE
-   ========================================================= */
-
 @media (max-width: 760px) {
 
   .section {
@@ -3518,8 +3311,8 @@ h2 {
     background:
       linear-gradient(
         90deg,
-        rgba(0, 31, 52, 0.94),
-        rgba(0, 45, 73, 0.72)
+        rgba(41, 38, 37, 0.94),
+        rgba(56, 52, 49, 0.72)
       );
   }
 
@@ -3560,7 +3353,7 @@ h2 {
   .process-step:first-child,
   .process-step:nth-child(3) {
     border-left: 0;
-    border-top: 1px solid rgba(0, 45, 73, 0.16);
+    border-top: 1px solid rgba(56, 52, 49, 0.16);
     padding: 25px 0 0;
   }
 
@@ -3710,11 +3503,6 @@ h2 {
 
 }
 
-
-/* =========================================================
-   VERY SMALL SCREENS
-   ========================================================= */
-
 @media (max-width: 430px) {
 
   .inner-hero-content h1 {
@@ -3742,12 +3530,6 @@ h2 {
   }
 
 }
-
-
-
-/* =========================================================
-   HOMEPAGE REVIEWS
-   ========================================================= */
 
 .home-reviews {
   background: var(--cream);
@@ -3810,7 +3592,7 @@ h2 {
   top: -32px;
   font-family: "Playfair Display", serif;
   font-size: 9rem;
-  color: rgba(0, 45, 73, 0.07);
+  color: rgba(56, 52, 49, 0.07);
 }
 
 .home-review-card blockquote {
@@ -3859,16 +3641,6 @@ h2 {
 
 }
 
-/* =========================================================
-   ARTICLE / INSIGHT PAGES
-   Shared across all long-form Insight articles
-   ========================================================= */
-
-
-/* ---------------------------------------------------------
-   ARTICLE HERO
-   --------------------------------------------------------- */
-
 .article-hero {
   position: relative;
   width: 100%;
@@ -3894,10 +3666,10 @@ h2 {
   background:
     linear-gradient(
       90deg,
-      rgba(0, 31, 52, 0.97) 0%,
-      rgba(0, 31, 52, 0.90) 37%,
-      rgba(0, 31, 52, 0.60) 64%,
-      rgba(0, 31, 52, 0.20) 100%
+      rgba(41, 38, 37, 0.97) 0%,
+      rgba(41, 38, 37, 0.90) 37%,
+      rgba(41, 38, 37, 0.60) 64%,
+      rgba(41, 38, 37, 0.20) 100%
     );
 }
 
@@ -3974,11 +3746,6 @@ h2 {
   transform: rotate(-3deg);
 }
 
-
-/* ---------------------------------------------------------
-   SHARED EYEBROW
-   --------------------------------------------------------- */
-
 .article-body .eyebrow,
 .article-intro .eyebrow,
 .article-cta .eyebrow,
@@ -3997,11 +3764,6 @@ h2 {
 .article-hero .eyebrow-light {
   color: var(--gold-light);
 }
-
-
-/* ---------------------------------------------------------
-   ARTICLE INTRO
-   --------------------------------------------------------- */
 
 .article-intro {
   display: grid;
@@ -4063,11 +3825,6 @@ h2 {
   margin-top: 24px;
 }
 
-
-/* ---------------------------------------------------------
-   MAIN ARTICLE BODY
-   --------------------------------------------------------- */
-
 .article-body {
   width: 100%;
   overflow: hidden;
@@ -4080,7 +3837,7 @@ h2 {
 }
 
 .article-section + .article-section {
-  border-top: 1px solid rgba(204, 212, 218, 0.55);
+  border-top: 1px solid rgba(222, 212, 197, 0.55);
 }
 
 .article-section h2 {
@@ -4108,12 +3865,6 @@ h2 {
 .article-section strong {
   color: var(--ink);
 }
-
-
-/* ---------------------------------------------------------
-   NUMBER / STAT BLOCK
-   Portfolio Rescue
-   --------------------------------------------------------- */
 
 .article-numbers {
   width: min(1060px, calc(100% - 48px));
@@ -4152,11 +3903,6 @@ h2 {
   line-height: 1.65;
 }
 
-
-/* ---------------------------------------------------------
-   DARK IMPACT PANEL
-   --------------------------------------------------------- */
-
 .article-impact {
   position: relative;
   width: min(1180px, calc(100% - 48px));
@@ -4170,7 +3916,7 @@ h2 {
   background:
     radial-gradient(
       circle at 85% 25%,
-      rgba(1, 156, 202, 0.15),
+      rgba(116, 24, 42, 0.15),
       transparent 35%
     ),
     var(--navy-deep);
@@ -4206,11 +3952,6 @@ h2 {
   text-align: center;
   transform: rotate(-4deg);
 }
-
-
-/* ---------------------------------------------------------
-   PLANNING PANEL / QUESTION LIST
-   --------------------------------------------------------- */
 
 .article-planning-panel {
   width: min(1080px, calc(100% - 48px));
@@ -4262,7 +4003,7 @@ h2 {
   font-family: var(--font-sans);
   font-size: 0.98rem;
   line-height: 1.5;
-  border-bottom: 1px solid rgba(204, 212, 218, 0.65);
+  border-bottom: 1px solid rgba(222, 212, 197, 0.65);
 }
 
 .article-planning-questions span:last-child {
@@ -4277,11 +4018,6 @@ h2 {
   color: var(--green);
   font-weight: 800;
 }
-
-
-/* ---------------------------------------------------------
-   PORTFOLIO FEE COMPARISON
-   --------------------------------------------------------- */
 
 .article-comparison {
   width: min(960px, calc(100% - 48px));
@@ -4363,11 +4099,6 @@ h2 {
   font-weight: 800;
 }
 
-
-/* ---------------------------------------------------------
-   PORTFOLIO RESULT PANEL
-   --------------------------------------------------------- */
-
 .article-result {
   width: min(960px, calc(100% - 48px));
   margin: 60px auto;
@@ -4376,7 +4107,7 @@ h2 {
   background:
     radial-gradient(
       circle at 50% 0%,
-      rgba(80, 184, 72, 0.17),
+      rgba(116, 24, 42, 0.17),
       transparent 40%
     ),
     var(--navy-deep);
@@ -4407,11 +4138,6 @@ h2 {
   color: rgba(255, 255, 255, 0.74);
   line-height: 1.7;
 }
-
-
-/* ---------------------------------------------------------
-   CASHFLOW 3-STEP TIMELINE
-   --------------------------------------------------------- */
 
 .article-cashflow-timeline {
   width: min(1080px, calc(100% - 48px));
@@ -4456,11 +4182,6 @@ h2 {
   line-height: 1.7;
 }
 
-
-/* ---------------------------------------------------------
-   WHAT IF GRID
-   --------------------------------------------------------- */
-
 .article-whatif-grid {
   width: min(1080px, calc(100% - 48px));
   margin: 0 auto 70px;
@@ -4482,7 +4203,7 @@ h2 {
 .article-whatif-card:hover {
   transform: translateY(-4px);
   border-bottom-color: var(--green);
-  box-shadow: 0 15px 35px rgba(0, 45, 73, 0.08);
+  box-shadow: 0 15px 35px rgba(56, 52, 49, 0.08);
 }
 
 .article-whatif-card > span {
@@ -4508,11 +4229,6 @@ h2 {
   line-height: 1.7;
 }
 
-
-/* ---------------------------------------------------------
-   FULL-WIDTH IMAGE BREAK
-   --------------------------------------------------------- */
-
 .article-image-break {
   position: relative;
   width: min(1180px, calc(100% - 48px));
@@ -4533,8 +4249,8 @@ h2 {
   background:
     linear-gradient(
       90deg,
-      rgba(0, 31, 52, 0.75),
-      rgba(0, 31, 52, 0.15)
+      rgba(41, 38, 37, 0.75),
+      rgba(41, 38, 37, 0.15)
     );
 }
 
@@ -4549,11 +4265,6 @@ h2 {
   line-height: 0.95;
   transform: rotate(-2deg);
 }
-
-
-/* ---------------------------------------------------------
-   RELATED ARTICLE CROSS-LINK
-   --------------------------------------------------------- */
 
 .article-crosslink {
   width: min(920px, calc(100% - 48px));
@@ -4597,11 +4308,6 @@ h2 {
   border-color: var(--green);
 }
 
-
-/* ---------------------------------------------------------
-   ARTICLE ENDING
-   --------------------------------------------------------- */
-
 .article-ending {
   width: min(1080px, calc(100% - 48px));
   margin: 70px auto 35px;
@@ -4644,11 +4350,6 @@ h2 {
   color: var(--navy);
 }
 
-
-/* ---------------------------------------------------------
-   DISCLAIMER / INFORMATION NOTE
-   --------------------------------------------------------- */
-
 .article-case-note {
   padding-top: 25px;
   padding-bottom: 65px;
@@ -4665,18 +4366,13 @@ h2 {
   border: 1px solid var(--line);
 }
 
-
-/* ---------------------------------------------------------
-   ARTICLE CTA
-   --------------------------------------------------------- */
-
 .article-cta {
   position: relative;
   overflow: hidden;
   background:
     radial-gradient(
       circle at 85% 50%,
-      rgba(1, 156, 202, 0.16),
+      rgba(116, 24, 42, 0.16),
       transparent 32%
     ),
     var(--navy-deep);
@@ -4724,21 +4420,11 @@ h2 {
   transform: rotate(-4deg);
 }
 
-
-/* ---------------------------------------------------------
-   RETURN TO INSIGHTS
-   --------------------------------------------------------- */
-
 .article-return {
   padding-top: 38px;
   padding-bottom: 38px;
   text-align: center;
 }
-
-
-/* =========================================================
-   ARTICLE TABLET
-   ========================================================= */
 
 @media (max-width: 980px) {
 
@@ -4750,9 +4436,9 @@ h2 {
     background:
       linear-gradient(
         90deg,
-        rgba(0, 31, 52, 0.96) 0%,
-        rgba(0, 31, 52, 0.84) 58%,
-        rgba(0, 31, 52, 0.48) 100%
+        rgba(41, 38, 37, 0.96) 0%,
+        rgba(41, 38, 37, 0.84) 58%,
+        rgba(41, 38, 37, 0.48) 100%
       );
   }
 
@@ -4824,11 +4510,6 @@ h2 {
 
 }
 
-
-/* =========================================================
-   ARTICLE MOBILE
-   ========================================================= */
-
 @media (max-width: 760px) {
 
   .article-hero {
@@ -4844,9 +4525,9 @@ h2 {
     background:
       linear-gradient(
         180deg,
-        rgba(0, 31, 52, 0.46) 0%,
-        rgba(0, 31, 52, 0.82) 35%,
-        rgba(0, 31, 52, 0.98) 78%,
+        rgba(41, 38, 37, 0.46) 0%,
+        rgba(41, 38, 37, 0.82) 35%,
+        rgba(41, 38, 37, 0.98) 78%,
         var(--navy-deep) 100%
       );
   }
@@ -4883,9 +4564,6 @@ h2 {
     display: none;
   }
 
-
-  /* intro */
-
   .article-intro {
     width: calc(100% - 36px);
     padding-top: 65px;
@@ -4908,9 +4586,6 @@ h2 {
     font-size: 2.7rem;
   }
 
-
-  /* standard sections */
-
   .article-section {
     width: calc(100% - 36px);
     padding: 58px 0;
@@ -4924,9 +4599,6 @@ h2 {
     font-size: 0.98rem;
     line-height: 1.8;
   }
-
-
-  /* numbers */
 
   .article-numbers {
     width: calc(100% - 36px);
@@ -4946,9 +4618,6 @@ h2 {
     font-size: 3.8rem;
   }
 
-
-  /* impact */
-
   .article-impact {
     width: calc(100% - 36px);
     min-height: auto;
@@ -4963,9 +4632,6 @@ h2 {
   .article-impact-script {
     font-size: 3rem;
   }
-
-
-  /* planning panels */
 
   .article-planning-panel {
     width: calc(100% - 36px);
@@ -4984,9 +4650,6 @@ h2 {
     padding: 28px;
   }
 
-
-  /* portfolio comparison */
-
   .article-comparison {
     width: calc(100% - 36px);
     grid-template-columns: 1fr;
@@ -5004,9 +4667,6 @@ h2 {
     text-align: center;
   }
 
-
-  /* result */
-
   .article-result {
     width: calc(100% - 36px);
     padding: 58px 25px;
@@ -5019,9 +4679,6 @@ h2 {
   .article-result-number {
     font-size: clamp(4rem, 18vw, 6rem);
   }
-
-
-  /* timeline */
 
   .article-cashflow-timeline {
     width: calc(100% - 36px);
@@ -5037,9 +4694,6 @@ h2 {
     border-top: 1px solid var(--line);
   }
 
-
-  /* what if */
-
   .article-whatif-grid {
     width: calc(100% - 36px);
     grid-template-columns: 1fr;
@@ -5049,9 +4703,6 @@ h2 {
   .article-whatif-card {
     padding: 35px 28px;
   }
-
-
-  /* image break */
 
   .article-image-break {
     width: calc(100% - 36px);
@@ -5066,9 +4717,6 @@ h2 {
     font-size: clamp(2.7rem, 12vw, 4rem);
   }
 
-
-  /* crosslinks */
-
   .article-crosslink {
     width: calc(100% - 36px);
     margin: 35px auto;
@@ -5078,9 +4726,6 @@ h2 {
   .article-crosslink h2 {
     font-size: clamp(2.25rem, 10vw, 3.2rem);
   }
-
-
-  /* ending */
 
   .article-ending {
     width: calc(100% - 36px);
@@ -5096,9 +4741,6 @@ h2 {
     font-size: 1.4rem !important;
   }
 
-
-  /* disclaimer */
-
   .article-case-note {
     width: calc(100% - 36px);
     padding-top: 20px;
@@ -5109,9 +4751,6 @@ h2 {
     padding: 22px;
     font-size: 0.76rem;
   }
-
-
-  /* CTA */
 
   .article-cta-inner {
     width: calc(100% - 36px);
@@ -5133,11 +4772,6 @@ h2 {
   }
 
 }
-
-
-/* =========================================================
-   VERY SMALL MOBILE
-   ========================================================= */
 
 @media (max-width: 430px) {
 
@@ -5180,13 +4814,6 @@ h2 {
 
 }
 
-/* =========================================================
-   ARTICLE TYPOGRAPHY ALIGNMENT
-   Match the main Holdaway website
-   ========================================================= */
-
-/* Major editorial headings */
-
 .article-hero h1,
 .article-intro h2,
 .article-section h2,
@@ -5200,16 +4827,10 @@ h2 {
   font-weight: 500 !important;
 }
 
-
-/* Hero title — same elegant editorial character as main pages */
-
 .article-hero h1 {
   letter-spacing: -0.035em !important;
   line-height: 0.98 !important;
 }
-
-
-/* Smaller article headings */
 
 .article-cashflow-step h3,
 .article-whatif-card h3 {
@@ -5217,18 +4838,12 @@ h2 {
   font-weight: 500 !important;
 }
 
-
-/* Large figures */
-
 .article-number-item strong,
 .article-comparison strong,
 .article-result-number {
   font-family: "Playfair Display", Georgia, serif !important;
   font-weight: 500 !important;
 }
-
-
-/* Body copy */
 
 .article-hero-intro,
 .article-intro p,
@@ -5247,9 +4862,6 @@ h2 {
   font-family: "DM Sans", Arial, sans-serif !important;
 }
 
-
-/* Handwritten decorative wording */
-
 .article-hero-script,
 .article-intro-note span,
 .article-impact-script,
@@ -5260,9 +4872,6 @@ h2 {
   font-weight: 500 !important;
 }
 
-
-/* Eyebrows / categories */
-
 .article-body .eyebrow,
 .article-intro .eyebrow,
 .article-hero .eyebrow,
@@ -5270,12 +4879,6 @@ h2 {
 .article-back-link {
   font-family: "DM Sans", Arial, sans-serif !important;
 }
-
-
-
-/* =========================================================
-   OVERSEAS PROPERTY + ATLAS BRIDGE
-   ========================================================= */
 
 .hfs-property-feature {
   display: grid;
@@ -5357,8 +4960,6 @@ h2 {
   color: var(--navy);
 }
 
-/* ATLAS BRIDGE */
-
 .hfs-atlas {
   padding-top: 60px;
   padding-bottom: 95px;
@@ -5432,12 +5033,10 @@ h2 {
 }
 
 .hfs-atlas-card a {
-  color: #f3d794;
+  color: #E5C88C;
   text-decoration: underline;
   overflow-wrap: anywhere;
 }
-
-/* PROPERTY PAGE */
 
 .hfs-property-intro {
   display: grid;
@@ -5483,8 +5082,6 @@ h2 {
   opacity: .82;
 }
 
-/* BLACK FRIDAY */
-
 .hfs-black-friday-wrap {
   padding-top: 10px;
   padding-bottom: 45px;
@@ -5501,8 +5098,6 @@ h2 {
 .hfs-black-friday-panel .button {
   margin-top: 14px;
 }
-
-/* OVERSEAS FINANCIAL PLANNING */
 
 .hfs-property-questions {
   padding-top: 65px;
@@ -5556,8 +5151,6 @@ h2 {
   flex-shrink: 0;
 }
 
-/* MOBILE RESPONSIVENESS */
-
 @media (max-width: 850px) {
   .hfs-property-feature,
   .hfs-atlas-layout,
@@ -5604,11 +5197,6 @@ h2 {
   }
 }
 
-
-/* ===================================
-   NAVIGATION — OVERSEAS PROPERTY
-=================================== */
-
 @media (min-width: 1001px) {
 
   .header-inner {
@@ -5634,8 +5222,6 @@ h2 {
     display: none;
   }
 }
-
-/* Switch to mobile menu earlier */
 
 @media (min-width: 781px) and (max-width: 1000px) {
 
@@ -5699,20 +5285,11 @@ h2 {
   }
 }
 
-
-
 :root {
   --font-serif: var(--serif);
   --font-sans: var(--sans);
   --font-script: var(--script);
 }
-
-/* =====================================================
-   DECEMBER 2026 — PAGE COMPATIBILITY & ACCESSIBILITY
-   Retains existing colours, spacing and editorial style
-   ===================================================== */
-
-/* Keyboard navigation and reduced-motion preferences */
 
 a:focus-visible,
 button:focus-visible {
@@ -5733,11 +5310,6 @@ button:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
-
-
-/* ==========================================
-   REGULATORY FOOTER
-========================================== */
 
 .footer-credentials {
   margin-top: 28px;
@@ -5769,11 +5341,6 @@ button:focus-visible {
   line-height: 1.65;
 }
 
-
-/* ==========================================
-   SERVICES — SECTION NUMBERING
-========================================== */
-
 .service-detail-number {
   display: inline-block;
   margin-bottom: 12px;
@@ -5782,11 +5349,6 @@ button:focus-visible {
   font-weight: 700;
   letter-spacing: .13em;
 }
-
-
-/* ==========================================
-   SERVICES — ALTERNATING LAYOUT
-========================================== */
 
 @media (min-width: 761px) {
 
@@ -5801,11 +5363,6 @@ button:focus-visible {
   }
 
 }
-
-
-/* ==========================================
-   SERVICES — AUDIENCE CARDS
-========================================== */
 
 .service-audience-grid {
   display: grid;
@@ -5833,8 +5390,8 @@ button:focus-visible {
   inset: 0;
   background: linear-gradient(
     0deg,
-    rgba(0,31,52,.88),
-    rgba(0,31,52,.08) 75%
+    rgba(41, 38, 37,.88),
+    rgba(41, 38, 37,.08) 75%
   );
 }
 
@@ -5857,11 +5414,6 @@ button:focus-visible {
   line-height: 1.6;
 }
 
-
-/* ==========================================
-   SHARED INTRODUCTION NOTES
-========================================== */
-
 .services-intro-note,
 .insights-intro-note,
 .fees-intro-note,
@@ -5879,11 +5431,6 @@ button:focus-visible {
   width: 110px;
   margin: 18px auto 0;
 }
-
-
-/* ==========================================
-   SERVICES — PROCESS
-========================================== */
 
 .services-process-heading h2 {
   color: var(--navy);
@@ -5917,11 +5464,6 @@ button:focus-visible {
   color: var(--muted);
   line-height: 1.7;
 }
-
-
-/* ==========================================
-   SHARED IMAGE CALL-TO-ACTION SECTIONS
-========================================== */
 
 .services-cta,
 .fees-cta,
@@ -5960,9 +5502,9 @@ button:focus-visible {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(0,31,52,.97),
-    rgba(0,45,73,.78) 62%,
-    rgba(0,31,52,.5)
+    rgba(41, 38, 37,.97),
+    rgba(56, 52, 49,.78) 62%,
+    rgba(41, 38, 37,.5)
   );
 }
 
@@ -6006,11 +5548,6 @@ button:focus-visible {
   pointer-events: none;
 }
 
-
-/* ==========================================
-   INSIGHTS — ARTICLE CARDS
-========================================== */
-
 .insight-card-image {
   display: block;
   margin: -34px -34px 24px;
@@ -6043,11 +5580,6 @@ button:focus-visible {
   margin-top: auto;
 }
 
-
-/* ==========================================
-   INSIGHTS — QUOTE SECTION
-========================================== */
-
 .insights-quote-inner {
   position: relative;
   max-width: 1180px;
@@ -6075,11 +5607,6 @@ button:focus-visible {
   font: 500 clamp(2.4rem, 4vw, 3.5rem)/.95 var(--script);
 }
 
-
-/* ==========================================
-   INSIGHTS & RESOURCES — EXTRA PANELS
-========================================== */
-
 .insights-guides,
 .resources-advice {
   display: grid;
@@ -6103,11 +5630,6 @@ button:focus-visible {
   margin: 15px auto 0;
 }
 
-
-/* ==========================================
-   RESOURCES — SOURCE IDENTIFIERS
-========================================== */
-
 .resource-label {
   color: var(--green);
   font-size: .76rem;
@@ -6115,11 +5637,6 @@ button:focus-visible {
   letter-spacing: .12em;
   text-transform: uppercase;
 }
-
-
-/* ==========================================
-   RESOURCES — NOTICE SECTION
-========================================== */
 
 .resources-notice {
   position: relative;
@@ -6148,11 +5665,6 @@ button:focus-visible {
   font: 500 2.7rem/.95 var(--script);
 }
 
-
-/* ==========================================
-   FEES — STAGE HEADINGS
-========================================== */
-
 .fees-stage-heading,
 .additional-work-heading,
 .support-fees-heading {
@@ -6168,11 +5680,6 @@ button:focus-visible {
   letter-spacing: .12em;
   text-transform: uppercase;
 }
-
-
-/* ==========================================
-   FEES — WHAT'S INCLUDED
-========================================== */
 
 .fees-includes {
   margin-top: 35px;
@@ -6194,11 +5701,6 @@ button:focus-visible {
   line-height: 1.8;
 }
 
-
-/* ==========================================
-   FEES — FIXED PRICE CARDS
-========================================== */
-
 .fee-cards-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -6219,11 +5721,6 @@ button:focus-visible {
   color: var(--navy);
   font: 600 1.5rem var(--serif);
 }
-
-
-/* ==========================================
-   FEES — TOTAL COSTS
-========================================== */
 
 .fee-total-panel {
   display: grid;
@@ -6247,11 +5744,6 @@ button:focus-visible {
   color: var(--gold-light);
   font: 500 clamp(1.6rem, 3vw, 2.8rem) var(--serif);
 }
-
-
-/* ==========================================
-   FEES — YEARLY REVIEW
-========================================== */
 
 .yearly-review {
   display: grid;
@@ -6284,11 +5776,6 @@ button:focus-visible {
   color: var(--navy);
 }
 
-
-/* ==========================================
-   FEES — HOURLY RATES
-========================================== */
-
 .hourly-rates-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -6316,11 +5803,6 @@ button:focus-visible {
   color: var(--muted);
 }
 
-
-/* ==========================================
-   FEES — MONTHLY SUPPORT TABLE
-========================================== */
-
 .support-fee-table {
   margin-top: 32px;
   border: 1px solid var(--line);
@@ -6344,11 +5826,6 @@ button:focus-visible {
   color: var(--white);
   font-weight: 700;
 }
-
-
-/* ==========================================
-   FEES — IMPLEMENTATION
-========================================== */
 
 .implementation-fees {
   padding: 90px max(6vw, 30px);
@@ -6378,11 +5855,6 @@ button:focus-visible {
   background: rgba(255,255,255,.08);
 }
 
-
-/* ==========================================
-   FEES — TRANSPARENCY
-========================================== */
-
 .transparency-section {
   display: grid;
   grid-template-columns:
@@ -6402,11 +5874,6 @@ button:focus-visible {
   width: 110px;
   margin: 18px auto 0;
 }
-
-
-/* ==========================================
-   FEES — CLIENT REVIEWS
-========================================== */
 
 .fees-reviews {
   display: grid;
@@ -6431,11 +5898,6 @@ button:focus-visible {
   grid-column: 1 / -1;
   text-align: center;
 }
-
-
-/* ==========================================
-   SMALL LAPTOP NAVIGATION
-========================================== */
 
 @media (min-width: 1001px) and (max-width: 1150px) {
 
@@ -6502,11 +5964,6 @@ button:focus-visible {
 
 }
 
-
-/* ==========================================
-   TABLET RESPONSIVENESS
-========================================== */
-
 @media (max-width: 1000px) {
 
   .fee-cards-grid {
@@ -6523,11 +5980,6 @@ button:focus-visible {
   }
 
 }
-
-
-/* ==========================================
-   MOBILE RESPONSIVENESS
-========================================== */
 
 @media (max-width: 760px) {
 
@@ -6608,364 +6060,121 @@ button:focus-visible {
 
 
 
-/* ============================================================
-   HOLDAWAY FINANCIAL SERVICES — BRAND REFRESH
-   DECEMBER 2026
-   Add to the VERY END of style.css.
-   Existing HTML and image filenames stay unchanged.
-   ============================================================ */
-
-:root {
-  --navy: #1F4D3A;
-  --navy-deep: #173C2E;
-  --blue: #7A0E24;
-  --green: #1F4D3A;
-  --gold: #B58B49;
-  --gold-light: #D4B174;
-  --cream: #FAF6EC;
-  --paper: #FFFCF7;
-  --white: #FFFFFF;
-  --ink: #33332E;
-  --muted: #565650;
-  --line: #DDD5C7;
-}
-
-/* HEADER */
-
+/* =============================================================
+   BRAND COMPONENTS — FINAL (single consolidated set)
+   ============================================================= */
 .site-header {
   background: var(--cream);
   color: var(--ink);
   border-bottom: 1px solid var(--line);
 }
-
-.site-header .main-nav a {
-  color: var(--ink);
-}
-
+.site-header .main-nav a { color: var(--ink); }
 .site-header .main-nav a:hover,
-.site-header .main-nav a.active {
-  color: #7A0E24;
-}
-
-.site-header .main-nav a::after {
-  background: #B58B49;
-}
-
-.site-header .menu-toggle span {
-  background: #7A0E24;
-}
-
-/* LOGO */
-
+.site-header .main-nav a.active { color: var(--blue); }
+.site-header .main-nav a::after { background: var(--gold); }
+.site-header .menu-toggle span { background: var(--blue); }
 .site-header .brand img {
   display: block;
   width: 100%;
-  height: auto;
   max-height: 72px;
+  height: auto;
   object-fit: contain;
 }
-
-/* BUTTONS */
-
-.button-gold,
-.site-header .header-button {
-  background: #7A0E24;
-  color: #FFFFFF;
+.button-gold, .site-header .header-button {
+  background: var(--blue);
+  color: var(--white);
 }
-
-.button-gold:hover,
-.site-header .header-button:hover {
-  background: #5F091B;
-  color: #FFFFFF;
+.button-gold:hover, .site-header .header-button:hover {
+  background: #58101E;
+  color: var(--white);
 }
-
-.button-green,
-.button-navy {
-  background: #1F4D3A;
-  color: #FFFFFF;
+.button-green, .button-navy {
+  background: var(--gold-light);
+  color: var(--navy-deep);
 }
-
-.button-green:hover,
-.button-navy:hover {
-  background: #173C2E;
+.button-green:hover, .button-navy:hover {
+  background: #C49D5E;
+  color: var(--navy-deep);
 }
-
-/* HERO OVERLAYS */
-
 .inner-hero-overlay {
-  background: linear-gradient(
-    90deg,
-    rgba(23, 60, 46, .96) 0%,
-    rgba(31, 77, 58, .84) 42%,
-    rgba(31, 77, 58, .31) 76%,
-    rgba(31, 77, 58, .08) 100%
-  );
+  background: linear-gradient(90deg,
+    rgba(41,38,37,.96) 0%, rgba(56,52,49,.84) 42%,
+    rgba(56,52,49,.30) 76%, rgba(56,52,49,.08) 100%);
 }
-
 .article-hero-overlay {
-  background: linear-gradient(
-    90deg,
-    rgba(23, 60, 46, .97) 0%,
-    rgba(23, 60, 46, .89) 37%,
-    rgba(31, 77, 58, .59) 66%,
-    rgba(31, 77, 58, .18) 100%
-  );
+  background: linear-gradient(90deg,
+    rgba(41,38,37,.97) 0%, rgba(41,38,37,.88) 37%,
+    rgba(56,52,49,.58) 66%, rgba(56,52,49,.18) 100%);
 }
-
 .card-shade {
-  background: linear-gradient(
-    0deg,
-    rgba(23, 60, 46, .84) 0%,
-    rgba(23, 60, 46, .07) 62%
-  );
+  background: linear-gradient(0deg,
+    rgba(41,38,37,.85) 0%, rgba(41,38,37,.06) 62%);
 }
-
-/* FINISHING TOUCHES */
-
-.hero {
-  background-color: #EEE5D9;
+.service-overlay, .service-audience-overlay {
+  background: linear-gradient(0deg,
+    rgba(41,38,37,.90) 0%, rgba(41,38,37,.08) 68%);
 }
-
-.value-card {
-  box-shadow: 0 8px 25px rgba(31, 77, 58, .07);
+.services-cta-overlay, .fees-cta-overlay, .insights-cta-overlay {
+  background: linear-gradient(90deg,
+    rgba(41,38,37,.97), rgba(56,52,49,.78) 62%,
+    rgba(41,38,37,.5));
 }
-
-.footer-line {
-  background: rgba(181, 139, 73, .65);
+.article-image-overlay {
+  background: linear-gradient(90deg,rgba(41,38,37,.75),rgba(41,38,37,.15));
 }
-
-/* FOOTER */
-
+.review-card-green {
+  background: rgba(116,24,42,.06);
+  border-top-color: var(--blue);
+}
+.review-card-gold { background: rgba(184,149,96,.11); }
+.hfs-life-copy, .hfs-extra-story { background: var(--navy); color: white; }
+.hfs-life-copy h2, .hfs-extra-story h2 { color: white; }
+.hfs-connections-panel { background: #F5ECDD; border-top-color: var(--gold); }
+.hfs-connections-panel > span, .hfs-connections-script { color: var(--navy); }
 .site-footer {
   background: var(--cream);
   color: var(--ink);
-  border-top: 3px solid #B58B49;
+  border-top: 3px solid var(--gold);
 }
-
 .site-footer .footer-main-links a,
-.site-footer .legal-links a {
-  color: var(--ink);
-}
-
+.site-footer .legal-links a { color: var(--ink); }
 .site-footer .footer-main-links a:hover,
-.site-footer .legal-links a:hover {
-  color: #7A0E24;
-}
-
+.site-footer .legal-links a:hover { color: var(--blue); }
 .site-footer .regulatory,
 .site-footer .footer-regulatory,
 .site-footer .footer-regulatory p,
 .site-footer .footer-credentials,
-.site-footer .footer-credentials p {
-  color: #565650;
-}
-
+.site-footer .footer-credentials p { color: var(--muted); }
+.site-footer .footer-credential-title { color: var(--blue); }
 .site-footer .footer-bottom {
-  color: #565650;
+  color: var(--muted);
   border-top: 1px solid var(--line);
 }
-
-.site-footer .footer-compass {
-  opacity: .045;
-}
-
+.site-footer .footer-line { background: rgba(184,149,96,.65); }
+.site-footer .footer-compass { opacity: .045; }
 .site-footer .footer-brand img[src$="hfs.png"] {
   max-width: 280px;
   width: 100%;
   height: auto;
 }
-
-/* MOBILE NAVIGATION */
-
-@media (max-width: 1150px) {
-
-  .site-header .main-nav {
-    background: var(--cream);
-  }
-
-  .site-header .main-nav a {
-    color: var(--ink);
-    border-top-color: var(--line);
-  }
-
+@media (max-width:1150px) {
+  .site-header .main-nav { background: var(--cream); }
+  .site-header .main-nav a { color: var(--ink); border-top-color: var(--line); }
 }
-
-/* MOBILE HERO OVERLAYS */
-
-@media (max-width: 760px) {
-
-  .inner-hero-overlay {
-    background: linear-gradient(
-      90deg,
-      rgba(23, 60, 46, .94),
-      rgba(31, 77, 58, .76)
-    );
-  }
-
+@media (max-width:980px) {
   .article-hero-overlay {
-    background: linear-gradient(
-      180deg,
-      rgba(23, 60, 46, .46) 0%,
-      rgba(23, 60, 46, .82) 35%,
-      rgba(23, 60, 46, .98) 78%,
-      #173C2E 100%
-    );
+    background: linear-gradient(90deg,
+      rgba(41,38,37,.96) 0%, rgba(41,38,37,.84) 58%,
+      rgba(41,38,37,.48) 100%);
   }
-
 }
-
-
-
-/* ==============================================
-   HFS FINAL BRAND PALETTE
-   BURGUNDY / CHARCOAL / CHAMPAGNE / IVORY
-   Removes the previous green branding
-============================================== */
-
-:root {
-  --navy: #383431;
-  --navy-deep: #292625;
-  --blue: #74182A;
-  --green: #B89560;
-  --gold: #B89560;
-  --gold-light: #D4B174;
-  --cream: #FAF6EC;
-  --paper: #FFFCF8;
-  --ink: #302C2A;
-  --muted: #655D57;
-  --line: #DED4C5;
-}
-
-/* BURGUNDY PRIMARY BUTTONS */
-
-.button-gold,
-.site-header .header-button {
-  background: #74182A;
-  color: #FFFFFF;
-}
-
-.button-gold:hover,
-.site-header .header-button:hover {
-  background: #58101E;
-  color: #FFFFFF;
-}
-
-/* CHAMPAGNE SECONDARY BUTTONS */
-
-.button-green,
-.button-navy {
-  background: #D4B174;
-  color: #292625;
-}
-
-.button-green:hover,
-.button-navy:hover {
-  background: #C49D5E;
-  color: #292625;
-}
-
-/* REMOVE GREEN FROM IMAGE OVERLAYS */
-
-.inner-hero-overlay {
-  background: linear-gradient(
-    90deg,
-    rgba(41,38,37,.96) 0%,
-    rgba(56,52,49,.84) 42%,
-    rgba(56,52,49,.30) 76%,
-    rgba(56,52,49,.08) 100%
-  );
-}
-
-.article-hero-overlay {
-  background: linear-gradient(
-    90deg,
-    rgba(41,38,37,.97) 0%,
-    rgba(41,38,37,.88) 37%,
-    rgba(56,52,49,.58) 66%,
-    rgba(56,52,49,.18) 100%
-  );
-}
-
-.card-shade {
-  background: linear-gradient(
-    0deg,
-    rgba(41,38,37,.85) 0%,
-    rgba(41,38,37,.06) 62%
-  );
-}
-
-/* FEATURE SECTIONS */
-
-.hfs-life-copy,
-.hfs-extra-story {
-  background: #383431;
-  color: #FFFFFF;
-}
-
-.hfs-life-copy h2,
-.hfs-extra-story h2 {
-  color: #FFFFFF;
-}
-
-/* LINKS AND ACCENTS */
-
-.site-header .main-nav a:hover,
-.site-header .main-nav a.active {
-  color: #74182A;
-}
-
-.site-header .main-nav a::after {
-  background: #B89560;
-}
-
-.site-header .menu-toggle span {
-  background: #74182A;
-}
-
-.text-link {
-  color: #74182A;
-}
-
-/* LIGHT CHAMPAGNE PANELS */
-
-.hfs-connections-panel {
-  background: #F5ECDD;
-  border-top-color: #B89560;
-}
-
-.hfs-connections-panel > span,
-.hfs-connections-script {
-  color: #383431;
-}
-
-/* FOOTER */
-
-.site-footer {
-  background: #FAF6EC;
-  color: #302C2A;
-  border-top: 3px solid #B89560;
-}
-
-/* MOBILE */
-
-@media (max-width: 760px) {
+@media (max-width:760px) {
   .inner-hero-overlay {
-    background: linear-gradient(
-      90deg,
-      rgba(41,38,37,.94),
-      rgba(56,52,49,.76)
-    );
+    background: linear-gradient(90deg,rgba(41,38,37,.94),rgba(56,52,49,.76));
   }
-
   .article-hero-overlay {
-    background: linear-gradient(
-      180deg,
-      rgba(41,38,37,.46) 0%,
-      rgba(41,38,37,.82) 35%,
-      rgba(41,38,37,.98) 78%,
-      #292625 100%
-    );
+    background: linear-gradient(180deg,
+      rgba(41,38,37,.46) 0%,rgba(41,38,37,.82) 35%,
+      rgba(41,38,37,.98) 78%, var(--navy-deep) 100%);
   }
 }
-
-
