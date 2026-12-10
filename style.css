@@ -6815,3 +6815,157 @@ button:focus-visible {
 }
 
 
+
+/* ==============================================
+   HFS FINAL BRAND PALETTE
+   BURGUNDY / CHARCOAL / CHAMPAGNE / IVORY
+   Removes the previous green branding
+============================================== */
+
+:root {
+  --navy: #383431;
+  --navy-deep: #292625;
+  --blue: #74182A;
+  --green: #B89560;
+  --gold: #B89560;
+  --gold-light: #D4B174;
+  --cream: #FAF6EC;
+  --paper: #FFFCF8;
+  --ink: #302C2A;
+  --muted: #655D57;
+  --line: #DED4C5;
+}
+
+/* BURGUNDY PRIMARY BUTTONS */
+
+.button-gold,
+.site-header .header-button {
+  background: #74182A;
+  color: #FFFFFF;
+}
+
+.button-gold:hover,
+.site-header .header-button:hover {
+  background: #58101E;
+  color: #FFFFFF;
+}
+
+/* CHAMPAGNE SECONDARY BUTTONS */
+
+.button-green,
+.button-navy {
+  background: #D4B174;
+  color: #292625;
+}
+
+.button-green:hover,
+.button-navy:hover {
+  background: #C49D5E;
+  color: #292625;
+}
+
+/* REMOVE GREEN FROM IMAGE OVERLAYS */
+
+.inner-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(41,38,37,.96) 0%,
+    rgba(56,52,49,.84) 42%,
+    rgba(56,52,49,.30) 76%,
+    rgba(56,52,49,.08) 100%
+  );
+}
+
+.article-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(41,38,37,.97) 0%,
+    rgba(41,38,37,.88) 37%,
+    rgba(56,52,49,.58) 66%,
+    rgba(56,52,49,.18) 100%
+  );
+}
+
+.card-shade {
+  background: linear-gradient(
+    0deg,
+    rgba(41,38,37,.85) 0%,
+    rgba(41,38,37,.06) 62%
+  );
+}
+
+/* FEATURE SECTIONS */
+
+.hfs-life-copy,
+.hfs-extra-story {
+  background: #383431;
+  color: #FFFFFF;
+}
+
+.hfs-life-copy h2,
+.hfs-extra-story h2 {
+  color: #FFFFFF;
+}
+
+/* LINKS AND ACCENTS */
+
+.site-header .main-nav a:hover,
+.site-header .main-nav a.active {
+  color: #74182A;
+}
+
+.site-header .main-nav a::after {
+  background: #B89560;
+}
+
+.site-header .menu-toggle span {
+  background: #74182A;
+}
+
+.text-link {
+  color: #74182A;
+}
+
+/* LIGHT CHAMPAGNE PANELS */
+
+.hfs-connections-panel {
+  background: #F5ECDD;
+  border-top-color: #B89560;
+}
+
+.hfs-connections-panel > span,
+.hfs-connections-script {
+  color: #383431;
+}
+
+/* FOOTER */
+
+.site-footer {
+  background: #FAF6EC;
+  color: #302C2A;
+  border-top: 3px solid #B89560;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+  .inner-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(41,38,37,.94),
+      rgba(56,52,49,.76)
+    );
+  }
+
+  .article-hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(41,38,37,.46) 0%,
+      rgba(41,38,37,.82) 35%,
+      rgba(41,38,37,.98) 78%,
+      #292625 100%
+    );
+  }
+}
+
+
