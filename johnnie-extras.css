@@ -1,6 +1,7 @@
 
 /* ==========================================
-   JOHNNIE — LIFE PLANNING & CONNECTIONS
+   HFS — LIFE PLANNING & CONNECTIONS
+   Brand: Burgundy / Charcoal / Champagne
 ========================================== */
 
 .hfs-extra-intro {
@@ -26,8 +27,8 @@
 }
 
 .hfs-extra-story {
-  background: var(--navy-deep);
-  color: white;
+  background: var(--navy);
+  color: #fff;
   padding: 65px 50px;
 }
 
@@ -37,7 +38,7 @@
 }
 
 .hfs-extra-story h2 {
-  color: white;
+  color: #fff;
   font-size: clamp(2rem, 4vw, 3.5rem);
 }
 
@@ -65,51 +66,11 @@
   flex-shrink: 0;
 }
 
-
-/* ==========================================
-   LIFE PLANNING — TABLET
-========================================== */
-
-@media (max-width: 900px) {
-
-  .hfs-extra-grid,
-  .hfs-extra-grid-four {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-}
-
-
-/* ==========================================
-   LIFE PLANNING — MOBILE
-========================================== */
-
-@media (max-width: 650px) {
-
-  .hfs-extra-grid,
-  .hfs-extra-grid-four {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hfs-extra-story {
-    padding: 48px 24px;
-  }
-
-  .hfs-extra-feature {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-}
-
-
-/* ==========================================
-   HOMEPAGE — LIFE PLANNING FEATURE
-========================================== */
+/* HOMEPAGE — LIFE PLANNING */
 
 .hfs-life-spotlight {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
   gap: 0;
 }
@@ -129,8 +90,8 @@
 
 .hfs-life-copy {
   min-width: 0;
-  background: var(--navy-deep);
-  color: white;
+  background: var(--navy);
+  color: #fff;
   padding: clamp(35px, 5vw, 75px);
   display: flex;
   flex-direction: column;
@@ -143,7 +104,7 @@
 }
 
 .hfs-life-copy h2 {
-  color: white;
+  color: #fff;
   margin-bottom: 25px;
 }
 
@@ -155,14 +116,12 @@
   margin-top: 20px;
 }
 
-
-/* ==========================================
-   HOMEPAGE — PROFESSIONAL CONNECTIONS
-========================================== */
+/* HOMEPAGE — PROFESSIONAL CONNECTIONS */
 
 .hfs-connections-home {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  grid-template-columns:
+    minmax(0, 1.3fr) minmax(0, 0.9fr);
   gap: 65px;
   align-items: center;
 }
@@ -186,7 +145,7 @@
 
 .hfs-connections-panel {
   min-width: 0;
-  background: var(--cream);
+  background: #F5ECDD;
   padding: clamp(30px, 4vw, 55px);
   border-top: 4px solid var(--gold);
 }
@@ -218,13 +177,9 @@
   transform: rotate(-3deg);
 }
 
-
-/* ==========================================
-   HOMEPAGE — TABLET
-========================================== */
+/* TABLET */
 
 @media (max-width: 950px) {
-
   .hfs-life-spotlight,
   .hfs-connections-home {
     grid-template-columns: minmax(0, 1fr);
@@ -237,16 +192,35 @@
   .hfs-connections-home {
     gap: 35px;
   }
-
 }
 
+@media (max-width: 900px) {
+  .hfs-extra-grid,
+  .hfs-extra-grid-four {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
 
-/* ==========================================
-   HOMEPAGE — MOBILE
-========================================== */
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .hfs-extra-grid,
+  .hfs-extra-grid-four {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hfs-extra-story {
+    padding: 48px 24px;
+  }
+
+  .hfs-extra-feature {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
 
 @media (max-width: 580px) {
-
   .hfs-life-spotlight {
     padding-left: 20px;
     padding-right: 20px;
@@ -265,5 +239,4 @@
   .hfs-connections-panel {
     padding: 30px 25px;
   }
-
 }
