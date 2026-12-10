@@ -19,11 +19,141 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* =========================================
+       INSIGHTS PAGE REFINEMENTS
+    ========================================= */
+
+    .insights-grid {
+      align-items: stretch;
+    }
+
+    .insights-grid .insight-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .insight-card-image {
+      display: block;
+      overflow: hidden;
+    }
+
+    .insight-card-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .insight-card-content {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .insight-card-content .text-link {
+      margin-top: auto;
+      align-self: flex-start;
+    }
+
+    .insight-card h3,
+    .insight-card p {
+      overflow-wrap: break-word;
+    }
+
+    .featured-insight-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .insights-intro-copy,
+    .insights-guides-copy {
+      min-width: 0;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- HEADER -->
+  <!-- =========================================
+       HEADER
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -57,11 +187,15 @@
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
+
         <a
           href="insights.html"
           class="active"
           aria-current="page"
-        >Insights</a>
+        >
+          Insights
+        </a>
+
         <a href="guides.html">Resources</a>
         <a href="fees.html">Fees</a>
         <a href="reviews.html">Reviews</a>
@@ -79,10 +213,12 @@
 
   </header>
 
-
   <main>
 
-    <!-- HERO -->
+    <!-- =========================================
+         INSIGHTS HERO
+    ========================================= -->
+
     <section class="inner-hero insights-inner-hero">
 
       <img
@@ -127,7 +263,10 @@
     </section>
 
 
-    <!-- INTRODUCTION -->
+    <!-- =========================================
+         INTRODUCTION
+    ========================================= -->
+
     <section class="insights-intro section">
 
       <div class="insights-intro-copy">
@@ -186,7 +325,10 @@
     </section>
 
 
-    <!-- FEATURED INSIGHT -->
+    <!-- =========================================
+         FEATURED INSIGHT
+    ========================================= -->
+
     <section class="featured-insight section">
 
       <div class="featured-insight-image">
@@ -255,7 +397,10 @@
     </section>
 
 
-    <!-- INSIGHTS LIBRARY -->
+    <!-- =========================================
+         INSIGHTS LIBRARY
+    ========================================= -->
+
     <section class="insights-library section">
 
       <div class="section-heading-row">
@@ -277,7 +422,8 @@
 
       <div class="insights-grid">
 
-        <!-- CARD 1: REGISTERED LIFE PLANNING -->
+        <!-- REGISTERED LIFE PLANNING -->
+
         <article class="insight-card">
 
           <a
@@ -324,7 +470,8 @@
         </article>
 
 
-        <!-- CARD 2: EXPAT FINANCIAL PLANNING -->
+        <!-- EXPAT FINANCIAL PLANNING -->
+
         <article class="insight-card">
 
           <a
@@ -370,7 +517,8 @@
         </article>
 
 
-        <!-- CARD 3: INVESTMENT PLANNING -->
+        <!-- INVESTMENT PLANNING -->
+
         <article class="insight-card">
 
           <a
@@ -415,7 +563,8 @@
         </article>
 
 
-        <!-- CARD 4: LIFETIME CASHFLOW PLANNING -->
+        <!-- LIFETIME CASHFLOW PLANNING -->
+
         <article class="insight-card">
 
           <a
@@ -461,7 +610,8 @@
         </article>
 
 
-        <!-- CARD 5: PORTFOLIO RESCUE -->
+        <!-- PORTFOLIO RESCUE -->
+
         <article class="insight-card">
 
           <a
@@ -506,7 +656,8 @@
         </article>
 
 
-        <!-- CARD 6: LONG-TERM PLANNING -->
+        <!-- LONG-TERM PLANNING -->
+
         <article class="insight-card">
 
           <a
@@ -556,7 +707,10 @@
     </section>
 
 
-    <!-- DECORATIVE QUOTE -->
+    <!-- =========================================
+         DECORATIVE QUOTE
+    ========================================= -->
+
     <section class="insights-quote">
 
       <div class="insights-quote-inner">
@@ -594,7 +748,10 @@
     </section>
 
 
-    <!-- RESOURCES -->
+    <!-- =========================================
+         RESOURCES
+    ========================================= -->
+
     <section class="insights-guides section">
 
       <div class="insights-guides-copy">
@@ -648,7 +805,10 @@
     </section>
 
 
-    <!-- FINAL CALL TO ACTION -->
+    <!-- =========================================
+         FINAL CALL TO ACTION
+    ========================================= -->
+
     <section class="insights-cta">
 
       <div class="insights-cta-image">
@@ -701,7 +861,10 @@
   </main>
 
 
-  <!-- FOOTER -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -715,12 +878,10 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
         <p>
@@ -735,7 +896,6 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
@@ -745,10 +905,17 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
+
           <a
             href="insights.html"
             aria-current="page"
-          >Insights</a>
+          >
+            Insights
+          </a>
+
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
           <a href="reviews.html">Reviews</a>
@@ -759,14 +926,13 @@
 
         <nav
           class="legal-links"
-          aria-label="Legal"
+          aria-label="Legal information"
         >
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
         </nav>
-
 
         <div class="footer-credentials">
 
@@ -816,7 +982,6 @@
       </div>
 
     </div>
-
 
     <div class="footer-bottom">
 
