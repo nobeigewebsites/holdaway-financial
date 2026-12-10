@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,12 +19,122 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* =========================================
+       DISCLAIMER — BRAND REFINEMENTS
+    ========================================= */
+
+    .legal-hero {
+      background:
+        radial-gradient(
+          circle at 88% 25%,
+          rgba(212, 177, 116, .15),
+          transparent 30%
+        ),
+        #292625;
+    }
+
+    .legal-side-nav {
+      background: #F5ECDD;
+      border-top-color: #B89560;
+    }
+
+    .legal-side-nav a.active {
+      color: #74182A;
+    }
+
+    .legal-content {
+      min-width: 0;
+    }
+
+    .legal-content h2 {
+      scroll-margin-top: 30px;
+    }
+
+    .legal-content a {
+      overflow-wrap: anywhere;
+    }
+
+    /* =========================================
+       COMPACT FOOTER — CONSISTENT SITE-WIDE
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- HEADER -->
+  <!-- =========================================
+       HEADER
+  ========================================= -->
+
   <header class="site-header">
+
     <div class="header-inner">
 
       <a
@@ -67,18 +178,26 @@
       </a>
 
     </div>
-  </header>
 
+  </header>
 
   <main>
 
-    <!-- LEGAL HERO -->
+    <!-- =========================================
+         LEGAL HERO
+    ========================================= -->
+
     <section class="legal-hero">
+
       <div class="legal-hero-inner">
 
-        <p class="eyebrow">Legal information</p>
+        <p class="eyebrow">
+          Legal information
+        </p>
 
-        <h1>Financial Disclaimer</h1>
+        <h1>
+          Financial Disclaimer
+        </h1>
 
         <p>
           Important information about the financial
@@ -92,17 +211,25 @@
         >
 
       </div>
+
     </section>
 
 
-    <!-- LEGAL CONTENT -->
+    <!-- =========================================
+         LEGAL CONTENT
+    ========================================= -->
+
     <section class="legal-page section">
+
       <div class="legal-layout">
 
         <!-- LEGAL SIDE NAVIGATION -->
+
         <aside class="legal-side-nav">
 
-          <span>Legal information</span>
+          <span>
+            Legal information
+          </span>
 
           <a href="privacy.html">
             Privacy Policy
@@ -127,6 +254,8 @@
         </aside>
 
 
+        <!-- MAIN DISCLAIMER -->
+
         <article class="legal-content">
 
           <p class="legal-updated">
@@ -135,6 +264,7 @@
 
 
           <!-- SECTION 1 -->
+
           <h2>1. General information only</h2>
 
           <p>
@@ -154,6 +284,7 @@
 
 
           <!-- SECTION 2 -->
+
           <h2>2. Your individual circumstances matter</h2>
 
           <p>
@@ -176,6 +307,7 @@
 
 
           <!-- SECTION 3 -->
+
           <h2>3. Investments involve risk</h2>
 
           <p>
@@ -197,6 +329,7 @@
 
 
           <!-- SECTION 4 -->
+
           <h2>4. Pensions and retirement planning</h2>
 
           <p>
@@ -219,6 +352,7 @@
 
 
           <!-- SECTION 5 -->
+
           <h2>5. Tax</h2>
 
           <p>
@@ -240,6 +374,7 @@
 
 
           <!-- SECTION 6 -->
+
           <h2>6. International and expat planning</h2>
 
           <p>
@@ -265,6 +400,7 @@
 
 
           <!-- SECTION 7 -->
+
           <h2>7. Accuracy and changes</h2>
 
           <p>
@@ -286,6 +422,7 @@
 
 
           <!-- SECTION 8 -->
+
           <h2>8. Insights and resources</h2>
 
           <p>
@@ -303,6 +440,7 @@
 
 
           <!-- SECTION 9 -->
+
           <h2>9. External resources</h2>
 
           <p>
@@ -326,6 +464,7 @@
 
 
           <!-- SECTION 10 -->
+
           <h2>10. Testimonials</h2>
 
           <p>
@@ -342,6 +481,7 @@
 
 
           <!-- SECTION 11 -->
+
           <h2>11. No guarantee of outcome</h2>
 
           <p>
@@ -359,6 +499,7 @@
 
 
           <!-- SECTION 12 -->
+
           <h2>12. Before acting</h2>
 
           <p>
@@ -381,6 +522,7 @@
 
 
           <!-- SECTION 13 -->
+
           <h2>13. Regulatory information</h2>
 
           <p>
@@ -407,6 +549,7 @@
 
 
           <!-- SECTION 14 -->
+
           <h2>14. Contact</h2>
 
           <p>
@@ -442,12 +585,16 @@
         </article>
 
       </div>
+
     </section>
 
   </main>
 
 
-  <!-- FOOTER -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -461,13 +608,17 @@
       <div class="footer-brand">
 
         <a href="index.html">
+
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
+
         </a>
 
-        <p>Your future. Without borders.</p>
+        <p>
+          Your future. Without borders.
+        </p>
 
         <img
           src="images/gold-squiggle.png"
@@ -476,7 +627,6 @@
         >
 
       </div>
-
 
       <div class="footer-navigation">
 
@@ -487,6 +637,9 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
@@ -496,13 +649,21 @@
 
         <div class="footer-line"></div>
 
-        <nav class="legal-links" aria-label="Legal information">
+        <nav
+          class="legal-links"
+          aria-label="Legal information"
+        >
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
-          <a href="disclaimer.html" aria-current="page">Disclaimer</a>
-        </nav>
 
+          <a
+            href="disclaimer.html"
+            aria-current="page"
+          >
+            Disclaimer
+          </a>
+        </nav>
 
         <div class="footer-credentials">
 
@@ -522,9 +683,10 @@
           <div class="footer-regulatory">
 
             <p>
-              Jonathan Holdaway is authorised to
-              provide financial advice (excluding
-              the US) through regulated partner firms.
+              Jonathan Holdaway is authorised
+              to provide financial advice
+              (excluding the US) through
+              regulated partner firms.
             </p>
 
             <p>
@@ -539,8 +701,9 @@
             </p>
 
             <p>
-              Full regulatory details and registration
-              numbers are available on request.
+              Full regulatory details and
+              registration numbers are
+              available on request.
             </p>
 
           </div>
@@ -551,12 +714,14 @@
 
     </div>
 
-
     <div class="footer-bottom">
+
       <span>
         © <span id="current-year"></span>
-        Holdaway Financial Services. All rights reserved.
+        Holdaway Financial Services.
+        All rights reserved.
       </span>
+
     </div>
 
   </footer>
