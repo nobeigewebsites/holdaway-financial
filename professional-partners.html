@@ -21,13 +21,140 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="johnnie-extras.css">
 
+  <style>
+    /* =========================================
+       PROFESSIONAL CONNECTIONS REFINEMENTS
+    ========================================= */
+
+    .about-main-copy,
+    .philosophy-copy,
+    .hfs-extra-feature > div {
+      min-width: 0;
+    }
+
+    .about-main-photo {
+      overflow: hidden;
+    }
+
+    .about-main-photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hfs-extra-grid {
+      align-items: stretch;
+    }
+
+    .hfs-extra-grid .value-card {
+      min-width: 0;
+      height: 100%;
+    }
+
+    .value-card h3,
+    .value-card p {
+      overflow-wrap: break-word;
+    }
+
+    .hfs-extra-feature {
+      align-items: center;
+    }
+
+    .hfs-extra-feature .button {
+      max-width: 100%;
+      text-align: center;
+    }
+
+    .philosophy-copy .text-link {
+      overflow-wrap: anywhere;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .hfs-extra-grid-four {
+        grid-template-columns: 1fr;
+      }
+
+      .hfs-extra-feature {
+        gap: 25px;
+      }
+
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =========================================
        HEADER
-  =================================== -->
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -79,12 +206,12 @@
 
   </header>
 
-
   <main>
 
-    <!-- ===================================
+    <!-- =========================================
          HERO
-    =================================== -->
+    ========================================= -->
+
     <section class="inner-hero">
 
       <img
@@ -132,9 +259,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTRODUCTION
-    =================================== -->
+    ========================================= -->
+
     <section class="about-main section">
 
       <div class="about-main-photo">
@@ -199,9 +327,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          PROFESSIONAL CATEGORIES
-    =================================== -->
+    ========================================= -->
+
     <section class="values-section section">
 
       <div class="section-heading-row">
@@ -232,11 +361,10 @@
       <div class="hfs-extra-grid hfs-extra-grid-four">
 
         <!-- ACCOUNTANTS -->
+
         <article class="value-card">
 
-          <span class="value-number">
-            01
-          </span>
+          <span class="value-number">01</span>
 
           <h3>
             Accountants
@@ -252,11 +380,10 @@
 
 
         <!-- SOLICITORS -->
+
         <article class="value-card">
 
-          <span class="value-number">
-            02
-          </span>
+          <span class="value-number">02</span>
 
           <h3>
             Solicitors
@@ -272,11 +399,10 @@
 
 
         <!-- HR AND BUSINESS -->
+
         <article class="value-card">
 
-          <span class="value-number">
-            03
-          </span>
+          <span class="value-number">03</span>
 
           <h3>
             HR &amp; business specialists
@@ -292,11 +418,10 @@
 
 
         <!-- RELOCATION AND PROPERTY -->
+
         <article class="value-card">
 
-          <span class="value-number">
-            04
-          </span>
+          <span class="value-number">04</span>
 
           <h3>
             Relocation &amp; property
@@ -315,9 +440,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTERNATIONAL CONNECTIONS
-    =================================== -->
+    ========================================= -->
+
     <section class="about-philosophy">
 
       <div class="about-philosophy-inner">
@@ -388,7 +514,6 @@
             src="images/green-squiggle.png"
             alt=""
           >
-
         </div>
 
       </div>
@@ -396,9 +521,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          NO BEIGE WEBSITES CREDIT
-    =================================== -->
+    ========================================= -->
+
     <section class="section hfs-extra-feature">
 
       <div>
@@ -444,9 +570,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          COLLABORATION CTA
-    =================================== -->
+    ========================================= -->
+
     <section class="about-cta section">
 
       <div>
@@ -493,9 +620,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -509,12 +637,10 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
         <p>
@@ -529,7 +655,6 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
@@ -539,6 +664,12 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a
+            href="professional-partners.html"
+            aria-current="page"
+          >Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
