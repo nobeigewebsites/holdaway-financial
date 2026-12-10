@@ -19,6 +19,113 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <!-- ABOUT PAGE REFINEMENTS -->
+  <style>
+    /* A quieter, more elegant accreditation section */
+
+    .about-credentials {
+      grid-template-columns: minmax(180px, .65fr) minmax(0, 1.65fr);
+      gap: clamp(35px, 5vw, 75px);
+      align-items: center;
+    }
+
+    .about-credentials .credential-image-wrap {
+      background: transparent;
+      border: 0;
+      padding: 18px;
+      max-width: 290px;
+      margin-inline: auto;
+    }
+
+    .about-credentials .credential-image-wrap img {
+      display: block;
+      width: 100%;
+      max-width: 215px;
+      height: auto;
+      margin-inline: auto;
+      object-fit: contain;
+    }
+
+    /* Compact footer — will be carried over
+       to other pages as we update them */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .about-credentials {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .about-credentials .credential-image-wrap {
+        width: 100%;
+        max-width: 240px;
+        margin: 0;
+      }
+
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
@@ -26,6 +133,7 @@
   <!-- ===================================
        HEADER
   =================================== -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -57,7 +165,13 @@
         aria-label="Main navigation"
       >
         <a href="index.html">Home</a>
-        <a href="about.html" class="active" aria-current="page">About</a>
+
+        <a
+          href="about.html"
+          class="active"
+          aria-current="page"
+        >About</a>
+
         <a href="services.html">Services</a>
         <a href="insights.html">Insights</a>
         <a href="guides.html">Resources</a>
@@ -77,12 +191,12 @@
 
   </header>
 
-
   <main>
 
     <!-- ===================================
          ABOUT HERO
     =================================== -->
+
     <section class="inner-hero about-inner-hero">
 
       <img
@@ -105,9 +219,9 @@
         </h1>
 
         <p>
-          I'm Jonathan, a Chartered Financial Planner
-          and Registered Life Planner who believes
-          your life should come before the numbers.
+          Good financial planning starts with
+          understanding the person, their priorities
+          and the life they want to live.
         </p>
 
         <img
@@ -129,6 +243,7 @@
     <!-- ===================================
          MEET JONATHAN
     =================================== -->
+
     <section class="about-main section">
 
       <div class="about-main-photo">
@@ -136,6 +251,7 @@
         <img
           src="images/jonboy.jpeg"
           alt="Jonathan Holdaway, Chartered Financial Planner"
+          loading="lazy"
         >
 
       </div>
@@ -143,7 +259,7 @@
       <div class="about-main-copy">
 
         <p class="eyebrow">
-          Hello, I'm Jonathan
+          Meet Jonathan
         </p>
 
         <h2>
@@ -152,44 +268,53 @@
         </h2>
 
         <p class="about-lead">
-          I don't believe your life should be squeezed
-          into a financial plan. The plan should fit
-          the life you want to live.
+          I don't believe your life should be
+          squeezed into a financial plan.
+          The plan should fit the life
+          you want to live.
         </p>
 
         <p>
-          I'm a Chartered Financial Planner, a Fellow
-          of the Personal Finance Society and a
-          Kinder Institute Registered Life Planner (RLP).
+          I'm Jonathan Holdaway, a Chartered
+          Financial Planner, a Fellow of the
+          Personal Finance Society and a
+          Kinder Institute Registered Life
+          Planner (RLP).
         </p>
 
         <p>
-          Those professional qualifications matter,
-          of course. But the most important part
-          of what I do isn't the letters after my name.
-          It's listening to the person in front of me.
+          Those professional qualifications matter.
+          They represent knowledge, experience
+          and professional standards.
+          But the most important part of what
+          I do isn't the letters after my name.
+          It's listening to the person
+          in front of me.
         </p>
 
         <p>
-          I work with people making important decisions:
-          when to retire, whether to move abroad,
-          how to look after their families and what
-          they want the next chapter of life to look like.
+          I work with people making important
+          decisions: when to retire, whether
+          to move abroad, how to look after
+          their families and what they want
+          the next chapter of life to look like.
         </p>
 
         <p>
-          My job is to make the financial side clearer,
-          so you can understand your options and
-          make decisions that reflect your circumstances,
+          My job is to make the financial side
+          clearer, so you can understand
+          your options and make decisions
+          that reflect your circumstances,
           priorities and ambitions.
         </p>
 
         <p>
           I prefer straightforward conversations,
-          plain English and plans that make sense
-          in real life. No unnecessary jargon,
-          no complicated answers for the sake
-          of sounding clever.
+          plain English and plans that make
+          sense in real life.
+          No unnecessary jargon.
+          No complicated answers just for
+          the sake of sounding clever.
         </p>
 
         <a
@@ -205,8 +330,9 @@
 
 
     <!-- ===================================
-         WHY IT MATTERS TO ME
+         THE STORY BEHIND THE APPROACH
     =================================== -->
+
     <section
       class="about-philosophy"
       aria-labelledby="about-why-title"
@@ -226,48 +352,71 @@
           </h2>
 
           <p>
-            My father, Jim, spent years working towards
-            a retirement he hoped to enjoy with my mother.
-            He had worked hard throughout his life and
-            wanted to build up his pension before
-            finally stepping away from work.
+            My father, Jim, spent years working
+            towards a retirement he hoped
+            to enjoy with my mother.
+          </p>
+
+          <p>
+            He had worked hard throughout his
+            life and wanted to build up his
+            pension before finally stepping
+            away from work.
           </p>
 
           <p>
             He would say,
-            <strong>“Just one more year's pension.”</strong>
+            <strong>
+              “Just one more year's pension.”
+            </strong>
           </p>
 
           <p>
-            He finally retired at 61, looking forward
-            to the years ahead with my mother.
-            Just two days later, he died of a heart attack.
+            He finally retired at 61,
+            looking forward to the years
+            ahead with my mother.
           </p>
 
           <p>
-            That loss shaped the way I look at financial
-            planning. We can't predict how much time
-            we'll have, but we can explore what our
-            money might allow us to do while we're here.
+            Just two days later,
+            he died of a heart attack.
           </p>
 
           <p>
-            I've always felt that financial planning
-            should be about more than building the
-            biggest possible pension pot.
+            That loss shaped the way I look
+            at financial planning.
+          </p>
+
+          <p>
+            We can't predict how much time
+            we'll have, but we can explore
+            what our money might allow us
+            to do while we're here.
+          </p>
+
+          <p>
+            I've always felt that financial
+            planning should be about more
+            than building the biggest
+            possible pension pot.
           </p>
 
           <p>
             It should also be about understanding
-            when you might have enough, exploring
-            the choices available to you and making
-            room for the things that matter most.
+            when you might have enough,
+            exploring the choices available
+            to you and making room for
+            the things that matter most.
           </p>
 
           <p>
-            That's the thinking behind the way I
-            approach retirement and financial planning
-            today. It isn't simply about preparing
+            That's the thinking behind
+            the way I approach retirement
+            and financial planning today.
+          </p>
+
+          <p>
+            It isn't simply about preparing
             for tomorrow. It's about considering
             how you want to live your life.
           </p>
@@ -311,12 +460,10 @@
           class="philosophy-map"
           aria-hidden="true"
         >
-
           <img
             src="images/map-compass.png"
             alt=""
           >
-
         </div>
 
       </div>
@@ -327,13 +474,14 @@
     <!-- ===================================
          PROFESSIONAL CREDENTIALS
     =================================== -->
+
     <section class="about-credentials section">
 
       <div class="credential-image-wrap">
 
         <img
           src="images/chartered.png"
-          alt="Chartered professional accreditation"
+          alt="Chartered Financial Planner professional accreditation"
           loading="lazy"
         >
 
@@ -352,21 +500,23 @@
 
         <p>
           Professional qualifications matter.
-          They reflect the knowledge, experience
-          and responsibilities involved in
-          providing financial planning advice.
+          They reflect the knowledge,
+          experience and responsibilities
+          involved in providing financial
+          planning advice.
         </p>
 
         <p>
-          As a Chartered Financial Planner and
-          Fellow of the Personal Finance Society,
-          I bring technical financial knowledge
-          to the decisions my clients face.
+          As a Chartered Financial Planner
+          and Fellow of the Personal Finance
+          Society, I bring technical financial
+          knowledge to the decisions
+          my clients face.
         </p>
 
         <p>
           My Kinder Institute Registered Life
-          Planner (RLP) qualification also reflects
+          Planner (RLP) qualification reflects
           an approach that begins by exploring
           what matters most to the individual.
         </p>
@@ -395,6 +545,7 @@
     <!-- ===================================
          MY APPROACH
     =================================== -->
+
     <section class="values-section section">
 
       <div class="section-heading-row">
@@ -424,11 +575,11 @@
           <p>
             No unnecessary jargon.
             I want you to understand
-            what we're discussing and why it matters.
+            what we're discussing
+            and why it matters.
           </p>
 
         </article>
-
 
         <article class="value-card">
 
@@ -438,12 +589,11 @@
 
           <p>
             Your circumstances, family,
-            ambitions and priorities
-            should shape your financial plan.
+            ambitions and priorities should
+            shape your financial plan.
           </p>
 
         </article>
-
 
         <article class="value-card">
 
@@ -453,12 +603,12 @@
 
           <p>
             Financial planning doesn't stop
-            after one meeting. Your plan
-            should evolve as your life does.
+            after one meeting.
+            Your plan should evolve
+            as your life does.
           </p>
 
         </article>
-
 
         <article class="value-card">
 
@@ -482,6 +632,7 @@
     <!-- ===================================
          INTERNATIONAL FINANCIAL PLANNING
     =================================== -->
+
     <section class="about-global">
 
       <div class="about-global-image">
@@ -513,15 +664,17 @@
         </h2>
 
         <p>
-          I work with clients whose lives and finances
-          don't always fit neatly into one place.
+          I work with clients whose lives
+          and finances don't always fit
+          neatly into one place.
         </p>
 
         <p>
-          Whether you're living abroad, planning
-          an international move or considering
-          retirement somewhere new, the starting
-          point remains the same: understanding
+          Whether you're living abroad,
+          planning an international move
+          or considering retirement
+          somewhere new, the starting point
+          remains the same: understanding
           what matters to you.
         </p>
 
@@ -540,6 +693,7 @@
     <!-- ===================================
          FINAL CALL TO ACTION
     =================================== -->
+
     <section class="about-cta section">
 
       <div>
@@ -554,10 +708,11 @@
         </h2>
 
         <p>
-          If you'd like to talk through where
-          you are now, what you're aiming for
-          and the choices available to you,
-          I'd be happy to hear from you.
+          If you'd like to talk through
+          where you are now, what you're
+          aiming for and the choices
+          available to you, I'd be
+          happy to hear from you.
         </p>
 
       </div>
@@ -584,8 +739,9 @@
 
 
   <!-- ===================================
-       FOOTER
+       COMPACT FOOTER
   =================================== -->
+
   <footer class="site-footer">
 
     <img
@@ -619,39 +775,36 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
           class="footer-main-links"
           aria-label="Footer navigation"
         >
-
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
           <a href="reviews.html">Reviews</a>
           <a href="contact.html">Contact</a>
-
         </nav>
 
         <div class="footer-line"></div>
 
         <nav
           class="legal-links"
-          aria-label="Legal"
+          aria-label="Legal information"
         >
-
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
-
         </nav>
-
 
         <div class="footer-credentials">
 
@@ -664,16 +817,17 @@
           </p>
 
           <p>
-            International Financial Planning for UK
-            &amp; Expat Clients
+            International Financial Planning
+            for UK &amp; Expat Clients
           </p>
 
           <div class="footer-regulatory">
 
             <p>
-              Jonathan Holdaway is authorised to
-              provide financial advice (excluding
-              the US) through regulated partner firms.
+              Jonathan Holdaway is authorised
+              to provide financial advice
+              (excluding the US) through
+              regulated partner firms.
             </p>
 
             <p>
@@ -688,8 +842,9 @@
             </p>
 
             <p>
-              Full regulatory details and registration
-              numbers are available on request.
+              Full regulatory details and
+              registration numbers are
+              available on request.
             </p>
 
           </div>
@@ -699,7 +854,6 @@
       </div>
 
     </div>
-
 
     <div class="footer-bottom">
 
