@@ -20,13 +20,115 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="johnnie-extras.css">
+
+  <style>
+    /* =========================================
+       LIFE PLANNING — PAGE REFINEMENTS
+    ========================================= */
+
+    .about-main-copy,
+    .philosophy-copy,
+    .hfs-extra-story-inner {
+      min-width: 0;
+    }
+
+    .hfs-extra-grid {
+      align-items: stretch;
+    }
+
+    .hfs-extra-grid .value-card {
+      min-width: 0;
+    }
+
+    .value-card h3,
+    .value-card p {
+      overflow-wrap: break-word;
+    }
+
+    .about-main-photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
+  <!-- =========================================
        HEADER
-  =================================== -->
+  ========================================= -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -81,9 +183,10 @@
 
   <main>
 
-    <!-- ===================================
+    <!-- =========================================
          HERO
-    =================================== -->
+    ========================================= -->
+
     <section class="inner-hero">
 
       <img
@@ -130,9 +233,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          INTRODUCTION
-    =================================== -->
+    ========================================= -->
+
     <section class="about-main section">
 
       <div class="about-main-photo">
@@ -140,6 +244,7 @@
         <img
           src="images/jonboy.jpeg"
           alt="Jonathan Holdaway, Chartered Financial Planner and Registered Life Planner"
+          loading="lazy"
         >
 
       </div>
@@ -157,50 +262,52 @@
         </h2>
 
         <p class="about-lead">
-          I've always believed the conversation
-          should start with you, not your
-          pension statement.
+          What if your financial plan started
+          with the life you actually want
+          rather than the amount in your
+          pension or investment account?
         </p>
 
         <p>
           Perhaps you want more time with
           your family, an earlier retirement,
-          a move abroad, a fresh start,
-          or the freedom to choose how
-          you spend your days.
+          a move abroad, a fresh start
+          or simply the freedom to choose
+          how you spend your days.
         </p>
 
         <p>
           Those aren't simply financial objectives.
-          They're life decisions.
+          They're life decisions, and they deserve
+          to be part of the conversation.
         </p>
 
         <p>
-          As a <strong>Kinder Institute Registered
-          Life Planner (RLP)</strong> and
-          Chartered Financial Planner,
-          I bring together conversations
-          about what truly matters with
-          practical financial planning.
+          Registered Life Planning explores
+          what matters most to you before
+          bringing the financial detail into focus.
+          The aim is to connect your priorities,
+          aspirations and values with realistic
+          choices about your future.
         </p>
 
         <p>
-          It's not about promising a perfect future.
-          It's about understanding what's important,
-          examining your options and building
-          a plan that gives your ambitions
-          a realistic foundation.
+          Jonathan is a <strong>Kinder Institute
+          Registered Life Planner (RLP)</strong>
+          and Chartered Financial Planner,
+          bringing together a structured
+          Life Planning approach with practical
+          financial planning.
         </p>
 
         <p>
-          You can learn more about
+          If you'd like to know more about
+          the person behind the approach,
+          you can
           <a
             href="about.html"
             class="text-link"
-          >
-            my background and approach
-          </a>
-          before we speak.
+          >read Jonathan's story</a>.
         </p>
 
         <a
@@ -215,9 +322,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          THE KINDER APPROACH
-    =================================== -->
+    ========================================= -->
+
     <section class="about-philosophy">
 
       <div class="about-philosophy-inner">
@@ -240,7 +348,7 @@
 
           <p>
             Rather than immediately concentrating
-            on products or investments,
+            on financial products or investments,
             the conversation considers your
             values, hopes, priorities and
             the obstacles that may be
@@ -304,9 +412,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          THE FIVE EVOKE STAGES
-    =================================== -->
+    ========================================= -->
+
     <section class="values-section section">
 
       <div class="section-heading-row">
@@ -325,7 +434,6 @@
 
       </div>
 
-
       <p class="hfs-extra-intro">
         The EVOKE® model has five connected
         elements. Each helps bring your
@@ -337,6 +445,7 @@
       <div class="hfs-extra-grid">
 
         <!-- EXPLORATION -->
+
         <article class="value-card">
 
           <span class="value-number">
@@ -357,6 +466,7 @@
 
 
         <!-- VISION -->
+
         <article class="value-card">
 
           <span class="value-number">
@@ -378,6 +488,7 @@
 
 
         <!-- OBSTACLES -->
+
         <article class="value-card">
 
           <span class="value-number">
@@ -398,6 +509,7 @@
 
 
         <!-- KNOWLEDGE -->
+
         <article class="value-card">
 
           <span class="value-number">
@@ -419,6 +531,7 @@
 
 
         <!-- EXECUTION -->
+
         <article class="value-card">
 
           <span class="value-number">
@@ -443,9 +556,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          LIFE PLANNING INTO ACTION
-    =================================== -->
+    ========================================= -->
+
     <section class="hfs-extra-story">
 
       <div class="hfs-extra-story-inner">
@@ -506,9 +620,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          CONNECTING LIFE AND MONEY
-    =================================== -->
+    ========================================= -->
+
     <section class="values-section section">
 
       <div class="section-heading-row">
@@ -556,9 +671,10 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          FINAL CALL TO ACTION
-    =================================== -->
+    ========================================= -->
+
     <section class="about-cta section">
 
       <div>
@@ -602,9 +718,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -645,16 +762,17 @@
           class="footer-main-links"
           aria-label="Footer navigation"
         >
-
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html" aria-current="page">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
           <a href="reviews.html">Reviews</a>
           <a href="contact.html">Contact</a>
-
         </nav>
 
         <div class="footer-line"></div>
@@ -663,12 +781,10 @@
           class="legal-links"
           aria-label="Legal information"
         >
-
           <a href="privacy.html">Privacy Policy</a>
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
-
         </nav>
 
 
@@ -687,14 +803,13 @@
             for UK &amp; Expat Clients
           </p>
 
-
           <div class="footer-regulatory">
 
             <p>
               Jonathan Holdaway is authorised
               to provide financial advice
-              (excluding the US)
-              through regulated partner firms.
+              (excluding the US) through
+              regulated partner firms.
             </p>
 
             <p>
@@ -709,9 +824,9 @@
             </p>
 
             <p>
-              Full regulatory details
-              and registration numbers
-              are available on request.
+              Full regulatory details and
+              registration numbers are
+              available on request.
             </p>
 
           </div>
