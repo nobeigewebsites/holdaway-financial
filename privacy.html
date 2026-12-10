@@ -19,13 +19,131 @@
   >
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* =========================================
+       PRIVACY POLICY REFINEMENTS
+    ========================================= */
+
+    .legal-layout {
+      align-items: start;
+    }
+
+    .legal-content {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .legal-content h2 {
+      overflow-wrap: break-word;
+    }
+
+    .legal-content p,
+    .legal-content li {
+      overflow-wrap: break-word;
+      line-height: 1.75;
+    }
+
+    .legal-content ul {
+      padding-left: 24px;
+    }
+
+    .legal-content a {
+      overflow-wrap: anywhere;
+      text-underline-offset: 3px;
+    }
+
+    .legal-side-nav {
+      min-width: 0;
+    }
+
+    /* =========================================
+       COMPACT FOOTER
+    ========================================= */
+
+    .site-footer .footer-inner {
+      padding-top: 28px;
+      padding-bottom: 18px;
+      gap: 35px;
+    }
+
+    .site-footer .footer-brand img[src$="hfs.png"] {
+      max-width: 185px;
+      width: 100%;
+      height: auto;
+    }
+
+    .site-footer .footer-brand p {
+      margin-top: 16px;
+      margin-bottom: 5px;
+      font-size: 1.12rem;
+    }
+
+    .site-footer .footer-squiggle {
+      width: 72px !important;
+    }
+
+    .site-footer .footer-navigation {
+      padding-top: 8px;
+    }
+
+    .site-footer .footer-main-links {
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer-line {
+      margin: 20px 0 16px;
+    }
+
+    .site-footer .footer-credentials {
+      margin-top: 18px;
+    }
+
+    .site-footer .footer-regulatory {
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+
+    .site-footer .footer-regulatory p {
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .site-footer .footer-bottom {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .legal-layout {
+        display: block;
+      }
+
+      .legal-side-nav {
+        margin-bottom: 30px;
+      }
+
+      .legal-content ul {
+        padding-left: 20px;
+      }
+
+      .site-footer .footer-inner {
+        padding: 28px 22px 18px;
+        gap: 20px;
+      }
+
+      .site-footer .footer-main-links {
+        gap: 10px 18px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
 
-  <!-- ===================================
-       HEADER
-  =================================== -->
+  <!-- HEADER -->
+
   <header class="site-header">
 
     <div class="header-inner">
@@ -80,9 +198,10 @@
 
   <main>
 
-    <!-- ===================================
+    <!-- =========================================
          LEGAL HERO
-    =================================== -->
+    ========================================= -->
+
     <section class="legal-hero">
 
       <div class="legal-hero-inner">
@@ -112,14 +231,16 @@
     </section>
 
 
-    <!-- ===================================
+    <!-- =========================================
          LEGAL CONTENT
-    =================================== -->
+    ========================================= -->
+
     <section class="legal-page section">
 
       <div class="legal-layout">
 
         <!-- LEGAL SIDE NAVIGATION -->
+
         <aside class="legal-side-nav">
 
           <span>
@@ -149,9 +270,10 @@
         </aside>
 
 
-        <!-- ===================================
+        <!-- =====================================
              PRIVACY POLICY
-        =================================== -->
+        ===================================== -->
+
         <article class="legal-content">
 
           <p class="legal-updated">
@@ -163,6 +285,7 @@
 
 
           <!-- SECTION 1 -->
+
           <h2>
             1. Introduction
           </h2>
@@ -200,6 +323,7 @@
 
 
           <!-- SECTION 2 -->
+
           <h2>
             2. Who is responsible for your information?
           </h2>
@@ -246,6 +370,7 @@
 
 
           <!-- SECTION 3 -->
+
           <h2>
             3. Information you may provide
           </h2>
@@ -293,6 +418,7 @@
 
 
           <!-- SECTION 4 -->
+
           <h2>
             4. How and why information is used
           </h2>
@@ -364,6 +490,7 @@
 
 
           <!-- SECTION 5 -->
+
           <h2>
             5. Email and telephone enquiries
           </h2>
@@ -413,6 +540,7 @@
 
 
           <!-- SECTION 6 -->
+
           <h2>
             6. Website hosting and technical information
           </h2>
@@ -460,6 +588,7 @@
 
 
           <!-- SECTION 7 -->
+
           <h2>
             7. Website fonts and third-party resources
           </h2>
@@ -502,6 +631,7 @@
 
 
           <!-- SECTION 8 -->
+
           <h2>
             8. Cookies and website analytics
           </h2>
@@ -531,6 +661,7 @@
 
 
           <!-- SECTION 9 -->
+
           <h2>
             9. External websites
           </h2>
@@ -563,6 +694,7 @@
 
 
           <!-- SECTION 10 -->
+
           <h2>
             10. Sharing personal information
           </h2>
@@ -601,6 +733,7 @@
 
 
           <!-- SECTION 11 -->
+
           <h2>
             11. International processing
           </h2>
@@ -645,6 +778,7 @@
 
 
           <!-- SECTION 12 -->
+
           <h2>
             12. Keeping personal information secure
           </h2>
@@ -673,6 +807,7 @@
 
 
           <!-- SECTION 13 -->
+
           <h2>
             13. How long information is kept
           </h2>
@@ -714,6 +849,7 @@
 
 
           <!-- SECTION 14 -->
+
           <h2>
             14. Your data protection rights
           </h2>
@@ -775,6 +911,7 @@
 
 
           <!-- SECTION 15 -->
+
           <h2>
             15. Automated decision-making
           </h2>
@@ -798,6 +935,7 @@
 
 
           <!-- SECTION 16 -->
+
           <h2>
             16. Questions and privacy requests
           </h2>
@@ -818,7 +956,9 @@
 
           <p>
             Email:
-            <a href="mailto:jonathan@holdawayfinancialservices.com">
+            <a
+              href="mailto:jonathan@holdawayfinancialservices.com"
+            >
               jonathan@holdawayfinancialservices.com
             </a>
           </p>
@@ -848,6 +988,7 @@
 
 
           <!-- SECTION 17 -->
+
           <h2>
             17. Privacy complaints
           </h2>
@@ -898,6 +1039,7 @@
 
 
           <!-- SECTION 18 -->
+
           <h2>
             18. Changes to this policy
           </h2>
@@ -927,9 +1069,10 @@
   </main>
 
 
-  <!-- ===================================
-       FOOTER
-  =================================== -->
+  <!-- =========================================
+       COMPACT FOOTER
+  ========================================= -->
+
   <footer class="site-footer">
 
     <img
@@ -943,12 +1086,10 @@
       <div class="footer-brand">
 
         <a href="index.html">
-
           <img
             src="images/hfs.png"
             alt="Holdaway Financial Services"
           >
-
         </a>
 
         <p>
@@ -963,7 +1104,6 @@
 
       </div>
 
-
       <div class="footer-navigation">
 
         <nav
@@ -973,6 +1113,9 @@
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Services</a>
+          <a href="life-planning.html">Life Planning</a>
+          <a href="overseas-property.html">Overseas Property</a>
+          <a href="professional-partners.html">Connections</a>
           <a href="insights.html">Insights</a>
           <a href="guides.html">Resources</a>
           <a href="fees.html">Fees</a>
@@ -986,12 +1129,17 @@
           class="legal-links"
           aria-label="Legal information"
         >
-          <a href="privacy.html" aria-current="page">Privacy Policy</a>
+          <a
+            href="privacy.html"
+            aria-current="page"
+          >
+            Privacy Policy
+          </a>
+
           <a href="cookies.html">Cookie Policy</a>
           <a href="terms.html">Website Terms</a>
           <a href="disclaimer.html">Disclaimer</a>
         </nav>
-
 
         <div class="footer-credentials">
 
@@ -1029,9 +1177,9 @@
             </p>
 
             <p>
-              Full regulatory details
-              and registration numbers
-              are available on request.
+              Full regulatory details and
+              registration numbers are
+              available on request.
             </p>
 
           </div>
@@ -1041,7 +1189,6 @@
       </div>
 
     </div>
-
 
     <div class="footer-bottom">
 
